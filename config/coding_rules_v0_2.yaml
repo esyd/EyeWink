@@ -1,0 +1,525 @@
+version: 0.2.0
+metadata:
+  language: en
+  unit_of_analysis: transcript_segment
+  classification_type: rule_based
+  context_policy: adjacent_segments_for_reference_resolution_only
+  confirmatory_variables:
+  - temporal_orientation
+  - modality
+  exploratory_variables:
+  - sensory_modality
+global_settings:
+  lowercase_text: true
+  remove_extra_spaces: true
+  min_meaningful_words: 3
+  confidence_thresholds:
+    high: 0.75
+    medium: 0.5
+    low: 0.3
+  review_policy:
+    needs_review_if_confidence_below: 0.5
+    needs_review_if_top_scores_tied: true
+    needs_review_if_mixed_markers_present: true
+    needs_review_if_short_ambiguous_segment: true
+  output_for_mixed_unclear:
+    retain_in_dataset: true
+    exclude_from_confirmatory_comparisons: true
+    report_descriptively: true
+temporal_orientation:
+  final_categories:
+  - past
+  - present_general
+  - future_normative
+  - mixed_unclear
+  scoring:
+    default_score: 0
+    tie_label: mixed_unclear
+    no_match_label: mixed_unclear
+  rules:
+    past:
+    - rule_id: TEMP_PAST_001
+      name: simple_past_regular_or_irregular
+      description: Segment refers to completed past events or states.
+      patterns:
+      - \b(was|were|did|had|went|came|saw|made|took|left|felt|thought|knew|realized|started|became|lived|worked|studied|learned|finished|hopped|lasted|determined|appealed|arrived|slept|ran|grew|appealed)\b
+      score: 2
+      notes: Generic -ed detection removed in v0.2 to reduce false past classifications such as 'attuned' or 'used'.
+    - rule_id: TEMP_PAST_002
+      name: past_time_markers
+      description: Explicit markers of past time.
+      patterns:
+      - \b(yesterday|last year|last month|last week|years ago|months ago|weeks ago|when I was|when we were|at that time|back
+        then|in those days|earlier|previously|before)\b
+      score: 3
+    - rule_id: TEMP_PAST_003
+      name: past_perfect
+      description: Past perfect constructions.
+      patterns:
+      - \bhad\s+\w+ed\b
+      - \bhad\s+(been|gone|seen|done|made|taken|left|felt|known|thought)\b
+      score: 2
+    - rule_id: TEMP_PAST_004
+      name: habitual_past
+      description: Habitual past using 'used to' or past habitual 'would'.
+      patterns:
+      - \bused to\b
+      - \bwhen I was\b.*\bwould\b
+      - \bwhen we were\b.*\bwould\b
+      score: 3
+    - rule_id: TEMP_PAST_005
+      name: autobiographical_recall
+      description: First-person autobiographical past reference.
+      patterns:
+      - \bI remember\b
+      - \bI recall\b
+      - \bI grew up\b
+      - \bI was born\b
+      - \bwe grew up\b
+      score: 3
+    - rule_id: TEMP_PAST_006
+      name: autobiographical_trip_or_life_decision
+      description: Past-oriented autobiographical travel, education, work, or life-decision fragments.
+      patterns:
+      - \b(in \d{4}|after two years|during that trip|in retrospect)\b
+      - \b(had just finished|finished my|realized that|finally determined|had an epiphany)\b
+      - \b(hopped on|took off|left for|ran low|had total freedom|was in the same position)\b
+      - \b(I was \d+|we were not|we didn't know|we slept|we stayed)\b
+      score: 3
+    present_general:
+    - rule_id: TEMP_PRESENT_001
+      name: general_truth_or_explanation
+      description: General statements not tied to a specific past or future event.
+      patterns:
+      - \bpeople\s+(often|usually|sometimes|always|generally)\b
+      - \bwe\s+(often|usually|sometimes|always|generally)\b
+      - \byou\s+(often|usually|sometimes|always|generally)\b
+      - \bit\s+(is|can be|tends to be)\b
+      - \bthis\s+(is|means|shows|suggests)\b
+      score: 2
+    - rule_id: TEMP_PRESENT_002
+      name: present_state_or_belief
+      description: Current state, belief, or explanation.
+      patterns:
+      - \bI think\b
+      - \bI believe\b
+      - \bI know\b
+      - \bI feel\b
+      - \bI understand\b
+      - \bthere is\b
+      - \bthere are\b
+      score: 2
+    - rule_id: TEMP_PRESENT_003
+      name: timeless_definitional_statement
+      description: Definition-like or abstract present statement.
+      patterns:
+      - \bmeans that\b
+      - \bis about\b
+      - \bis the way\b
+      - \bis a kind of\b
+      - \bthe point is\b
+      - \bthe idea is\b
+      score: 2
+    - rule_id: TEMP_PRESENT_004
+      name: habitual_present
+      description: Present simple habitual or repeated actions.
+      patterns:
+      - \bI usually\b
+      - \bI often\b
+      - \bwe usually\b
+      - \bwe often\b
+      - \bpeople do\b
+      - \bpeople make\b
+      - \bpeople learn\b
+      score: 2
+    - rule_id: TEMP_PRESENT_005
+      name: generic_present_description
+      description: General present descriptions, stable evaluations, and current/general preferences.
+      patterns:
+      - \b(americans|people|young people|adults|teenagers|kids|students)\s+(have|are|need|want|expect|learn|travel)\b
+      - \bone of the\b
+      - \ba nation of\b
+      - \bwork ethic\b
+      - \bI\s+(enjoy|love|like)\b
+      - \btravel(?:ing)?\s+(is|forces|provides|allows)\b
+      - \bexperience like no other\b
+      - \bwe look down now\b
+      - \bthe point is\b
+      score: 2
+    future_normative:
+    - rule_id: TEMP_FUTURE_001
+      name: future_will
+      description: Future-oriented statements using will.
+      patterns:
+      - \bwill\s+\w+\b
+      - \bwon't\s+\w+\b
+      score: 2
+    - rule_id: TEMP_FUTURE_002
+      name: going_to_future
+      description: Future-oriented 'going to' construction.
+      patterns:
+      - \bgoing to\s+\w+\b
+      - \bgonna\s+\w+\b
+      score: 2
+    - rule_id: TEMP_FUTURE_003
+      name: advice_recommendation
+      description: Normative or recommendation-based language.
+      patterns:
+      - \bshould\s+\w+\b
+      - \bshouldn't\s+\w+\b
+      - \bneed to\s+\w+\b
+      - \bneeds to\s+\w+\b
+      - \bmust\s+\w+\b
+      - \bhave to\s+\w+\b
+      - \bhas to\s+\w+\b
+      - \bought to\s+\w+\b
+      score: 3
+    - rule_id: TEMP_FUTURE_004
+      name: recommendation_imperative
+      description: Imperative or advice-like construction.
+      patterns:
+      - ^\s*(try|go|take|learn|remember|make sure|allow yourself|give yourself|do not|don't)\b
+      score: 3
+    - rule_id: TEMP_FUTURE_005
+      name: conditional_future_or_possibility
+      description: Conditional or future-oriented possible outcome.
+      patterns:
+      - \bif you\b.*\b(will|can|could|may|might)\b
+      - \bif we\b.*\b(will|can|could|may|might)\b
+      - \byou may\b
+      - \byou might\b
+      - \byou could\b
+      - \bit may\b
+      - \bit might\b
+      - \bit could\b
+      score: 2
+    - rule_id: TEMP_FUTURE_006
+      name: future_time_markers
+      description: Explicit future time markers.
+      patterns:
+      - \btomorrow\b
+      - \bnext week\b
+      - \bnext month\b
+      - \bnext year\b
+      - \bin the future\b
+      - \blater on\b
+      - \bsomeday\b
+      - \beventually\b
+      score: 3
+    - rule_id: TEMP_FUTURE_007
+      name: advice_goal_or_exploration_fragments
+      description: Advice, goal, or exploration-oriented fragments common in monologue recommendations.
+      patterns:
+      - \bexpect them to\b
+      - \ballow yourself to\b
+      - \bforces you to\b
+      - \bfind yourself\b
+      - \bwhere you(?:'re| are) going to\b
+      - \bwhat (?:are you|you are|you're) going to do\b
+      - \bgive them a break\b
+      - \btake (?:a|one|two) years? off\b
+      - \bjoin the\b
+      - \bgo figure things out\b
+      - \bget used to\b
+      - \bdiscover something about yourself\b
+      - \bwhat you need to do\b
+      - \bwhat .* should be doing\b
+      - \bso that I could be\b
+      score: 3
+    mixed_unclear:
+    - rule_id: TEMP_MIXED_001
+      name: short_or_fragmented_segment
+      description: Very short or semantically incomplete segment.
+      patterns:
+      - ^\s*(you know|I mean|and then|so|well|right|okay|yeah|uh|um)\s*$
+      score: 3
+    - rule_id: TEMP_MIXED_002
+      name: explicit_mixed_temporal_reference
+      description: Segment contains competing temporal orientations.
+      patterns:
+      - \b(was|were|did|had)\b.*\b(should|will|need to|have to|going to)\b
+      - \b(should|will|need to|have to|going to)\b.*\b(was|were|did|had)\b
+      score: 2
+modality:
+  final_categories:
+  - real_events
+  - assumptions_recommendations
+  - mixed_unclear
+  scoring:
+    default_score: 0
+    tie_label: mixed_unclear
+    no_match_label: mixed_unclear
+  rules:
+    real_events:
+    - rule_id: MOD_REAL_001
+      name: first_person_reported_event
+      description: Speaker reports an event or state as factual.
+      patterns:
+      - \bI\s+(was|were|did|had|went|came|saw|made|took|left|felt|thought|knew|realized|started|became|lived|worked|studied|learned)\b
+      - \bwe\s+(were|did|had|went|came|saw|made|took|left|felt|thought|knew|realized|started|became|lived|worked|studied|learned)\b
+      score: 3
+    - rule_id: MOD_REAL_002
+      name: concrete_event_marker
+      description: Concrete event or factual description.
+      patterns:
+      - \bthere was\b
+      - \bthere were\b
+      - \bit happened\b
+      - \bwe arrived\b
+      - \bI arrived\b
+      - \bwe stayed\b
+      - \bI stayed\b
+      - \bwe slept\b
+      - \bI slept\b
+      score: 3
+    - rule_id: MOD_REAL_003
+      name: specific_time_or_place_reference
+      description: Specific time/place reference indicating factual reporting.
+      patterns:
+      - \bin \d{4}\b
+      - \bat \d+\b
+      - \bwhen I was\b
+      - \bwhen we were\b
+      - \bin California\b
+      - \bin New York\b
+      - \bat school\b
+      - \bat home\b
+      score: 2
+    - rule_id: MOD_REAL_004
+      name: reported_observed_state
+      description: Reported observation or state presented as real.
+      patterns:
+      - \bI saw\b
+      - \bwe saw\b
+      - \bI noticed\b
+      - \bwe noticed\b
+      - \bI found\b
+      - \bwe found\b
+      score: 3
+    - rule_id: MOD_REAL_005
+      name: autobiographical_past_event_fragments
+      description: Autobiographical factual fragments, often split across transcript segments.
+      patterns:
+      - \b(in \d{4}|after two years|during that trip|in retrospect)\b
+      - \b(had just finished|finished my|realized that|finally determined|had an epiphany)\b
+      - \b(hopped on|took off|left for|ran low|had total freedom|was in the same position)\b
+      - \b(a hundred and fifty bucks|my pocket|our home for the night)\b
+      - \b(I was \d+|we were not|we didn't know|we slept|we stayed|we both hopped|both hopped)\b
+      - \b(which lasted|trip which lasted)\b
+      score: 3
+    assumptions_recommendations:
+    - rule_id: MOD_ASSUMP_001
+      name: advice_or_normative_statement
+      description: Advice, obligation, recommendation, or norm.
+      patterns:
+      - \bshould\s+\w+\b
+      - \bshouldn't\s+\w+\b
+      - \bmust\s+\w+\b
+      - \bneed to\s+\w+\b
+      - \bneeds to\s+\w+\b
+      - \bhave to\s+\w+\b
+      - \bhas to\s+\w+\b
+      - \bought to\s+\w+\b
+      score: 3
+    - rule_id: MOD_ASSUMP_002
+      name: hypothetical_or_conditional
+      description: Hypothetical scenario or conditional reasoning.
+      patterns:
+      - \bif you\b
+      - \bif we\b
+      - \bif someone\b
+      - \bif people\b
+      - \bwould\s+\w+\b
+      - \bcould\s+\w+\b
+      - \bmight\s+\w+\b
+      - \bmay\s+\w+\b
+      score: 2
+    - rule_id: MOD_ASSUMP_003
+      name: prediction_or_possibility
+      description: Prediction, possibility, or uncertain outcome.
+      patterns:
+      - \bwill probably\b
+      - \bmay be\b
+      - \bmight be\b
+      - \bcould be\b
+      - \bis likely to\b
+      - \bare likely to\b
+      - \bcan become\b
+      - \bcould become\b
+      score: 2
+    - rule_id: MOD_ASSUMP_004
+      name: evaluation_or_interpretation
+      description: Evaluative or interpretive statement rather than event report.
+      patterns:
+      - \bit is important\b
+      - \bit's important\b
+      - \bit is better\b
+      - \bit's better\b
+      - \bit is useful\b
+      - \bit's useful\b
+      - \bthe problem is\b
+      - \bthe point is\b
+      - \bwhat matters is\b
+      score: 2
+    - rule_id: MOD_ASSUMP_005
+      name: generalized_people_statement
+      description: Generalized assumptions about people or groups.
+      patterns:
+      - \bpeople tend to\b
+      - \bpeople often\b
+      - \bpeople usually\b
+      - \bwe tend to\b
+      - \bwe often\b
+      - \byou tend to\b
+      - \byou often\b
+      score: 2
+    - rule_id: MOD_ASSUMP_006
+      name: imperative_recommendation
+      description: Direct recommendation or instruction.
+      patterns:
+      - ^\s*(try|take|go|learn|remember|make sure|allow yourself|give yourself|do not|don't)\b
+      score: 3
+    - rule_id: MOD_ASSUMP_007
+      name: recommendation_or_goal_fragments
+      description: Recommendation, advice, goal, or self-development fragments split across segments.
+      patterns:
+      - \bexpect them to\b
+      - \ballow yourself to\b
+      - \bforces you to\b
+      - \bfind yourself\b
+      - \bwhere you(?:'re| are) going to\b
+      - \bwhat (?:are you|you are|you're) going to do\b
+      - \bgive them a break\b
+      - \btake (?:a|one|two) years? off\b
+      - \bjoin the\b
+      - \btravel go figure things out\b
+      - \benjoy yourself\b
+      - \bget used to\b
+      - \bdiscover something about yourself\b
+      - \bwhat you need to do\b
+      - \bwhat .* should be doing\b
+      - \bso that I could be\b
+      - \bput myself in a position to\b
+      score: 3
+    - rule_id: MOD_ASSUMP_008
+      name: general_evaluation_or_reflection
+      description: Generalized evaluative or interpretive statements not presented as concrete events.
+      patterns:
+      - \b(one of the|a nation of|work ethic)\b
+      - \btravel(?:ing)?\s+(is|forces|provides|allows)\b
+      - \bexperience like no other\b
+      - \bI think\b
+      - \bmaybe\b
+      - \bit'?s like\b
+      - \bwhat was great about\b
+      - \bthe time you want to\b
+      - \bthe age you want to\b
+      score: 2
+    mixed_unclear:
+    - rule_id: MOD_MIXED_001
+      name: short_or_fragmented_segment
+      description: Very short or semantically incomplete segment.
+      patterns:
+      - ^\s*(you know|I mean|and then|so|well|right|okay|yeah|uh|um)\s*$
+      score: 3
+    - rule_id: MOD_MIXED_002
+      name: explicit_real_plus_recommendation
+      description: Segment contains both factual report and recommendation/assumption.
+      patterns:
+      - \b(I|we)\s+(was|were|did|had|went|came|saw|made|took|left|felt|realized)\b.*\b(should|need to|have to|must|could|might|may)\b
+      - \b(should|need to|have to|must|could|might|may)\b.*\b(I|we)\s+(was|were|did|had|went|came|saw|made|took|left|felt|realized)\b
+      score: 2
+context_resolution:
+  enabled: true
+  allowed_context:
+    previous_segment: true
+    next_segment: true
+  restriction:
+  - Context may be used only to resolve ambiguous references.
+  - The assigned code must describe the target segment only.
+  - Context must not introduce new content codes if the target segment itself does not support them.
+  ambiguous_reference_markers:
+  - this
+  - that
+  - it
+  - they
+  - then
+  - there
+  - because of that
+  - as I said
+  - what I mean
+  - the same thing
+  context_use_flags:
+  - context_not_needed
+  - context_used_reference_resolution
+  - context_needed_but_unresolved
+sensory_modality_optional:
+  enabled: false
+  use_in_confirmatory_analysis: false
+  status: optional_exploratory_or_pilot_only
+  final_categories:
+  - visual
+  - auditory
+  - kinesthetic_body
+  - abstract_non_sensory
+  - mixed_unclear
+  rules:
+    visual:
+      patterns:
+      - \bsee\b
+      - \bsaw\b
+      - \blook\b
+      - \bwatch\b
+      - \bview\b
+      - \bimage\b
+      - \bpicture\b
+      - \bvisible\b
+    auditory:
+      patterns:
+      - \bhear\b
+      - \bheard\b
+      - \blisten\b
+      - \bsound\b
+      - \bvoice\b
+      - \bnoise\b
+    kinesthetic_body:
+      patterns:
+      - \bfeel\b
+      - \bfelt\b
+      - \btouch\b
+      - \bmove\b
+      - \bwalk\b
+      - \brun\b
+      - \bbody\b
+      - \bphysical\b
+    abstract_non_sensory:
+      patterns:
+      - \bthink\b
+      - \bbelieve\b
+      - \bunderstand\b
+      - \bmeaning\b
+      - \bidea\b
+      - \bconcept\b
+output_columns:
+  required_input:
+  - video_id
+  - segment_id
+  - start_time
+  - end_time
+  - text
+  recommended_input:
+  - duration_sec
+  classifier_output:
+  - temporal_orientation_pred
+  - temporal_orientation_confidence
+  - temporal_orientation_rules
+  - modality_pred
+  - modality_confidence
+  - modality_rules
+  - needs_review
+  - coding_notes
+  optional_output:
+  - context_use_flag
+  - sensory_modality_pred
+  - sensory_modality_confidence
+  - sensory_modality_rules

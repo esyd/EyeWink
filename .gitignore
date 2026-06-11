@@ -1,0 +1,55 @@
+# Python
+
+.venv/
+venv/
+env/
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Videos and large binary files
+
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+face_landmarker.task
+
+# Generated data outputs
+
+csv/*.csv
+csv/*.xlsx
+outputs/
+plots/
+figures/
+
+# Keep sample/demo data if needed
+
+!csv/sample_*.csv
+!csv/README.md
+
+# Local files
+
+file_tree.txt
+make_file_tree.py
+
+# OS / editor
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archive
+
+archive/
+
+#doc
+doc/

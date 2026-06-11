@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+matplotlib
+opencv-python
+mediapipe
+PyYAML
+openpyxl
+notebook
+ipykernel
+jupyterlab
