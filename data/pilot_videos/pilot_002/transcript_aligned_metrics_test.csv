@@ -1,0 +1,90 @@
+t_start,t_end,text,frames,gaze_nx_mean,gaze_ny_mean,gaze_x_left_pct,gaze_x_center_pct,gaze_x_right_pct,gaze_y_up_pct,gaze_y_center_pct,gaze_y_down_pct,blink_count
+0.0,10.0,"Loneliness is absolutely an epidemic in our  society, but it's been growing for decades.",0,,,,,,,,,0
+10.0,18.0,"Grappling with the loneliness epidemic. Well,  there are so many factors that are responsible",18,0.47054789937248237,0.39381728723356013,0.16666666666666666,0.8333333333333334,0.0,0.2222222222222222,0.7777777777777778,0.0,0
+18.0,25.0,for this loneliness epidemic. They did not  just begin with the digital revolution. That,29,0.46315824119894994,0.4873419733502361,0.10344827586206896,0.7931034482758621,0.10344827586206896,0.06896551724137931,0.896551724137931,0.034482758620689655,0
+25.0,32.0,in fact loneliness was on the rise as we know at  least from the 1950s in part because of social,14,0.5184554379030667,0.48416339669512987,0.0,0.8571428571428571,0.14285714285714285,0.07142857142857142,0.9285714285714286,0.0,0
+32.0,39.0,dislocation. We've become a much more mobile  society where the networks of family and friends,0,,,,,,,,,0
+39.0,46.0,that people would live in their entire lives more  frequently get disrupted as people move for jobs,0,,,,,,,,,0
+46.0,52.0,"and other kinds of opportunities like education.  And that all of that is good on the one hand,",0,,,,,,,,,0
+52.0,60.0,but that it tears us away from the fabric of  belonging that many of us are born into and,0,,,,,,,,,0
+60.0,69.0,spend much of our lives creating. There's that.  There is the world of screens. So when television,0,,,,,,,,,0
+69.0,77.0,"came into the American home, there was a decline  in investing in our communities. People went out",0,,,,,,,,,0
+77.0,83.0,less. They joined clubs less often. They went  to houses of worship less often. They invited,0,,,,,,,,,0
+83.0,91.0,people over less often. All of that seems to  contribute to our increasing disconnection and,0,,,,,,,,,0
+91.0,99.0,our increasing levels of loneliness. That was  made worse as the digital revolution gave us,0,,,,,,,,,0
+99.0,107.0,"more and more screens to look at and software that  was designed specifically to grab our attention,",0,,,,,,,,,0
+107.0,114.0,"hold our attention, and therefore keep it away  from the people we care about. Since we first",0,,,,,,,,,0
+114.0,120.0,"started asking people if they were lonely, we  know that people have been more and more isolated,",0,,,,,,,,,0
+120.0,128.0,less and less invested in other people starting in  the 1950s and going all the way through to today.,0,,,,,,,,,0
+128.0,136.0,So that now when you ask people in some studies  as many as 60% of people will say that they feel,0,,,,,,,,,0
+136.0,144.0,lonely much of the time. Certainly the lowest  estimates are 30 to 40% of people say they feel,0,,,,,,,,,0
+144.0,152.0,lonely much of the time. We know for example that  young adults are the loneliest age group. Age 16,0,,,,,,,,,0
+152.0,162.0,to 24 has the highest rates of people responding  that they feel lonely. And then again among older,0,,,,,,,,,0
+162.0,167.0,adults there is an increase in loneliness  particularly as people lose friends lose,0,,,,,,,,,0
+167.0,175.0,partners. Uh but loneliness is pervasive across  the world across all age groups all income groups,0,,,,,,,,,0
+175.0,184.0,all demographics. Loneliness is the sense that I  am less connected to other people than I want to,0,,,,,,,,,0
+184.0,192.0,be. It's a very subjective experience. No one can  tell you whether you're lonely or not. Only you,0,,,,,,,,,0
+192.0,197.0,can tell if you're lonely. And the fact is you  can be lonely in a crowd. You can be lonely in,0,,,,,,,,,0
+197.0,206.0,a marriage. You can also be very content and not  lonely alone on a mountaintop. So it's very much a,0,,,,,,,,,0
+206.0,213.0,subjective experience and that makes it different  too from isolation. So I can deliberately isolate,0,,,,,,,,,0
+213.0,221.0,"myself and feel great about that and in fact yearn  for solitude. You know artists, writers sometimes",0,,,,,,,,,0
+221.0,227.0,want nothing more than to go off to a cabin in  the woods and create and they're thrilled to,0,,,,,,,,,0
+227.0,235.0,have that space and time. Not a problem. So it's  different. Social isolation may include loneliness,0,,,,,,,,,0
+235.0,244.0,or it may not include loneliness. We know that  loneliness and social isolation are stressors that,0,,,,,,,,,0
+244.0,254.0,"when people feel too isolated, too alone, their  bodies are in a kind of chronic low-level fight",0,,,,,,,,,0
+254.0,260.0,orflight mode. Meaning they have higher levels of  circulating stress hormones like cortisol. They,0,,,,,,,,,0
+260.0,267.0,have higher levels of inflammation. And that these  things break down body systems. They break down,0,,,,,,,,,0
+267.0,274.0,our coronary arteries. They break down our joints.  All kinds of body systems suffer when we're in,0,,,,,,,,,0
+274.0,284.0,fight orflight mode. We think that stress is one  of the main causes of physical health breakdown,0,,,,,,,,,0
+284.0,291.0,that comes from loneliness. But there are probably  other causes as well. And many research groups are,0,,,,,,,,,0
+291.0,298.0,trying to understand this. Now there's good work  by Julianne Holt Lunstad who is a researcher who,0,,,,,,,,,0
+298.0,307.0,studies loneliness and what she finds in reviewing  many studies is that loneliness is as dangerous,0,,,,,,,,,0
+307.0,315.0,to our health as smoking in her estimate half a  pack of cigarettes a day as dangerous as being,0,,,,,,,,,0
+315.0,324.0,"obese. When we think about what we need and want  in relationships, most of it boils down to feeling",0,,,,,,,,,0
+324.0,332.0,"like we belong in the world with some people,  feeling like we matter to some people. In fact,",0,,,,,,,,,0
+332.0,338.0,"often the experience that marginalized  people will have at a workplace, for example,",0,,,,,,,,,0
+338.0,345.0,"is that they don't matter, that their comments  aren't heard in meetings. And we feel that with",0,,,,,,,,,0
+345.0,352.0,"friends. We feel it with family. And so often  it's just that experience that when we show up,",0,,,,,,,,,0
+352.0,359.0,"people appreciate that we're there. When we have  an idea to offer, people listen and they reflect",0,,,,,,,,,0
+359.0,366.0,back that they heard us. The mattering that comes  with people acknowledging you in a friendly way.,0,,,,,,,,,0
+366.0,373.0,"So, the person who makes our coffee in the morning  at the coffee shop, who exchanges some friendly",0,,,,,,,,,0
+373.0,381.0,"words, makes us feel like we belong and like we're  seen in a little way. And that all of that gives",0,,,,,,,,,0
+381.0,389.0,"us these small hits of well-being that say to  us, you belong, you matter, you're connected.",0,,,,,,,,,0
+389.0,396.0,One of the things we find in research is that  it's not just our closest relationships that,0,,,,,,,,,0
+396.0,403.0,matter and make us feel like we belong and make us  feel connected. It's all kinds of relationships.,0,,,,,,,,,0
+403.0,409.0,It's the person who delivers the mail if we have a  friendly little chat. It's the cashier who checks,0,,,,,,,,,0
+409.0,419.0,us out at the grocery store. It's all these casual  encounters. If we make pleasant encounters of,0,,,,,,,,,0
+419.0,427.0,"those meetings, what we find is that we get these  hits of well-being. We get a sense of connection.",0,,,,,,,,,0
+427.0,439.0,"One uh minister said that her new procedure, her  new practice is to look at people's name tags as",0,,,,,,,,,0
+439.0,444.0,she interacts with them and to call them by name  and to look them in the eye and to say hello and,0,,,,,,,,,0
+444.0,450.0,"ask about their day. So when she goes through  the TSA line, the security line at the airport,",0,,,,,,,,,0
+450.0,458.0,"she looks at the worker's name tag and says,  ""Hi Joyce, how's your day going?"" And she said,",0,,,,,,,,,0
+458.0,465.0,"""People are amazed. They feel noticed. They feel  seen instead of like these anonymous people who",0,,,,,,,,,0
+465.0,472.0,"are just passing you on through."" So all of these  ways of making it a little bit more personal do a",0,,,,,,,,,0
+472.0,478.0,lot to make other people feel like they belong  and they make us feel more like we belong. One,0,,,,,,,,,0
+478.0,487.0,of the things we know about relationships is that  they often start when we're in a situation where,0,,,,,,,,,0
+487.0,495.0,we encounter the same people casually over and  over again. That's why the water cooler at work,0,,,,,,,,,0
+495.0,500.0,"has become iconic, you know, or it could be the  coffee machine at work, but someplace where you",0,,,,,,,,,0
+500.0,509.0,come together with people at random who you see  and might see again and again. What that tells,0,,,,,,,,,0
+509.0,519.0,us is that one way to make new relationships if  you're feeling too isolated is to do something,0,,,,,,,,,0
+519.0,525.0,you care about alongside other people. So it  might be volunteering for a political cause.,0,,,,,,,,,0
+525.0,533.0,It might be volunteering at a soup kitchen or  a food pantry. It might be joining a gardening,0,,,,,,,,,0
+533.0,539.0,club or a bowling league. go to a place and do  something with other people that you enjoy. What,0,,,,,,,,,0
+539.0,545.0,it does is it puts you in contact with the same  people over and over again. You have something,0,,,,,,,,,0
+545.0,550.0,in common because you're doing something you both  care about and it gives you an an immediate place,0,,,,,,,,,0
+550.0,559.0,to start conversations. Those are some of the  best ways to make it more likely that you're,0,,,,,,,,,0
+559.0,566.0,going to make new relationships. Another way to  make new relationships is to find ways to be of,0,,,,,,,,,0
+566.0,572.0,"service. All of us have things we can do that  other people will be grateful for. You know,",0,,,,,,,,,0
+572.0,579.0,"as I said, it could be volunteering at a soup  kitchen. It could be reading to a child who wants",0,,,,,,,,,0
+579.0,587.0,to be read to or tutoring someone in school or  teaching English as a second language. There are,0,,,,,,,,,0
+587.0,594.0,always things we know how to do that other people  would be grateful to learn from us. Many people,0,,,,,,,,,0
+594.0,602.0,who are lonely feel that others don't want to be  with them. And what we know is that lonely people,0,,,,,,,,,0
+602.0,609.0,can sometimes give off the message that they don't  want to be approached because they're afraid of,0,,,,,,,,,0
+609.0,616.0,others. They're afraid of the world. And so it may  be that lonely people can learn more about making,0,,,,,,,,,0
+616.0,622.0,"gestures and giving off signals that say, ""I  would like to connect even when they're a little",0,,,,,,,,,0
+622.0,629.0,"bit afraid to do so."" And so they've actually  developed forms of cognitive behavior therapy",0,,,,,,,,,0
+629.0,636.0,where people are taught these social skills and  taught how to revise their assumptions about not,0,,,,,,,,,0
+636.0,642.0,being wanted by other people. My recommendation  if you're feeling lonely and a little bit afraid,0,,,,,,,,,0
+642.0,652.0,"is find a place where you are comfortable, if  there is one. Find a a setting, find an activity",0,,,,,,,,,0
+652.0,660.0,where you're comfortable and let yourself do it  around other people and see what develops. Want,0,,,,,,,,,0
+660.0,41.500791666666665,to support the channel? Join the Big Think members  community where you get access to videos early ad,0,,,,,,,,,0

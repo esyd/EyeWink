@@ -1,0 +1,4 @@
+video_id,n_segments,status,n_needs_review,needs_review_pct,temporal_past_n,temporal_present_general_n,temporal_future_normative_n,temporal_mixed_unclear_n,modality_real_events_n,modality_assumptions_recommendations_n,modality_mixed_unclear_n,median_gaze_ny_mean,mean_gaze_ny_mean,median_blink_count,mean_blink_count,median_gaze_nx_mean,mean_gaze_nx_mean
+pilot_000,127,ok,82,64.57,26,12,27,62,24,37,66,0.381432638499864,0.3710226945191892,1.0,1.4803149606299213,0.4890007827237835,0.4914254044537895
+pilot_002,40,ok,22,55.0,0,12,10,18,0,22,18,0.45415508917057595,0.4492750763263835,0.0,0.35,0.4926635005339751,0.4936479634685918
+pilot_003,58,ok,31,53.45,3,19,16,20,0,35,23,0.47127096073303815,0.4672862317204212,0.0,0.1896551724137931,0.49990580602267354,0.49899160063650805

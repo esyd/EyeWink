@@ -1,0 +1,117 @@
+t_start,t_end,text,frames,gaze_nx_mean,gaze_ny_mean,gaze_x_left_pct,gaze_x_center_pct,gaze_x_right_pct,gaze_y_up_pct,gaze_y_center_pct,gaze_y_down_pct,blink_count
+0.0,5.0,"I'm Charles Duhigg, a writer at the New Yorker  magazine and the author of The Power of Habit,",0,,,,,,,,,0
+5.0,11.0,"Supercommunicators and Smarter, Faster, Better.",0,,,,,,,,,0
+11.0,15.0,How to become a supercommunicator.,0,,,,,,,,,0
+15.0,19.0,"Before I wrote Supercommunicators, one of the  reasons I got so interested in it is that I was",0,,,,,,,,,0
+19.0,24.0,working at the New York Times at that point and I  was a reporter and they made me suddenly a manager,0,,,,,,,,,0
+24.0,29.0,"and I figured I would be a great manager, right?  I went to Harvard Business School to get an MBA.",22,0.5068547003454813,-1.4698740170345246,0.0,1.0,0.0,0.5909090909090909,0.36363636363636365,0.045454545454545456,2
+29.0,32.0,"I've had managers my whole life. I was  like, I I got this. And more importantly,",14,0.5052966870884068,0.4722370771817904,0.0,1.0,0.0,0.07142857142857142,0.9285714285714286,0.0,0
+32.0,39.0,I'm a professional communicator. And then I got  put into the job and I realized really quickly I,33,0.5015591783224489,0.28847269844381046,0.030303030303030304,0.9090909090909091,0.06060606060606061,0.12121212121212122,0.8787878787878788,0.0,1
+39.0,44.0,"was terrible at this. And in fact, the thing that  I was most terrible at was communication, right?",23,0.4931413559758649,0.27606339533690877,0.0,1.0,0.0,0.043478260869565216,0.9565217391304348,0.0,0
+44.0,48.0,I would have these people who were reporting to me  and they would come to me with a problem and and I,20,0.49376172641512317,0.37898861130423966,0.0,1.0,0.0,0.25,0.75,0.0,0
+48.0,53.0,thought that they wanted me to solve it for them  when actually what they wanted is they wanted me,24,0.496025263557407,0.2548505263037964,0.0,1.0,0.0,0.041666666666666664,0.9583333333333334,0.0,0
+53.0,58.0,to empathize with them. or I would try and explain  one of my ideas and I would find that I thought,6,0.49828136381196403,0.46962153704647364,0.0,1.0,0.0,0.0,1.0,0.0,0
+58.0,62.0,the explanation made total sense but everyone else  walked away from the meeting saying what exactly,0,,,,,,,,,0
+62.0,68.0,are we supposed to do here? I don't understand how  this fits into our assignments. And so this got me,6,0.516257217861778,0.4792776611028999,0.0,1.0,0.0,0.0,1.0,0.0,0
+68.0,75.0,really interested in trying to understand what we  know about communication. A super commmunicator is,27,0.4961583160235761,0.4704826180987596,0.0,1.0,0.0,0.07407407407407407,0.9259259259259259,0.0,0
+75.0,80.0,"someone who manages to connect with almost anyone  through conversation, through language. And the",0,,,,,,,,,0
+80.0,85.0,"thing is that we are all super communicators at  one time or another, right? There is definitely a",5,0.502990059012746,0.39658941284155597,0.0,1.0,0.0,0.2,0.8,0.0,0
+85.0,90.0,time in the last month that a friend of yours has  called you up and you've known exactly what to say,24,0.4941815952786028,-0.5380727997128099,0.0,1.0,0.0,0.2916666666666667,0.7083333333333334,0.0,1
+90.0,94.0,"to make that person feel better. You know, whether  they're asking for advice or they're asking for",19,0.5056226434577156,0.4189409628848332,0.0,1.0,0.0,0.2631578947368421,0.7368421052631579,0.0,1
+94.0,100.0,"empathy, there's probably some meeting you walked  into in the last month where you knew exactly what",29,0.49712292476226705,-0.3562544036739764,0.0,1.0,0.0,0.2413793103448276,0.7586206896551724,0.0,1
+100.0,106.0,to say to get the rest of your teammates on board  with your idea. We all have these moments of super,29,0.5075151604773376,-1.6744456844285056,0.0,1.0,0.0,0.1724137931034483,0.8275862068965517,0.0,1
+106.0,112.0,communication where we connect with other people  where suddenly we see the world the same way.,28,0.5055518385659007,0.4795635824866243,0.0,1.0,0.0,0.0,1.0,0.0,0
+112.0,114.0,What's interesting though is that there are  some people who do this consistently. There,9,0.4983511586635203,0.4820908549894014,0.0,1.0,0.0,0.1111111111111111,0.8888888888888888,0.0,0
+114.0,120.0,are some people who can connect with literally  anyone at any time. Those people are consistent,29,0.5008874361299467,0.49267276682215067,0.0,1.0,0.0,0.06896551724137931,0.9310344827586207,0.0,0
+120.0,126.0,supercommunicators. And what we've learned is  that the difference between us and them is only,29,0.50809259507699,0.40610487996823946,0.0,1.0,0.0,0.1724137931034483,0.8275862068965517,0.0,0
+126.0,131.0,a couple of skills that they recognize as skills  and that they practice until they become habits.,24,0.4963607460460347,0.47598818396968073,0.0,1.0,0.0,0.0,1.0,0.0,0
+131.0,136.0,Any of us can be a super communicator all the  time. We know how to do this. We know how to,6,0.5012771010070293,0.49894793138978083,0.0,1.0,0.0,0.0,1.0,0.0,0
+136.0,140.0,have a conversation with a stranger the same way  that we have a conversation with our best friend.,19,0.5119727998738055,0.4562686861481957,0.0,0.9473684210526315,0.05263157894736842,0.05263157894736842,0.9473684210526315,0.0,0
+140.0,147.0,"But we need to understand what the skills are that  allow us to do that. And once we do, it opens up a",33,0.5146710082352426,0.4490451894282227,0.0,0.9393939393939394,0.06060606060606061,0.15151515151515152,0.8484848484848485,0.0,1
+147.0,152.0,whole new world of how to communicate and connect  with other people. There are three different kinds,21,0.5058536057451408,0.3849148778527053,0.0,1.0,0.0,0.09523809523809523,0.8571428571428571,0.047619047619047616,0
+152.0,157.0,of conversations that we have most of the time  when we open our mouth. There's the practical,0,,,,,,,,,0
+157.0,162.0,"conversation, right, where we're talking about  making plans together. We're solving problems",0,,,,,,,,,0
+162.0,168.0,"together. And the goal in a conversation of of a  practical nature is really to answer a question,",25,0.5036664002134412,0.4858886301307516,0.0,1.0,0.0,0.0,1.0,0.0,0
+168.0,173.0,"to come to a resolution, to make a decision. But  next, there's also emotional conversations where",14,0.4901195461257635,0.5003360172231357,0.0,1.0,0.0,0.0,1.0,0.0,0
+173.0,178.0,I tell you what I'm feeling. And I don't want  you to solve my feelings. I don't want you to,0,,,,,,,,,0
+178.0,183.0,propose a plan on how we're going to fix my  feelings. What I want in that conversation is,0,,,,,,,,,0
+183.0,188.0,I want you to empathize. I want you to tell me you  understand what I'm feeling. You acknowledge these,16,0.49621581038841556,0.5191705902461421,0.0,0.9375,0.0625,0.0,1.0,0.0,0
+188.0,193.0,feelings that I'm having and they're completely  legitimate to have. and you know what it feels,24,0.4899527533006089,0.5173650623249475,0.0,1.0,0.0,0.0,0.9583333333333334,0.041666666666666664,0
+193.0,198.0,"like to have those. And then finally, there's the  social conversation, which is about how we relate",10,0.48166255383707474,0.484009360725638,0.0,1.0,0.0,0.0,1.0,0.0,0
+198.0,203.0,"to each other, how we relate to society, the  identities that are important to us. When someone",2,0.47649718743038527,0.3661775233246693,0.0,1.0,0.0,0.5,0.5,0.0,0
+203.0,207.0,"says something like, ""As a mom, the way that I  see this is that's a clue that they're having",19,0.4896447580849927,0.4295097945891769,0.05263157894736842,0.9473684210526315,0.0,0.15789473684210525,0.8421052631578947,0.0,0
+207.0,213.0,"a social conversation. They're identifying their  identity before they're giving you their thoughts,",29,0.49969301412210143,0.4922142989506011,0.0,1.0,0.0,0.034482758620689655,0.9655172413793104,0.0,0
+213.0,218.0,which means their identity has a role to play  in how this is going to unfold. And in a social,23,0.5013275675720275,0.4704702291340964,0.0,1.0,0.0,0.08695652173913043,0.9130434782608695,0.0,0
+218.0,223.0,"conversation, I'm not looking for a plan or  solution. I'm also not looking necessarily for",24,0.48824035457714615,0.5008111034062253,0.0,1.0,0.0,0.0,1.0,0.0,0
+223.0,229.0,"empathy. What I'm looking for is acknowledgement.  Somebody saying, ""Look, I understand that you sees",16,0.4943062643759673,0.03991797884356105,0.0,1.0,0.0,0.125,0.875,0.0,0
+229.0,234.0,the situation differently than I do because you're  a mom and I don't have kids. And that doesn't,0,,,,,,,,,0
+234.0,239.0,"necessarily mean we agree with each other, but I  acknowledge I validate that you have a perspective",0,,,,,,,,,0
+239.0,245.0,"on this that that I don't."" These three kinds  of conversations, the practical, the emotional,",13,0.4934687590972757,-3.068121198332875,0.0,1.0,0.0,0.6923076923076923,0.3076923076923077,0.0,2
+245.0,252.0,"and the social, they're all equally important. And  in a discussion, we will have all three different",34,0.5081859581684581,0.4627024504347587,0.0,0.9705882352941176,0.029411764705882353,0.029411764705882353,0.9705882352941176,0.0,1
+252.0,259.0,"kinds of conversations. But if I'm in a practical  mindset and you're in an emotional mindset,",33,0.49032485084530913,0.45208215588570444,0.0,1.0,0.0,0.09090909090909091,0.9090909090909091,0.0,0
+259.0,264.0,"then it's like two ships passing in the night,  right? You bring up a problem that you feel really",24,0.5082250585963782,0.44401130892249596,0.0,0.9583333333333334,0.041666666666666664,0.041666666666666664,0.9583333333333334,0.0,0
+264.0,269.0,bad about and I try and solve it for you and you  don't want my solution. you don't appreciate my,24,0.49919337346608916,0.4954029868911716,0.0,0.9583333333333334,0.041666666666666664,0.0,1.0,0.0,0
+269.0,275.0,"my my recommendations. What you really want is you  want me to say, ""Look, ah, that sounds like such",15,0.5080134890885677,0.46980509809705834,0.0,0.9333333333333333,0.06666666666666667,0.13333333333333333,0.8666666666666667,0.0,0
+275.0,281.0,"a rough day. I'm so sorry that you went through  that."" Um, and I'm just wondering, do do you want",0,,,,,,,,,0
+281.0,285.0,me to help you solve these problems or or do you  just need to let me know what you're feeling to,0,,,,,,,,,0
+285.0,289.0,get this off your off your chest? And what you'll  find is the other person will tell you what they,7,0.5065550005702072,0.3654901414220077,0.0,1.0,0.0,0.14285714285714285,0.8571428571428571,0.0,0
+289.0,293.0,"need. They'll tell you what kind of conversation  they want. They'll say something like, ""No, no,",19,0.49788153806591673,0.49929011610269897,0.0,1.0,0.0,0.0,1.0,0.0,0
+293.0,296.0,this isn't a big deal. I don't I don't need to  solve this. I just I just need to get it off my,15,0.50076604355897,-7.958731693365009,0.0,1.0,0.0,0.26666666666666666,0.7333333333333333,0.0,1
+296.0,301.0,chest. This is driving me crazy. It's when we get  aligned that we really hear each other and that,24,0.5065329914465573,0.40707420903871433,0.0,1.0,0.0,0.041666666666666664,0.9583333333333334,0.0,1
+301.0,307.0,we feel connected to each other. The matching  principle is a concept in psychology that says,28,0.5011571657883155,0.25721188870648526,0.0,1.0,0.0,0.17857142857142858,0.8214285714285714,0.0,0
+307.0,312.0,successful communication requires having the  same kind of conversation at the same time.,24,0.5078692547102921,0.4077228737200606,0.0,1.0,0.0,0.16666666666666666,0.8333333333333334,0.0,0
+312.0,317.0,"And in general, conversations fall into one of  three buckets. So these practical conversations,",24,0.4918412511246009,-0.03969370232212336,0.0,1.0,0.0,0.375,0.625,0.0,2
+317.0,321.0,"these emotional conversations, and these social  conversations. And so what the matching principle",14,0.48701018070642527,0.4712758596044725,0.0,1.0,0.0,0.0,1.0,0.0,0
+321.0,327.0,"says is that if I see that you're in a practical  mindset, I should have a practical conversation",0,,,,,,,,,0
+327.0,332.0,"with you, right? I should match you. Or if I'm  feeling really emotional, I should invite you to",0,,,,,,,,,0
+332.0,337.0,match me. And it raises this kind of interesting  question. How do we know what kind of conversation,7,0.4961364603722929,0.5043517038477792,0.0,1.0,0.0,0.0,1.0,0.0,0
+337.0,341.0,"is going on, particularly at the start of a  conversation? And there's a couple of skills",20,0.503851037813699,0.3839817833450969,0.0,1.0,0.0,0.3,0.7,0.0,1
+341.0,348.0,"that really help with this. One of them is asking  questions, but the other is listening to the kinds",33,0.5148088101826184,0.44137844066094306,0.0,1.0,0.0,0.12121212121212122,0.8787878787878788,0.0,1
+348.0,353.0,"of words that the person is using, right? Because  often times we will have what we think should be a",11,0.5269707403110478,0.4658381184294534,0.0,1.0,0.0,0.0,1.0,0.0,0
+353.0,358.0,"practical conversation. We're talking about the  budget for next quarter, but I say things like,",0,,,,,,,,,0
+358.0,363.0,"you know, I'm just I'm really worried about about  getting this budget right because if we don't,",22,0.5567427532650963,0.1696884401614455,0.0,0.6818181818181818,0.3181818181818182,0.2727272727272727,0.7272727272727273,0.0,0
+363.0,367.0,we're going to have to lay people off. And like I  just I just feel really anxious about that. I like,19,0.4563986144956546,0.46113694619047496,0.15789473684210525,0.8421052631578947,0.0,0.10526315789473684,0.8947368421052632,0.0,0
+367.0,372.0,"I I would hate to lay these people off. Like  they're my friends and I feel close to them,",24,0.49135280218768,0.4699370070268558,0.0,1.0,0.0,0.041666666666666664,0.9583333333333334,0.0,0
+372.0,374.0,"right? The words that I'm using, even  though we're talking about budgeting,",9,0.4740995060653813,0.4345257238223794,0.0,1.0,0.0,0.5555555555555556,0.4444444444444444,0.0,0
+374.0,378.0,"even though we're talking about planning, the  words that I'm using are emotional words. I'm",19,0.48349177202444327,0.4260770356368091,0.0,1.0,0.0,0.3684210526315789,0.631578947368421,0.0,0
+378.0,383.0,talking about what I feel. I'm mentioning that I'm  anxious or worried. I'm obviously showing that I'm,24,0.49501146595590484,0.4490071356472011,0.0,1.0,0.0,0.16666666666666666,0.8333333333333334,0.0,0
+383.0,388.0,thinking about the feelings of other people if  I'm going to have to lay them off. That's a clue,24,0.502386403768275,0.48330748721099726,0.0,1.0,0.0,0.08333333333333333,0.9166666666666666,0.0,0
+388.0,394.0,"that actually I'm in an emotional mindset, that  I need to have an emotional conversation. You,",29,0.49914376337719524,0.49143937839985635,0.0,1.0,0.0,0.0,1.0,0.0,0
+394.0,399.0,"as my boss, you need to acknowledge, yeah, look, I  I feel the same way. This is a totally legitimate",24,0.49220880461614885,0.060658993639602275,0.041666666666666664,0.9166666666666666,0.041666666666666664,0.4166666666666667,0.5833333333333334,0.0,2
+399.0,406.0,way to feel. We got to figure this out so we  don't have to do layoffs. When you match me and,33,0.5104971244036833,0.4525399134716205,0.0,1.0,0.0,0.09090909090909091,0.9090909090909091,0.0,0
+406.0,414.0,"you show me that you are hearing my emotions, I  suddenly feel calmer. I feel more welcome in this",39,0.5024232462646955,0.4605775959149003,0.0,1.0,0.0,0.10256410256410256,0.8974358974358975,0.0,0
+414.0,420.0,"conversation. And more importantly, I trust you  more. So when you say next, look, the best way to",27,0.48861014634465366,0.4216594480413477,0.0,1.0,0.0,0.07407407407407407,0.9259259259259259,0.0,0
+420.0,425.0,do this is to work through next quarter's numbers  and let's try and nail down what's realistic. In,24,0.4899895326036287,0.40057872209320244,0.041666666666666664,0.9583333333333334,0.0,0.125,0.875,0.0,0
+425.0,431.0,"other words, the best way to deal with these  emotions is to have a practical conversation.",29,0.5001185979232458,0.482231821480081,0.0,1.0,0.0,0.0,1.0,0.0,0
+431.0,436.0,"I'm willing to go there with you. Suddenly,  we're aligned. We're having the same kind of",24,0.5009259204987392,0.4870211120936721,0.0,1.0,0.0,0.0,1.0,0.0,0
+436.0,441.0,"conversation at the same moment. We fulfilled  the basic premise of the matching principle,",7,0.5031075462059349,0.4737255961111826,0.0,1.0,0.0,0.0,1.0,0.0,0
+441.0,446.0,which says that we have to have the same kind of  conversation at the same time in order to really,0,,,,,,,,,0
+446.0,452.0,hear each other. The best communicators aren't  born with the gift of gab. The best communicators,19,0.501022333461535,0.4997338880730117,0.0,1.0,0.0,0.0,1.0,0.0,0
+452.0,458.0,become the best communicators because they spend a  little bit more time thinking about communication,29,0.5024323514708146,0.47456012137014986,0.0,1.0,0.0,0.034482758620689655,0.9655172413793104,0.0,0
+458.0,463.0,because they spend a little bit more time trying  to understand how their words have an impact on,24,0.5068277672363415,0.46748711763785794,0.0,1.0,0.0,0.0,1.0,0.0,0
+463.0,470.0,others because they understand that the goal of  conversation is not to agree with each other. The,33,0.5099812906647287,0.464284962124193,0.0,1.0,0.0,0.030303030303030304,0.9696969696969697,0.0,0
+470.0,475.0,goal is simply to feel connected to each other.  And that might mean that we're going to vote for,18,0.502952688950471,0.48207524307967464,0.0,1.0,0.0,0.0,1.0,0.0,0
+475.0,479.0,different people. That might mean that we grew up  in different places. That might mean that we we,0,,,,,,,,,0
+479.0,486.0,"worship different gods. But if you feel like I am  genuinely listening to you, that I'm curious about",0,,,,,,,,,0
+486.0,490.0,"who you are, that I want to understand how you see  the world, and if I can speak in a way that helps",0,,,,,,,,,0
+490.0,496.0,"you understand how I see the world, that helps you  be curious about who I am, if for no other reason",16,0.49639728713956804,0.4588050666928565,0.0,0.9375,0.0625,0.0625,0.9375,0.0,0
+496.0,503.0,"than just because of this social reciprocity that  we all feel at that moment, we will feel connected",33,0.4959289608207845,0.5015704013078601,0.0,1.0,0.0,0.0,1.0,0.0,0
+503.0,508.0,to each other. The best thing that you can do is  you can have connections with other people. And,6,0.5098807466625922,0.4575505559509931,0.0,1.0,0.0,0.0,1.0,0.0,0
+508.0,513.0,the way that we have connections with other people  is through conversation. There is someone that you,3,0.49089407244940303,0.5391356683933843,0.0,1.0,0.0,0.0,1.0,0.0,0
+513.0,519.0,have not talked to in six months or two years that  you just think you just think they're great. You,29,0.500885592578761,0.448048332744735,0.06896551724137931,0.8620689655172413,0.06896551724137931,0.1724137931034483,0.8275862068965517,0.0,0
+519.0,524.0,"just think you've fallen out of touch. And if  you pick up the phone today and you call them,",24,0.5017572915563608,0.38390355483481403,0.0,1.0,0.0,0.08333333333333333,0.9166666666666666,0.0,0
+524.0,527.0,"the first three minutes might be a little  awkward, right? You might say, ""Hey, Jim,",11,0.497247147263707,0.49013781615788116,0.0,1.0,0.0,0.0,1.0,0.0,0
+527.0,531.0,I haven't talked to you in forever. And you know  what? I can't actually remember how many kids you,0,,,,,,,,,0
+531.0,536.0,"have and I'm not sure if your wife's name is Susan  or Elizabeth."" Right? Yeah, I might not remember.",0,,,,,,,,,0
+536.0,540.0,"But after those three minutes, you're going to  feel so close to each other. You're going to fall",19,0.5028409974326076,0.5066287226428748,0.0,0.9473684210526315,0.05263157894736842,0.10526315789473684,0.8947368421052632,0.0,0
+540.0,544.0,right back into that place where you're talking  to each other. You're sharing. You're listening,19,0.4890594079923753,0.3794343412382372,0.05263157894736842,0.9473684210526315,0.0,0.15789473684210525,0.7894736842105263,0.05263157894736842,0
+544.0,549.0,"to each other. You're getting curious about each  other. And by the end of that conversation, you're",24,0.4949025574975372,0.43714010355657296,0.041666666666666664,0.9166666666666666,0.041666666666666664,0.041666666666666664,0.875,0.08333333333333333,0
+549.0,555.0,"going to say, ""I'm so glad I gave Jim a call. I  can't believe it's taken me this long to do this.""",29,0.5011942736895011,0.46937313367118033,0.0,1.0,0.0,0.06896551724137931,0.896551724137931,0.034482758620689655,0
+555.0,561.0,"The best thing that you can do today is go have a  conversation. And the thing about conversations,",29,0.5173772426168322,0.43824626150103063,0.0,0.9310344827586207,0.06896551724137931,0.06896551724137931,0.9310344827586207,0.0,1
+561.0,566.0,and the thing about being a super communicator  is it is not because you are magical. It is not,24,0.49818119119829857,0.38643135880553875,0.0,0.9583333333333334,0.041666666666666664,0.16666666666666666,0.8333333333333334,0.0,0
+566.0,572.0,because you are born with certain skills. It's  simply because you think a little bit deeper about,13,0.49143952837725907,0.47376831418186605,0.0,1.0,0.0,0.0,1.0,0.0,0
+572.0,579.0,"conversation and communication. You practice some  basic skills like asking deep questions, proving",0,,,,,,,,,0
+579.0,583.0,"that you're listening, trying to figure out what  kind of conversation is happening right now. And",0,,,,,,,,,0
+583.0,594.0,you practice those until they become habits.  And then suddenly you can connect with anyone.,23,0.4960370250350024,0.5031757229020815,0.0,1.0,0.0,0.0,1.0,0.0,0
+594.0,597.0,Want to support the channel? Join the Big Think,0,,,,,,,,,0
+597.0,602.2693333333333,Members community where you get  access to videos early ad free.,0,,,,,,,,,0
