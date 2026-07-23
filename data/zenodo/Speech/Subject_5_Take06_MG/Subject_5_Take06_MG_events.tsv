@@ -1,0 +1,2482 @@
+onset	duration	event_type	mau	mas	kan	kas	ort	rftag	lemma	token
+0	0.397104166666667	word	n/a	z aI t.d e: m	z aI t d e: m	z aI t . d e: m	seitdem	CONJ.SubFin	seitdem	1
+0	0.127104166666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	1
+0.127125	0.109979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	1
+0.237125	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	1
+0.267125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	1
+0.297125	0.0499791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	1
+0.347125	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	1
+0.397125	0.119979166666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	2
+0.397125	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	2
+0.427125	0.0899791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	2
+0.517125	0.0599791666666667	word	n/a	I n	? I n	? I n	in	APPR	in	3
+0.517125	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	3
+0.547125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	3
+0.577125	0.459979166666667	word	n/a	O l.d n.b U6 k	? O l d @ n b U 6 k	? O l . d @ n . b U6 k	Oldenburg	N.Name.Dat.Sg.Neut	Oldenburg	4
+0.577125	0.109979166666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	4
+0.687125	0.0499791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	4
+0.737125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	4
+0.767125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	4
+0.797125	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	4
+0.827125	0.0499791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	4
+0.877125	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	4
+0.947125	0.0899791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	4
+1.037125	0.279979166666667	word	n/a	v o:.n @	v o: n @	v o: . n @	wohne	VFIN.Full.1.Sg.Pres.Ind	wohnen	5
+1.037125	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	5
+1.077125	0.109979166666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	5
+1.187125	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	5
+1.227125	0.0899791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	5
+1.317125	0.109979166666667	word	n/a	b I n	b I n	b I n	bin	VFIN.Aux.1.Sg.Pres.Ind	sein	6
+1.317125	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	6
+1.347125	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	6
+1.387125	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	6
+1.427125	0.0999791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	7
+1.427125	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	7
+1.457125	0.0699791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	7
+1.527125	0.189979166666667	word	n/a	? aI n	? aI n	? aI n	ein	ART.Indef.Nom.Sg.Masc	eine	8
+1.527125	0.0399791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	8
+1.567125	0.0999791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	8
+1.667125	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	8
+1.717125	0.149979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1.867125	0.889979166666667	word	n/a	a p.z o.l u:.t 6	? a p z o l u: t 6	? a p . z o . l u: . t 6	absoluter	ADJA.Pos.Nom.Sg.Masc	absolut	9
+1.867125	0.269979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	9
+2.137125	0.0499791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	9
+2.187125	0.129979166666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	9
+2.317125	0.109979166666667	phoneme	o	n/a	n/a	n/a	n/a	n/a	n/a	9
+2.427125	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	9
+2.457125	0.0999791666666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	9
+2.557125	0.0999791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	9
+2.657125	0.0999791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	9
+2.757125	0.319979166666667	word	n/a	z U S.i	z U S i	z U S . i	Sushi	N.Reg.Nom.Sg.Neut	Sushi	10
+2.757125	0.0799791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	10
+2.837125	0.0699791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	10
+2.907125	0.0899791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	10
+2.997125	0.0799791666666667	phoneme	i	n/a	n/a	n/a	n/a	n/a	n/a	10
+3.077125	0.0899791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+3.167125	0.199979166666667	word	n/a	f a n	f a n	f a n	Fan	N.Reg.Nom.Sg.Masc	Fan	11
+3.167125	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	11
+3.197125	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	11
+3.297125	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	11
+3.367125	0.529979166666667	word	n/a	g @.v O6.d @ n	g @ v O 6 d @ n	g @ . v O6 . d @ n	geworden	VPP.Aux.Psp	werden	12
+3.367125	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	12
+3.397125	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	12
+3.457125	0.0499791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	12
+3.507125	0.0999791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	12
+3.607125	0.0799791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	12
+3.687125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	12
+3.717125	0.149979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	12
+3.867125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	12
+3.897125	0.909979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+4.807125	0.509979166666667	word	n/a	? E: m	? E: m	? E: m	ähm	ITJ	ähm	13
+4.807125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	13
+4.84425	0.429979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	13
+5.27425	0.0428541666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	13
+5.317125	0.579979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+5.897125	0.1988125	word	n/a	? a l.z o:	? a l z o:	? a l . z o:	also	ADV	also	14
+5.897125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	14
+5.93425	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	14
+5.97425	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	14
+6.01425	0.0299791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	14
+6.04425	0.0516875	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	14
+6.09595833333333	0.367104166666667	word	n/a	? e:6 s t.m a: l	? e: 6 s t m a: l	? e:6 s t . m a: l	erstmal	ADV	erstmal	15
+6.09595833333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	15
+6.13308333333333	0.0699791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	15
+6.20308333333333	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	15
+6.25308333333333	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	15
+6.31308333333333	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	15
+6.34308333333333	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	15
+6.38308333333333	0.0499791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	15
+6.43308333333333	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	15
+6.46308333333333	0.349979166666667	word	n/a	I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	16
+6.46308333333333	0.0799791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	16
+6.54308333333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	16
+6.57308333333333	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	16
+6.60308333333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	16
+6.63308333333333	0.179979166666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	16
+6.81308333333333	0.209979166666667	word	n/a	h a t.@	h a t @	h a t . @	hatte	VFIN.Aux.3.Sg.Past.Ind	haben	17
+6.81308333333333	0.0599791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	17
+6.87308333333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	17
+6.92308333333333	0.0699791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	17
+6.99308333333333	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	17
+7.02308333333333	0.139979166666667	word	n/a	m a n	m a n	m a n	man	PRO.Indef.Subst.Nom.Sg.*	man	18
+7.02308333333333	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	18
+7.07308333333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	18
+7.12308333333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	18
+7.16308333333333	0.0999791666666667	word	n/a	a	d a	d a	da	ADV	da	19
+7.16308333333333	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	19
+7.26308333333333	0.159979166666667	word	n/a	g a: r	g a: r	g a: r	gar	ADV	gar	20
+7.26308333333333	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	20
+7.29308333333333	0.0999791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	20
+7.39308333333333	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	20
+7.42308333333333	0.199979166666667	word	n/a	k aI.n @	k aI n @	k aI . n @	keine	PRO.Indef.Attr.Acc.Pl.Masc	keine	21
+7.42308333333333	0.0499791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	21
+7.47308333333333	0.0399791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	21
+7.51308333333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	21
+7.54308333333333	0.0799791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	21
+7.62308333333333	0.709979166666667	word	n/a	b @.r y:.r U s.p U N k.t @	b @ r y: r U N s p U N k t @	b @ . r y: . r U N s . p U N k . t @	Berührungspunkte	N.Reg.Acc.Pl.Masc	Berührungspunkt	22
+7.62308333333333	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	22
+7.65308333333333	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	22
+7.71308333333333	0.0499791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	22
+7.76308333333333	0.0399791666666667	phoneme	y:	n/a	n/a	n/a	n/a	n/a	n/a	22
+7.80308333333333	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	22
+7.83308333333333	0.159979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	22
+7.99308333333333	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	22
+8.03308333333333	0.0499791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	22
+8.08308333333333	0.0899791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	22
+8.17308333333333	0.0499791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	22
+8.22308333333333	0.0299791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	22
+8.25308333333333	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	22
+8.28308333333333	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	22
+8.33308333333333	0.249979166666667	word	n/a	m I t	m I t	m I t	mit	APPR	mit	23
+8.33308333333333	0.0999791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	23
+8.43308333333333	0.0799791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	23
+8.51308333333333	0.0699791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	23
+8.58308333333333	0.229979166666667	word	n/a	m I t	m I t	m I t	mit	APPR	mit	24
+8.58308333333333	0.0999791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	24
+8.68308333333333	0.0899791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	24
+8.77308333333333	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	24
+8.81308333333333	0.259979166666667	word	n/a	U n s	? U n s	? U n s	uns	PRO.Pers.Subst.1.Dat.Pl.*	sie	25
+8.81308333333333	0.0999791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	25
+8.91308333333333	0.109979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	25
+9.02308333333333	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	25
+9.07308333333333	0.0408333333333333	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+9.1139375	0.337104166666667	word	n/a	? E:	? E:	? E:	äh	ITJ	äh	26
+9.1139375	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	26
+9.1510625	0.299979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	26
+9.4510625	0.0799791666666667	word	n/a	O p	? O p	? O p	ob	APPR	ob	27
+9.4510625	0.0299791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	27
+9.4810625	0.0499791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	27
+9.5310625	0.159979166666667	word	n/a	b aI	b aI	b aI	bei	APPR	bei	28
+9.5310625	0.0899791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	28
+9.6210625	0.0699791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	28
+9.6910625	0.119979166666667	word	n/a	U n s	? U n s	? U n s	uns	PRO.Pers.Subst.1.Dat.Pl.*	sie	29
+9.6910625	0.0399791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	29
+9.7310625	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	29
+9.7710625	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	29
+9.8110625	0.0899791666666667	word	n/a	I m	? I m	? I m	im	APPRART.Dat.Sg.Neut	in	30
+9.8110625	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	30
+9.8510625	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	30
+9.9010625	0.329979166666667	word	n/a	d O6 f	d O 6 f	d O6 f	Dorf	N.Reg.Dat.Sg.Neut	Dorf	31
+9.9010625	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	31
+9.9610625	0.179979166666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	31
+10.1410625	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	31
+10.1910625	0.0399791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	31
+10.2310625	0.189979166666667	word	n/a	o:.d 6	? o: d 6	? o: . d 6	oder	CONJ.Coord	oder	32
+10.2310625	0.0999791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	32
+10.3310625	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	32
+10.3610625	0.0599791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	32
+10.4210625	0.109979166666667	word	n/a	b aI	b aI	b aI	bei	APPR	bei	33
+10.4210625	0.0699791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	33
+10.4910625	0.0399791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	33
+10.5310625	0.189979166666667	word	n/a	U n s	? U n s	? U n s	uns	PRO.Pers.Subst.1.Dat.Pl.*	sie	34
+10.5310625	0.0699791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	34
+10.6010625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	34
+10.6310625	0.0899791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	34
+10.7210625	0.149979166666667	word	n/a	I n.6	? I n 6	? I n . 6	inner	ADJD.Pos	<unknown>	35
+10.7210625	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	35
+10.7510625	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	35
+10.8110625	0.0599791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	35
+10.8710625	0.389979166666667	word	n/a	n e: C s.t @ n	n E: C s t @ n	n E: C s . t @ n	nächsten	ADJA.Sup.Dat.Sg.Fem	nah	36
+10.8710625	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	36
+10.9310625	0.0999791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	36
+11.0310625	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	36
+11.0610625	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	36
+11.1210625	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	36
+11.1510625	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	36
+11.2110625	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	36
+11.2610625	0.609979166666667	word	n/a	g r o: s.S t a t	g r o: s S t a t	g r o: s . S t a t	Großstadt	N.Reg.Dat.Sg.Fem	Großstadt	37
+11.2610625	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	37
+11.2910625	0.0599791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	37
+11.3510625	0.0799791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	37
+11.4310625	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	37
+11.4710625	0.0299791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	37
+11.5010625	0.0899791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	37
+11.5910625	0.159979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	37
+11.7510625	0.119979166666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	37
+11.8710625	0.0499791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+11.9210625	0.519979166666667	word	n/a	g r o: s.S t a t	g r o: s S t a t	g r o: s . S t a t	Großstadt	N.Reg.Acc.Sg.Fem	Großstadt	38
+11.9210625	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	38
+11.9510625	0.0999791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	38
+12.0510625	0.109979166666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	38
+12.1610625	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	38
+12.1910625	0.0299791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	38
+12.2210625	0.0899791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	38
+12.3110625	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	38
+12.3910625	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	38
+12.4410625	0.218958333333333	word	n/a	? aU x	? aU x	? aU x	auch	ADV	auch	39
+12.4410625	0.0499791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	39
+12.4910625	0.119979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	39
+12.6110625	0.0489583333333333	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	39
+12.6600416666667	0.4070625	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+13.067125	0.157104166666667	word	n/a	? I n	? I n	? I n	in	APPR	in	40
+13.067125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	40
+13.10425	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	40
+13.14425	0.0799791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	40
+13.22425	0.462854166666667	word	n/a	k l a m.6 n	k l a m 6 n	k l a m . 6 n	Klammern	N.Reg.Dat.Pl.Fem	Klammer	41
+13.22425	0.0399791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	41
+13.26425	0.0699791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	41
+13.33425	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	41
+13.40425	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	41
+13.46425	0.149979166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	41
+13.61425	0.0728541666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	41
+13.687125	0.369979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+14.057125	0.340020833333333	word	n/a	? E: m	? E: m	? E: m	ähm	ITJ	ähm	42
+14.057125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	42
+14.09425	0.129979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	42
+14.22425	0.172895833333333	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	42
+14.3971666666667	0.5999375	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+14.997125	0.127104166666667	word	n/a	d a	d a	d a	da	ADV	da	43
+14.997125	0.0471041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	43
+15.04425	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	43
+15.12425	0.249979166666667	word	n/a	g a: p s	g a: p s	g a: p s	gabs	ADJD.Pos	<unknown>	44
+15.12425	0.0499791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	44
+15.17425	0.109979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	44
+15.28425	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	44
+15.31425	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	44
+15.37425	0.459979166666667	word	n/a	I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	45
+15.37425	0.0699791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	45
+15.44425	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	45
+15.47425	0.0499791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	45
+15.52425	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	45
+15.55425	0.279979166666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	45
+15.83425	0.189979166666667	word	n/a	n u:6	n u: 6	n u:6	nur	ADV	nur	46
+15.83425	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	46
+15.89425	0.0699791666666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	46
+15.96425	0.0599791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	46
+16.02425	0.109979166666667	word	n/a	d i:	d i:	d i:	die	ART.Def.Acc.Pl.Neut	die	47
+16.02425	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	47
+16.05425	0.0799791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	47
+16.13425	0.659979166666667	word	n/a	n O6.m a: l n	n O 6 m a: l @ n	n O6 . m a: . l @ n	normalen	ADJA.Pos.Acc.Pl.Neut	normal	48
+16.13425	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	48
+16.18425	0.0499791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	48
+16.23425	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	48
+16.26425	0.0799791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	48
+16.34425	0.169979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	48
+16.51425	0.0699791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	48
+16.58425	0.209979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	48
+16.79425	0.139979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+16.93425	0.649979166666667	word	n/a	r E s.t o.r a: s	r E s t o r a: s	r E s . t o . r a: s	Restaurants	N.Reg.Acc.Pl.Neut	Restaurant	49
+16.93425	0.109979166666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	49
+17.04425	0.0499791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	49
+17.09425	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	49
+17.12425	0.0699791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	49
+17.19425	0.0499791666666667	phoneme	o	n/a	n/a	n/a	n/a	n/a	n/a	49
+17.24425	0.0399791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	49
+17.28425	0.209979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	49
+17.49425	0.0899791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	49
+17.58425	0.239979166666667	word	n/a	k l a: r	k l a: r	k l a: r	klar	ADJD.Pos	klar	50
+17.58425	0.0599791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	50
+17.64425	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	50
+17.68425	0.109979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	50
+17.79425	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	50
+17.82425	0.219979166666667	word	n/a	g a: p s	g a: p s	g a: p s	gabs	ADJD.Pos	<unknown>	51
+17.82425	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	51
+17.85425	0.0699791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	51
+17.92425	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	51
+17.95425	0.0899791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	51
+18.04425	0.269979166666667	word	n/a	I6 N.v o:	? I 6 g @ n t v o:	? I6 . g @ n t . v o:	irgendwo	ADV	irgendwo	52
+18.04425	0.0699791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	52
+18.11425	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	52
+18.14425	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	52
+18.17425	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	52
+18.20425	0.109979166666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	52
+18.31425	0.0599791666666667	word	n/a	n	? aI n	? aI n	ein	CARD	eins	53
+18.31425	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	53
+18.37425	0.639979166666667	word	n/a	g r i:.C @ n	g r i: C @ n	g r i: . C @ n	Griechen	N.Reg.Nom.Pl.Masc	Grieche	54
+18.37425	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	54
+18.41425	0.0499791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	54
+18.46425	0.109979166666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	54
+18.57425	0.0499791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	54
+18.62425	0.339979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	54
+18.96425	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	54
+19.01425	0.6528125	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+19.6670833333333	0.645875	word	n/a	? a:.b 6	? a: b 6	? a: . b 6	aber	ADV	aber	55
+19.6670833333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	55
+19.7042083333333	0.199979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	55
+19.9042083333333	0.0499791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	55
+19.9542083333333	0.35875	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	55
+20.3129791666667	0.284083333333333	word	n/a	? E: m	? E: m	? E: m	ähm	ITJ	ähm	56
+20.3129791666667	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	56
+20.3501041666667	0.139979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	56
+20.4901041666667	0.106958333333333	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	56
+20.5970833333333	0.167104166666667	word	n/a	? E s	? E s	? E s	es	PRO.Pers.Subst.3.Nom.Sg.Neut	sie	57
+20.5970833333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	57
+20.6342083333333	0.0599791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	57
+20.6942083333333	0.0699791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	57
+20.7642083333333	0.189979166666667	word	n/a	g a: p	g a: p	g a: p	gab	VFIN.Full.3.Sg.Past.Ind	geben	58
+20.7642083333333	0.0599791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	58
+20.8242083333333	0.0999791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	58
+20.9242083333333	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	58
+20.9542083333333	0.0999791666666667	word	n/a	aU x	? aU x	? aU x	auch	ADV	auch	59
+20.9542083333333	0.0599791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	59
+21.0142083333333	0.0399791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	59
+21.0542083333333	0.189979166666667	word	n/a	n I C t	n I C t	n I C t	nicht	PART.Neg	nicht	60
+21.0542083333333	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	60
+21.1142083333333	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	60
+21.1542083333333	0.0599791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	60
+21.2142083333333	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	60
+21.2442083333333	0.159979166666667	word	n/a	I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	61
+21.2442083333333	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	61
+21.2742083333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	61
+21.3042083333333	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	61
+21.3342083333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	61
+21.3642083333333	0.0399791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	61
+21.4042083333333	0.129979166666667	word	n/a	n	? aI n	? aI n	ein	ART.Indef.Nom.Sg.Neut	eine	62
+21.4042083333333	0.129979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	62
+21.5342083333333	0.0499791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+21.5842083333333	1.01997916666667	word	n/a	S t e.a x.h u: s	S t e a x h u: s @	S t e . a x . h u: . s @	Steakhouse	N.Reg.Nom.Sg.Neut	<unknown>	63
+21.5842083333333	0.0299791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	63
+21.6142083333333	0.129979166666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	63
+21.7442083333333	0.289979166666667	phoneme	e	n/a	n/a	n/a	n/a	n/a	n/a	63
+22.0342083333333	0.0899791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	63
+22.1242083333333	0.0499791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	63
+22.1742083333333	0.0599791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	63
+22.2342083333333	0.329979166666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	63
+22.5642083333333	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	63
+22.6042083333333	0.169979166666667	word	n/a	o:6	? o: d 6	? o: . d 6	oder	CONJ.Coord	oder	64
+22.6042083333333	0.0899791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	64
+22.6942083333333	0.0799791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	64
+22.7742083333333	0.199979166666667	word	n/a	I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	65
+22.7742083333333	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	65
+22.8242083333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	65
+22.8542083333333	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	65
+22.8842083333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	65
+22.9142083333333	0.0599791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	65
+22.9742083333333	0.105770833333333	word	n/a	z O	z O	z O	so	ADV	so	66
+22.9742083333333	0.0499791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	66
+23.0242083333333	0.0557708333333333	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	66
+23.08	0.147104166666667	word	n/a	v a s	v a s	v a s	was	PRO.Indef.Attr.*.*.Neut	was	67
+23.08	0.0371041666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	67
+23.117125	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	67
+23.187125	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	67
+23.227125	0.699979166666667	word	n/a	b @.z O n.d @.r @ s	b @ z O n d @ r @ s	b @ . z O n . d @ . r @ s	besonderes	ADJA.Pos.Acc.Sg.Neut	besonder	68
+23.227125	0.0799791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.307125	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.337125	0.0499791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.387125	0.0999791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.487125	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.547125	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.587125	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.617125	0.0599791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.677125	0.0999791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.777125	0.149979166666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	68
+23.927125	0.289979166666667	word	n/a	? U n t	? U n t	? U n t	und	CONJ.Coord	und	69
+23.927125	0.0499791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	69
+23.977125	0.109979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	69
+24.087125	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	69
+24.157125	0.0599791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	69
+24.217125	0.460020833333333	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	70
+24.217125	0.419979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	70
+24.637125	0.0400208333333333	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	70
+24.6771666666667	1.6670625	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+26.34425	0.299979166666667	word	n/a	n a: x.d e: m	n a: x d e: m	n a: x . d e: m	nachdem	CONJ.SubFin	nachdem	71
+26.34425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	71
+26.37425	0.0599791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	71
+26.43425	0.0599791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	71
+26.49425	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	71
+26.52425	0.0699791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	71
+26.59425	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	71
+26.64425	0.0699791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	72
+26.64425	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	72
+26.67425	0.0399791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	72
+26.71425	0.189979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	73
+26.71425	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	73
+26.74425	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	73
+26.82425	0.0799791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	73
+26.90425	0.489979166666667	word	n/a	z o:.ts u.z a: N	z o: ts u z a: g @ n	z o: . t s u . z a: . g @ n	sozusagen	ADV	sozusagen	74
+26.90425	0.0499791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	74
+26.95425	0.0699791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	74
+27.02425	0.109979166666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	74
+27.13425	0.0399791666666667	phoneme	u	n/a	n/a	n/a	n/a	n/a	n/a	74
+27.17425	0.0299791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	74
+27.20425	0.159979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	74
+27.36425	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	74
+27.39425	0.559979166666667	word	n/a	p r aI s.g @.g e: m	p r aI s g @ g e: b @ n	p r aI s . g @ . g e: . b @ n	preisgegeben	VPP.Full.Psp	preisgeben	75
+27.39425	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.42425	0.0699791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.49425	0.109979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.60425	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.66425	0.0799791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.74425	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.77425	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.80425	0.0799791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.88425	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	75
+27.95425	0.249979166666667	word	n/a	h a:.b @	h a: b @	h a: . b @	habe	VFIN.Aux.1.Sg.Pres.Ind	haben	76
+27.95425	0.0599791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	76
+28.01425	0.109979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	76
+28.12425	0.0499791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	76
+28.17425	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	76
+28.20425	0.179979166666667	word	n/a	d a s	d a s	d a s	dass	CONJ.SubFin	dass	77
+28.20425	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	77
+28.24425	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	77
+28.31425	0.0699791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	77
+28.38425	0.0699791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	78
+28.38425	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	78
+28.42425	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	78
+28.45425	0.149979166666667	word	n/a	n a: x	n a: x	n a: x	nach	APPR	nach	79
+28.45425	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	79
+28.50425	0.0499791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	79
+28.55425	0.0499791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	79
+28.60425	0.419979166666667	word	n/a	? O l.d n.b U6 k	? O l d @ n b U 6 k	? O l . d @ n . b U6 k	Oldenburg	N.Name.Dat.Sg.Neut	Oldenburg	80
+28.60425	0.0699791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	80
+28.67425	0.0399791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	80
+28.71425	0.0899791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	80
+28.80425	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	80
+28.83425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	80
+28.86425	0.0399791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	80
+28.90425	0.0499791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	80
+28.95425	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	80
+28.99425	0.0299791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	80
+29.02425	0.129979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+29.15425	0.449979166666667	word	n/a	ts i:.@	ts i: @	t s i: . @	ziehe	VFIN.Full.1.Sg.Pres.Ind	ziehen	81
+29.15425	0.0599791666666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	81
+29.21425	0.169979166666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	81
+29.38425	0.219979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	81
+29.60425	0.189979166666667	word	n/a	U n t	? U n t	? U n t	und	CONJ.Coord	und	82
+29.60425	0.0999791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	82
+29.70425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	82
+29.73425	0.0599791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	82
+29.79425	0.0999791666666667	word	n/a	h i:6	h i: 6	h i:6	hier	ADV	hier	83
+29.79425	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	83
+29.82425	0.0399791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	83
+29.86425	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	83
+29.89425	0.109979166666667	word	n/a	aU x	? aU x	? aU x	auch	ADV	auch	84
+29.89425	0.0599791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	84
+29.95425	0.0499791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	84
+30.00425	0.439979166666667	word	n/a	a n.f a N.@	? a n f a N @	? a n . f a N . @	anfange	VFIN.Full.1.Sg.Pres.Ind	anfangen	85
+30.00425	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	85
+30.08425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	85
+30.11425	0.0499791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	85
+30.16425	0.0899791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	85
+30.25425	0.0899791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	85
+30.34425	0.0999791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	85
+30.44425	0.0999791666666667	word	n/a	ts u	ts u	t s u	zu	PART.Zu	zu	86
+30.44425	0.0499791666666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	86
+30.49425	0.0499791666666667	phoneme	u	n/a	n/a	n/a	n/a	n/a	n/a	86
+30.54425	0.552854166666667	word	n/a	S t u.d i:6 n	S t u d i: r @ n	S t u . d i: . r @ n	studieren	VINF.Full	studieren	87
+30.54425	0.0599791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	87
+30.60425	0.0999791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	87
+30.70425	0.109979166666667	phoneme	u	n/a	n/a	n/a	n/a	n/a	n/a	87
+30.81425	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	87
+30.84425	0.0699791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	87
+30.91425	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	87
+30.98425	0.112854166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	87
+31.097125	0.499979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+31.597125	0.117104166666667	word	n/a	b I n	b I n	b I n	bin	VFIN.Aux.1.Sg.Pres.Ind	sein	88
+31.597125	0.0371041666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	88
+31.63425	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	88
+31.68425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	88
+31.71425	0.0628541666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	89
+31.71425	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	89
+31.74425	0.0328541666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	89
+31.777125	0.127104166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	90
+31.777125	0.0371041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	90
+31.81425	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	90
+31.87425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	90
+31.90425	0.0599791666666667	word	n/a	m I	m I t	m I t	mit	APPR	mit	91
+31.90425	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	91
+31.93425	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	91
+31.96425	0.139979166666667	word	n/a	n E6	n E 6	n E6	ner	ADJA.Pos.Dat.Sg.Fem	<unknown>	92
+31.96425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	92
+31.99425	0.0399791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	92
+32.03425	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	92
+32.10425	0.479979166666667	word	n/a	f r OY.n I n	f r OY n d I n	f r OY n . d I n	Freundin	N.Reg.Dat.Sg.Fem	Freundin	93
+32.10425	0.0699791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	93
+32.17425	0.0799791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	93
+32.25425	0.139979166666667	phoneme	OY	n/a	n/a	n/a	n/a	n/a	n/a	93
+32.39425	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	93
+32.43425	0.0899791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	93
+32.52425	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	93
+32.58425	0.159979166666667	word	n/a	n a: x	n a: x	n a: x	nach	APPR	nach	94
+32.58425	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	94
+32.62425	0.0399791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	94
+32.66425	0.0799791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	94
+32.74425	0.339979166666667	word	n/a	O l.d n.b U6 k	? O l d @ n b U 6 k	? O l . d @ n . b U6 k	Oldenburg	N.Name.Dat.Sg.Neut	Oldenburg	95
+32.74425	0.0799791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	95
+32.82425	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	95
+32.85425	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	95
+32.88425	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	95
+32.93425	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	95
+32.96425	0.0399791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	95
+33.00425	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	95
+33.03425	0.0499791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	95
+33.08425	0.41975	word	n/a	g @.f a:6 n	g @ f a: r @ n	g @ . f a: . r @ n	gefahren	VPP.Full.Psp	fahren	96
+33.08425	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	96
+33.12425	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	96
+33.18425	0.0599791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	96
+33.24425	0.179979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	96
+33.42425	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	96
+33.45425	0.04975	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	96
+33.5040208333333	0.127104166666667	word	n/a	? U n	? U n t	? U n t	und	CONJ.Coord	und	97
+33.5040208333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	97
+33.5411458333333	0.0599791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	97
+33.6011458333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	97
+33.6311458333333	0.0359583333333333	word	n/a	n	d a n	d a n	dann	ADV	dann	98
+33.6311458333333	0.0359583333333333	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	98
+33.667125	0.177104166666667	word	n/a	h a: m	h a: b @ n	h a: . b @ n	haben	VFIN.Aux.1.Pl.Pres.Ind	haben	99
+33.667125	0.0471041666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	99
+33.71425	0.0599791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	99
+33.77425	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	99
+33.84425	0.15175	word	n/a	v i:6	v i: 6	v i:6	wir	PRO.Pers.Subst.1.Nom.Pl.*	sie	100
+33.84425	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	100
+33.87425	0.0399791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	100
+33.91425	0.08175	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	100
+33.9960208333333	0.247104166666667	word	n/a	? aI n.f a h	? aI n f a x	? aI n . f a x	einfach	ADV	einfach	101
+33.9960208333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	101
+34.0331458333333	0.0399791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	101
+34.0731458333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	101
+34.1031458333333	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	101
+34.1331458333333	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	101
+34.2131458333333	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	101
+34.2431458333333	0.129979166666667	word	n/a	m a: l	m a: l	m a: l	mal	ADV	mal	102
+34.2431458333333	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	102
+34.2831458333333	0.0599791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	102
+34.3431458333333	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	102
+34.3731458333333	0.639979166666667	word	n/a	? aU s.p r o.b i:6 t	? aU s p r o b i: 6 t	? aU s . p r o . b i:6 t	ausprobiert	ADJD.Pos	ausprobiert	103
+34.3731458333333	0.0999791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.4731458333333	0.0899791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.5631458333333	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.6231458333333	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.6531458333333	0.0599791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.7131458333333	0.0699791666666667	phoneme	o	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.7831458333333	0.0399791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.8231458333333	0.0599791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.8831458333333	0.0799791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	103
+34.9631458333333	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	103
+35.0131458333333	0.389979166666667	word	n/a	z U S.i	z U S i	z U S . i	Sushi	N.Reg.Acc.Sg.Neut	Sushi	104
+35.0131458333333	0.0899791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	104
+35.1031458333333	0.119979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	104
+35.2231458333333	0.0899791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	104
+35.3131458333333	0.0899791666666667	phoneme	i	n/a	n/a	n/a	n/a	n/a	n/a	104
+35.4031458333333	0.169979166666667	word	n/a	ts u	ts u	t s u	zu	PART.Zu	zu	105
+35.4031458333333	0.129979166666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	105
+35.5331458333333	0.0399791666666667	phoneme	u	n/a	n/a	n/a	n/a	n/a	n/a	105
+35.5731458333333	0.539979166666667	word	n/a	@.s n	? E s @ n	? E s . @ n	essen	VINF.Full	essen	106
+35.5731458333333	0.239979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	106
+35.8131458333333	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	106
+35.8731458333333	0.239979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	106
+36.1131458333333	0.378854166666667	word	n/a	U n t	? U n t	? U n t	und	CONJ.Coord	und	107
+36.1131458333333	0.209979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	107
+36.3231458333333	0.129979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	107
+36.4531458333333	0.0388541666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	107
+36.4920208333333	0.397104166666667	word	n/a	? E:	? E:	? E:	äh	ITJ	äh	108
+36.4920208333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	108
+36.5291458333333	0.359979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	108
+36.8891458333333	0.129979166666667	word	n/a	? I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	109
+36.8891458333333	0.0399791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	109
+36.9291458333333	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	109
+36.9591458333333	0.0599791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	109
+37.0191458333333	0.229979166666667	word	n/a	k a n.t @	k a n t @	k a n . t @	kannte	VFIN.Full.1.Sg.Past.Ind	kennen	110
+37.0191458333333	0.0999791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	110
+37.1191458333333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	110
+37.1491458333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	110
+37.1791458333333	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	110
+37.2091458333333	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	110
+37.2491458333333	0.199979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Acc.Sg.Neut	die	111
+37.2491458333333	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	111
+37.3091458333333	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	111
+37.3691458333333	0.0799791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	111
+37.4491458333333	0.309979166666667	word	n/a	f o:6.e:6	f o: 6 h e: 6	f o:6 . h e:6	vorher	ADV	vorher	112
+37.4491458333333	0.0399791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	112
+37.4891458333333	0.109979166666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	112
+37.5991458333333	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	112
+37.6391458333333	0.0599791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	112
+37.6991458333333	0.0599791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	112
+37.7591458333333	0.119979166666667	word	n/a	m 6	? I m 6	? I m . 6	immer	ADV	immer	113
+37.7591458333333	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	113
+37.8291458333333	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	113
+37.8791458333333	0.149979166666667	word	n/a	m a: l	m a: l	m a: l	mal	ADV	mal	114
+37.8791458333333	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	114
+37.9191458333333	0.0699791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	114
+37.9891458333333	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	114
+38.0291458333333	0.0999791666666667	word	n/a	z O	z O	z O	so	ADV	so	115
+38.0291458333333	0.0699791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	115
+38.0991458333333	0.0299791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	115
+38.1291458333333	0.199979166666667	word	n/a	f O m	f O m	f O m	vom	APPRART.Dat.Sg.Masc	von	116
+38.1291458333333	0.0699791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	116
+38.1991458333333	0.0299791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	116
+38.2291458333333	0.0999791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	116
+38.3291458333333	0.579979166666667	word	n/a	d I s.k aU n.t 6	d I s k aU n t 6	d I s . k aU n . t 6	Discounter	N.Reg.Dat.Sg.Masc	Discounter	117
+38.3291458333333	0.0499791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	117
+38.3791458333333	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	117
+38.4191458333333	0.0999791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	117
+38.5191458333333	0.139979166666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	117
+38.6591458333333	0.119979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	117
+38.7791458333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	117
+38.8191458333333	0.0599791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	117
+38.8791458333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	117
+38.9091458333333	0.139979166666667	word	n/a	h a t	h a t	h a t	hat	VFIN.Aux.3.Sg.Pres.Ind	haben	118
+38.9091458333333	0.0399791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	118
+38.9491458333333	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	118
+39.0191458333333	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	118
+39.0491458333333	0.169979166666667	word	n/a	m aI.n @	m aI n @	m aI . n @	meine	PRO.Poss.Attr.Nom.Sg.Fem	meine	119
+39.0491458333333	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	119
+39.0891458333333	0.0599791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	119
+39.1491458333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	119
+39.1891458333333	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	119
+39.2191458333333	0.467958333333333	word	n/a	m a m.a	m a m a	m a m . a	Mama	N.Reg.Nom.Sg.Fem	Mama	120
+39.2191458333333	0.109979166666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	120
+39.3291458333333	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	120
+39.3991458333333	0.0799791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	120
+39.4791458333333	0.207958333333333	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	120
+39.687125	0.619979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+40.307125	0.177104166666667	word	n/a	? o:.d 6	? o: d 6	? o: . d 6	oder	CONJ.Coord	oder	121
+40.307125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	121
+40.34425	0.0499791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	121
+40.39425	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	121
+40.42425	0.0599791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	121
+40.48425	0.0999791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	122
+40.48425	0.0699791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	122
+40.55425	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	122
+40.58425	0.249979166666667	word	n/a	? aU	? aU x	? aU x	auch	ADV	auch	123
+40.58425	0.0299791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	123
+40.61425	0.219979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	123
+40.83425	0.249979166666667	word	n/a	m a: l	m a: l	m a: l	mal	ADV	mal	124
+40.83425	0.0999791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	124
+40.93425	0.0799791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	124
+41.01425	0.0699791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	124
+41.08425	0.269979166666667	word	n/a	I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	125
+41.08425	0.0899791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	125
+41.17425	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	125
+41.20425	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	125
+41.23425	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	125
+41.26425	0.0899791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	125
+41.35425	0.139979166666667	word	n/a	v a s	v a s	v a s	was	PRO.Indef.Subst.*.*.Neut	was	126
+41.35425	0.0499791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	126
+41.40425	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	126
+41.46425	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	126
+41.49425	0.0599791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+41.55425	0.609979166666667	word	n/a	m I t.g @.b r a x t	m I t g @ b r a x t	m I t . g @ . b r a x t	mitgebracht	VPP.Full.Psp	mitbringen	127
+41.55425	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	127
+41.62425	0.0599791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	127
+41.68425	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	127
+41.71425	0.0699791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	127
+41.78425	0.0699791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	127
+41.85425	0.0399791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	127
+41.89425	0.0599791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	127
+41.95425	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	127
+42.02425	0.0599791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	127
+42.08425	0.0799791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	127
+42.16425	0.119979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Nom.Sg.Neut	die	128
+42.16425	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	128
+42.22425	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	128
+42.25425	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	128
+42.28425	0.0399791666666667	word	n/a	s	? I s t	? I s t	ist	VFIN.Aux.3.Sg.Pres.Ind	sein	129
+42.28425	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	129
+42.32425	0.119979166666667	word	n/a	d a	d a	d a	da	ADV	da	130
+42.32425	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	130
+42.36425	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	130
+42.44425	0.129979166666667	word	n/a	j a	j a	j a	ja	ADV	ja	131
+42.44425	0.0999791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	131
+42.54425	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	131
+42.57425	0.139979166666667	word	n/a	m 6	? I m 6	? I m . 6	immer	ADV	immer	132
+42.57425	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	132
+42.64425	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	132
+42.71425	0.0828541666666667	word	n/a	z O	z O	z O	so	ADV	so	133
+42.71425	0.0499791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	133
+42.76425	0.0328541666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	133
+42.797125	0.711854166666667	word	n/a	? a.b g @.p a k t	? a p g @ p a k t	? a p . g @ . p a k t	abgepackt	ADJD.Pos	abgepackt	134
+42.797125	0.0871041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	134
+42.88425	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	134
+42.96425	0.0699791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	134
+43.03425	0.0699791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	134
+43.10425	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	134
+43.16425	0.189979166666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	134
+43.35425	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	134
+43.41425	0.0399791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	134
+43.45425	0.0547291666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	134
+43.509	0.127104166666667	word	n/a	? I m	? I m	? I m	im	APPRART.Dat.Sg.Neut	in	135
+43.509	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	135
+43.546125	0.0599791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	135
+43.606125	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	135
+43.636125	0.831	word	n/a	k y: l.r e.g a: l	k y: l r e g a: l	k y: l . r e . g a: l	Kühlregal	N.Reg.Dat.Sg.Neut	Kühlregal	136
+43.636125	0.0899791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	136
+43.726125	0.129979166666667	phoneme	y:	n/a	n/a	n/a	n/a	n/a	n/a	136
+43.856125	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	136
+43.886125	0.0399791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	136
+43.926125	0.0899791666666667	phoneme	e	n/a	n/a	n/a	n/a	n/a	n/a	136
+44.016125	0.0599791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	136
+44.076125	0.249979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	136
+44.326125	0.141	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	136
+44.4671458333333	0.526770833333333	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+44.9939375	0.297104166666667	word	n/a	? U n t	? U n t	? U n t	und	CONJ.Coord	und	137
+44.9939375	0.0471041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	137
+45.0410625	0.139979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	137
+45.1810625	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	137
+45.2310625	0.0599791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	137
+45.2910625	0.469979166666667	word	n/a	E: n	? E: m	? E: m	ähm	ITJ	ähm	138
+45.2910625	0.299979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	138
+45.5910625	0.169979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	138
+45.7610625	0.0599791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+45.8210625	0.149979166666667	word	n/a	j a	j a	j a	ja	ITJ	ja	139
+45.8210625	0.0799791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	139
+45.9010625	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	139
+45.9710625	0.159979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	140
+45.9710625	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	140
+46.0110625	0.0899791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	140
+46.1010625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	140
+46.1310625	0.149979166666667	word	n/a	v a: r	v a: r	v a: r	war	VFIN.Aux.1.Sg.Past.Ind	sein	141
+46.1310625	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	141
+46.1610625	0.0899791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	141
+46.2510625	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	141
+46.2810625	0.0399791666666667	word	n/a	C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	142
+46.2810625	0.0399791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	142
+46.3210625	0.119979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	143
+46.3210625	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	143
+46.3510625	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	143
+46.4110625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	143
+46.4410625	0.109979166666667	word	n/a	d a s	d a s	d a s	das	ART.Def.Nom.Sg.Neut	die	144
+46.4410625	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	144
+46.4710625	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	144
+46.5210625	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	144
+46.5510625	0.349979166666667	word	n/a	e:6 s.t @	? e: 6 s t @	? e:6 s . t @	erste	ADJA.Pos.Nom.Sg.Neut	erst	145
+46.5510625	0.109979166666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	145
+46.6610625	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	145
+46.7010625	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	145
+46.7510625	0.0799791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	145
+46.8310625	0.0699791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	145
+46.9010625	0.269979166666667	word	n/a	m a: l	m a: l	m a: l	mal	CONJ.Coord	<unknown>	146
+46.9010625	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	146
+46.9410625	0.179979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	146
+47.1210625	0.0499791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	146
+47.1710625	0.351895833333333	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	147
+47.1710625	0.309979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	147
+47.4810625	0.0418958333333333	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	147
+47.5229791666667	0.239125	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+47.762125	0.0971041666666667	word	n/a	? I	? I n	? I n	in	APPR	in	148
+47.762125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	148
+47.79925	0.0599791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	148
+47.85925	0.132854166666667	word	n/a	n @ m	n @ m	n @ m	nem	ART.Indef.Dat.Sg.Masc	<unknown>	149
+47.85925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	149
+47.88925	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	149
+47.91925	0.0728541666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	149
+47.992125	0.327104166666667	word	n/a	r I C.t I N	r I C t I g @ n	r I C . t I . g @ n	richtigen	ADJA.Pos.Dat.Sg.Masc	richtig	150
+47.992125	0.0371041666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	150
+48.02925	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	150
+48.06925	0.0599791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	150
+48.12925	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	150
+48.15925	0.0699791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	150
+48.22925	0.0899791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	150
+48.31925	0.53275	word	n/a	r E s.t o.r a:	r E s t o r a:	r E s . t o . r a:	Restaurant	N.Reg.Dat.Sg.Neut	Restaurant	151
+48.31925	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	151
+48.34925	0.0799791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	151
+48.42925	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	151
+48.47925	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	151
+48.52925	0.0499791666666667	phoneme	o	n/a	n/a	n/a	n/a	n/a	n/a	151
+48.57925	0.0599791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	151
+48.63925	0.21275	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	151
+48.8520208333333	0.0971041666666667	word	n/a	? U n	? U n t	? U n t	und	CONJ.Coord	und	152
+48.8520208333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	152
+48.8891458333333	0.0299791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	152
+48.9191458333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	152
+48.9491458333333	0.119979166666667	word	n/a	h a: p	h a: p	h a: p	hab	VIMP.Aux.2.Sg	haben	153
+48.9491458333333	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	153
+48.9791458333333	0.0599791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	153
+49.0391458333333	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	153
+49.0691458333333	0.119979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Nom.Sg.Neut	die	154
+49.0691458333333	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	154
+49.1091458333333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	154
+49.1391458333333	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	154
+49.1891458333333	0.139979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	155
+49.1891458333333	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	155
+49.2291458333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	155
+49.2791458333333	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	155
+49.3291458333333	0.149979166666667	word	n/a	aU x	? aU x	? aU x	auch	ADV	auch	156
+49.3291458333333	0.119979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	156
+49.4491458333333	0.0299791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	156
+49.4791458333333	0.359979166666667	word	n/a	b @.S t E l	b @ S t E l t	b @ . S t E l t	bestellt	VFIN.Full.3.Sg.Pres.Ind	bestellen	157
+49.4791458333333	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	157
+49.5391458333333	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	157
+49.5691458333333	0.0499791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	157
+49.6191458333333	0.0699791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	157
+49.6891458333333	0.0799791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	157
+49.7691458333333	0.0699791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	157
+49.8391458333333	0.269979166666667	word	n/a	e:6 s.m a: l	? e: 6 s t m a: l	? e:6 s t . m a: l	erstmal	ADV	erstmal	158
+49.8391458333333	0.0399791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	158
+49.8791458333333	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	158
+49.9291458333333	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	158
+49.9891458333333	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	158
+50.0191458333333	0.0599791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	158
+50.0791458333333	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	158
+50.1091458333333	0.109979166666667	word	n/a	a: p	h a: p	h a: p	hab	VIMP.Aux.2.Sg	haben	159
+50.1091458333333	0.0799791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	159
+50.1891458333333	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	159
+50.2191458333333	0.0499791666666667	word	n/a	C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	160
+50.2191458333333	0.0499791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	160
+50.2691458333333	0.235791666666667	word	n/a	g @.d a x t	g @ d a x t	g @ . d a x t	gedacht	VPP.Full.Psp	denken|gedenken	161
+50.2691458333333	0.0699791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	161
+50.3391458333333	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	161
+50.3691458333333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	161
+50.3991458333333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	161
+50.4291458333333	0.0299791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	161
+50.4591458333333	0.0457916666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	161
+50.5049583333333	0.137104166666667	word	n/a	? a x	? a x	? a x	ach	ITJ	ach	162
+50.5049583333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	162
+50.5420833333333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	162
+50.5720833333333	0.0699791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	162
+50.6420833333333	0.109979166666667	word	n/a	d u:	d u:	d u:	du	PRO.Pers.Subst.2.Nom.Sg.*	sie	163
+50.6420833333333	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	163
+50.7020833333333	0.0499791666666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	163
+50.7520833333333	0.219979166666667	word	n/a	m aI.n @	m aI n @	m aI . n @	meine	PRO.Poss.Attr.Acc.Sg.Fem	meine	164
+50.7520833333333	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	164
+50.7920833333333	0.0899791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	164
+50.8820833333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	164
+50.9120833333333	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	164
+50.9720833333333	0.189979166666667	word	n/a	g y:.t @	g y: t @	g y: . t @	Güte	N.Reg.Acc.Sg.Fem	Güte	165
+50.9720833333333	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	165
+51.0120833333333	0.0399791666666667	phoneme	y:	n/a	n/a	n/a	n/a	n/a	n/a	165
+51.0520833333333	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	165
+51.0920833333333	0.0699791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	165
+51.1620833333333	0.119979166666667	word	n/a	v a s	v a s	v a s	was	PRO.Rel.Subst.Nom.Sg.Neut	was	166
+51.1620833333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	166
+51.1920833333333	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	166
+51.2520833333333	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	166
+51.2820833333333	0.140020833333333	word	n/a	z n t	z I n t	z I n t	sind	VFIN.Aux.3.Pl.Pres.Ind	sein	167
+51.2820833333333	0.0499791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	167
+51.3320833333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	167
+51.3620833333333	0.0600208333333333	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	167
+51.422125	0.0971041666666667	word	n/a	d E	d E n	d E n	denn	ADV	denn	168
+51.422125	0.0471041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	168
+51.46925	0.0499791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	168
+51.51925	0.0328541666666667	word	n/a	s	d a s	d a s	das	ART.Def.Nom.Sg.Neut	die	169
+51.51925	0.0328541666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	169
+51.552125	0.187104166666667	word	n/a	? a l.@ s	? a l @ s	? a l . @ s	alles	PRO.Indef.Subst.Nom.Sg.Neut	alle	170
+51.552125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	170
+51.58925	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	170
+51.62925	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	170
+51.66925	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	170
+51.69925	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	170
+51.73925	0.11275	word	n/a	h i:6	h i: 6	h i:6	hier	ADV	hier	171
+51.73925	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	171
+51.76925	0.0399791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	171
+51.80925	0.04275	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	171
+51.8520208333333	0.128979166666667	word	n/a	f y:6	f y: 6	f y:6	für	APPR	für	172
+51.8520208333333	0.0371041666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	172
+51.8891458333333	0.0399791666666667	phoneme	y:	n/a	n/a	n/a	n/a	n/a	n/a	172
+51.9291458333333	0.0518541666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	172
+51.9810208333333	0.631083333333333	word	n/a	b @.g r I f.@	b @ g r I f @	b @ . g r I f . @	Begriffe	N.Reg.Acc.Pl.Masc	Begriff	173
+51.9810208333333	0.0371041666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	173
+52.0181458333333	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	173
+52.0781458333333	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	173
+52.1181458333333	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	173
+52.1481458333333	0.149979166666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	173
+52.2981458333333	0.129979166666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	173
+52.4281458333333	0.183958333333333	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	173
+52.612125	0.8748125	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+53.4869583333333	0.107104166666667	word	n/a	v a: r	v a: r	v a: r	war	VFIN.Aux.3.Sg.Past.Ind	sein	174
+53.4869583333333	0.0371041666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	174
+53.5240833333333	0.0399791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	174
+53.5640833333333	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	174
+53.5940833333333	0.138020833333333	word	n/a	a:.b 6	? a: b 6	? a: . b 6	aber	ADV	aber	175
+53.5940833333333	0.0399791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	175
+53.6340833333333	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	175
+53.6640833333333	0.0680208333333333	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	175
+53.732125	0.0871041666666667	word	n/a	d i:	d i:	d i:	die	ART.Def.Nom.Sg.Fem	die	176
+53.732125	0.0371041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	176
+53.76925	0.0499791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	176
+53.81925	0.399979166666667	word	n/a	b @.d i:.n U N	b @ d i: n U N	b @ . d i: . n U N	Bedienung	N.Reg.Nom.Sg.Fem	Bedienung	177
+53.81925	0.0399791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	177
+53.85925	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	177
+53.90925	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	177
+53.94925	0.0899791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	177
+54.03925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	177
+54.06925	0.0799791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	177
+54.14925	0.0699791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	177
+54.21925	0.309979166666667	word	n/a	z u:.p 6	z u: p 6	z u: . p 6	super	ADJD.Pos	super	178
+54.21925	0.0899791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	178
+54.30925	0.0699791666666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	178
+54.37925	0.0999791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	178
+54.47925	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	178
+54.52925	0.219979166666667	word	n/a	n E t	n E t	n E t	nett	ADJD.Pos	nett	179
+54.52925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	179
+54.58925	0.119979166666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	179
+54.70925	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	179
+54.74925	0.0699791666666667	word	n/a	U n	? U n t	? U n t	und	CONJ.Coord	und	180
+54.74925	0.0299791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	180
+54.77925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	180
+54.81925	0.139979166666667	word	n/a	h a t	h a t	h a t	hat	VFIN.Aux.3.Sg.Pres.Ind	haben	181
+54.81925	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	181
+54.84925	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	181
+54.92925	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	181
+54.95925	0.119979166666667	word	n/a	U n s	? U n s	? U n s	uns	PRO.Pers.Subst.1.Dat.Pl.*	sie	182
+54.95925	0.0499791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	182
+55.00925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	182
+55.04925	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	182
+55.07925	0.259979166666667	word	n/a	e:6 s.m a:	? e: 6 s t m a: l	? e:6 s t . m a: l	erstmal	ADV	erstmal	183
+55.07925	0.0599791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	183
+55.13925	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	183
+55.17925	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	183
+55.22925	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	183
+55.25925	0.0799791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	183
+55.33925	0.309979166666667	word	n/a	ts u.r E C	ts u r E C t	t s u . r E C t	zurecht	ADV	zurecht	184
+55.33925	0.0799791666666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	184
+55.41925	0.0399791666666667	phoneme	u	n/a	n/a	n/a	n/a	n/a	n/a	184
+55.45925	0.0399791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	184
+55.49925	0.0699791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	184
+55.56925	0.0799791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	184
+55.64925	0.539979166666667	word	n/a	g @.h O l.f n	g @ h O l f @ n	g @ . h O l . f @ n	geholfen	ADJD.Pos	geholfen	185
+55.64925	0.0699791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	185
+55.71925	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	185
+55.75925	0.0699791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	185
+55.82925	0.0699791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	185
+55.89925	0.119979166666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	185
+56.01925	0.0499791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	185
+56.06925	0.119979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	185
+56.18925	0.189979166666667	word	n/a	v a s	v a s	v a s	was	PRO.Indef.Attr.*.*.Neut	was	186
+56.18925	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	186
+56.22925	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	186
+56.30925	0.0699791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	186
+56.37925	0.139979166666667	word	n/a	m a n	m a n	m a n	man	PRO.Indef.Subst.Nom.Sg.*	man	187
+56.37925	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	187
+56.42925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	187
+56.47925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	187
+56.51925	0.109979166666667	word	n/a	d a	d a	d a	da	ADV	da	188
+56.51925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	188
+56.54925	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	188
+56.62925	0.0699791666666667	word	n/a	a m	? a m	? a m	am	PART.Deg	am	189
+56.62925	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	189
+56.65925	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	189
+56.69925	0.309979166666667	word	n/a	b E s.t n	b E s t @ n	b E s . t @ n	besten	ADJD.Sup	besten	190
+56.69925	0.0499791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	190
+56.74925	0.0599791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	190
+56.80925	0.0899791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	190
+56.89925	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	190
+56.94925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	190
+57.00925	0.209979166666667	word	n/a	n e: m	n e: m @ n	n e: . m @ n	nehmen	VINF.Full	nehmen	191
+57.00925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	191
+57.03925	0.0999791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	191
+57.13925	0.0799791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	191
+57.21925	0.239979166666667	word	n/a	k a n	k a n	k a n	kann	VFIN.Mod.3.Sg.Pres.Ind	können	192
+57.21925	0.0899791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	192
+57.30925	0.109979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	192
+57.41925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	192
+57.45925	0.129979166666667	word	n/a	v E n	v E n	v E n	wenn	CONJ.SubFin	wenn	193
+57.45925	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	193
+57.48925	0.0699791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	193
+57.55925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	193
+57.58925	0.119979166666667	word	n/a	m a n	m a n	m a n	man	PRO.Indef.Subst.Nom.Sg.*	man	194
+57.58925	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	194
+57.62925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	194
+57.67925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	194
+57.70925	0.159979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Acc.Sg.Neut	die	195
+57.70925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	195
+57.73925	0.0899791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	195
+57.82925	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	195
+57.86925	0.139979166666667	word	n/a	j E t s	j E t s t	j E t s t	jetzt	ADV	jetzt	196
+57.86925	0.0299791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	196
+57.89925	0.0499791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	196
+57.94925	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	196
+57.97925	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	196
+58.00925	0.129979166666667	word	n/a	n O	n O x	n O x	noch	ADV	noch	197
+58.00925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	197
+58.04925	0.0899791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	197
+58.13925	0.189979166666667	word	n/a	n i:	n i:	n i:	nie	ADV	nie	198
+58.13925	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	198
+58.20925	0.119979166666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	198
+58.32925	0.149979166666667	word	n/a	z O	z O	z O	so	ADV	so	199
+58.32925	0.0899791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	199
+58.41925	0.0599791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	199
+58.47925	0.4196875	word	n/a	g @.g E s.n	g @ g E s @ n	g @ . g E s . @ n	gegessen	ADJD.Pos	gegessen	200
+58.47925	0.0499791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	200
+58.52925	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	200
+58.57925	0.0799791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	200
+58.65925	0.0899791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	200
+58.74925	0.0699791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	200
+58.81925	0.0796875	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	200
+58.8989583333333	0.206979166666667	word	n/a	h a t	h a t	h a t	hat	VFIN.Aux.3.Sg.Pres.Ind	haben	201
+58.8989583333333	0.0371041666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	201
+58.9360833333333	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	201
+59.0360833333333	0.0698541666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	201
+59.1059583333333	0.335979166666667	word	n/a	? e:6 s.t @ n s	? e: 6 s t @ n s	? e:6 s . t @ n s	erstens	ADV	erstens	202
+59.1059583333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	202
+59.1430833333333	0.0599791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	202
+59.2030833333333	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	202
+59.2530833333333	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	202
+59.2830833333333	0.0599791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	202
+59.3430833333333	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	202
+59.3730833333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	202
+59.4030833333333	0.0388541666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	202
+59.4419583333333	0.130145833333333	word	n/a	? I s t	? I s t	? I s t	ist	VFIN.Aux.3.Sg.Pres.Ind	sein	203
+59.4419583333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	203
+59.4790833333333	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	203
+59.5090833333333	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	203
+59.5390833333333	0.0330208333333333	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	203
+59.572125	0.127104166666667	word	n/a	? E s	? E s	? E s	es	PRO.Pers.Subst.3.Nom.Sg.Neut	sie	204
+59.572125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	204
+59.60925	0.0299791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	204
+59.63925	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	204
+59.69925	0.0799791666666667	word	n/a	j a	j a	j a	ja	ADV	ja	205
+59.69925	0.0299791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	205
+59.72925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	205
+59.77925	0.0999791666666667	word	n/a	aU x	? aU x	? aU x	auch	ADV	auch	206
+59.77925	0.0599791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	206
+59.83925	0.0399791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	206
+59.87925	0.319979166666667	word	n/a	v I6.k l I C	v I 6 k l I C	v I6 . k l I C	wirklich	ADJD.Pos	wirklich	207
+59.87925	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	207
+59.91925	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	207
+59.96925	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	207
+59.99925	0.0299791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	207
+60.02925	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	207
+60.05925	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	207
+60.09925	0.0999791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	207
+60.19925	0.459979166666667	word	n/a	t OY.6	t OY 6	t OY . 6	teuer	ADJD.Pos	teuer	208
+60.19925	0.0999791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	208
+60.29925	0.139979166666667	phoneme	OY	n/a	n/a	n/a	n/a	n/a	n/a	208
+60.43925	0.219979166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	208
+60.65925	0.749979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+61.40925	0.279979166666667	word	n/a	? U n t	? U n t	? U n t	und	CONJ.Coord	und	209
+61.40925	0.0499791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	209
+61.45925	0.119979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	209
+61.57925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	209
+61.63925	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	209
+61.68925	0.589979166666667	word	n/a	E: n	? E: m	? E: m	ähm	ITJ	ähm	210
+61.68925	0.239979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	210
+61.92925	0.349979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	210
+62.27925	0.109979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+62.38925	0.209979166666667	word	n/a	n a.j a:	n a j a:	n a . j a:	naja	ITJ	naja	211
+62.38925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	211
+62.44925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	211
+62.49925	0.0499791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	211
+62.54925	0.0499791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	211
+62.59925	0.139979166666667	word	n/a	m a n	m a n	m a n	man	PRO.Indef.Subst.Nom.Sg.*	man	212
+62.59925	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	212
+62.65925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	212
+62.70925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	212
+62.73925	0.109979166666667	word	n/a	v I l	v I l	v I l	will	VFIN.Mod.3.Sg.Pres.Ind	wollen	213
+62.73925	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	213
+62.76925	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	213
+62.81925	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	213
+62.84925	0.149979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	214
+62.84925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	214
+62.87925	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	214
+62.93925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	214
+62.99925	0.0799791666666667	word	n/a	j a	j a	j a	ja	ADV	ja	215
+62.99925	0.0499791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	215
+63.04925	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	215
+63.07925	0.0999791666666667	word	n/a	aU x	? aU x	? aU x	auch	ADV	auch	216
+63.07925	0.0599791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	216
+63.13925	0.0399791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	216
+63.17925	0.229979166666667	word	n/a	I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	217
+63.17925	0.0899791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	217
+63.26925	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	217
+63.29925	0.0399791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	217
+63.33925	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	217
+63.36925	0.0399791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	217
+63.40925	0.179979166666667	word	n/a	S o: n	S o: n	S o: n	schon	ADV	schon	218
+63.40925	0.0899791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	218
+63.49925	0.0499791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	218
+63.54925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	218
+63.58925	0.149979166666667	word	n/a	v a s	v a s	v a s	was	PRO.Indef.Subst.*.*.Neut	was	219
+63.58925	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	219
+63.61925	0.0899791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	219
+63.70925	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	219
+63.73925	0.02275	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+63.7620208333333	0.177104166666667	word	n/a	h a: m	h a: b @ n	h a: . b @ n	haben	VFIN.Aux.3.Pl.Pres.Ind	haben	220
+63.7620208333333	0.0371041666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	220
+63.7991458333333	0.0899791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	220
+63.8891458333333	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	220
+63.9391458333333	0.109979166666667	word	n/a	v o:	v o:	v o:	wo	PROADV.Inter	wo	221
+63.9391458333333	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	221
+63.9791458333333	0.0699791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	221
+64.0491458333333	0.139979166666667	word	n/a	m a n	m a n	m a n	man	PRO.Indef.Subst.Nom.Sg.*	man	222
+64.0491458333333	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	222
+64.1191458333333	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	222
+64.1591458333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	222
+64.1891458333333	0.209979166666667	word	n/a	aU x	? aU x	? aU x	auch	ADV	auch	223
+64.1891458333333	0.169979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	223
+64.3591458333333	0.0399791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	223
+64.3991458333333	0.279979166666667	word	n/a	g l aI C	g l aI C	g l aI C	gleich	ADV	gleich	224
+64.3991458333333	0.0499791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	224
+64.4491458333333	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	224
+64.4791458333333	0.129979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	224
+64.6091458333333	0.0699791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	224
+64.6791458333333	0.359979166666667	word	n/a	d e: n	d e: n	d e: n	den	ART.Def.Acc.Sg.Masc	die	225
+64.6791458333333	0.0699791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	225
+64.7491458333333	0.0999791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	225
+64.8491458333333	0.189979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	225
+65.0391458333333	0.369979166666667	word	n/a	r I C.t I.g N	r I C t I g @ n	r I C . t I . g @ n	richtigen	ADJA.Pos.Acc.Sg.Masc	richtig	226
+65.0391458333333	0.0599791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	226
+65.0991458333333	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	226
+65.1491458333333	0.0799791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	226
+65.2291458333333	0.0799791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	226
+65.3091458333333	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	226
+65.3491458333333	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	226
+65.3791458333333	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	226
+65.4091458333333	0.349979166666667	word	n/a	g @.S m a k	g @ S m a k	g @ . S m a k	Geschmack	N.Reg.Acc.Sg.Masc	Geschmack	227
+65.4091458333333	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	227
+65.4391458333333	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	227
+65.4891458333333	0.0699791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	227
+65.5591458333333	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	227
+65.6191458333333	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	227
+65.6591458333333	0.0999791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	227
+65.7591458333333	0.289979166666667	word	n/a	t r I f t	t r I f t	t r I f t	trifft	VFIN.Full.3.Sg.Pres.Ind	treffen	228
+65.7591458333333	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	228
+65.7891458333333	0.0999791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	228
+65.8891458333333	0.0599791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	228
+65.9491458333333	0.0499791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	228
+65.9991458333333	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	228
+66.0491458333333	1.43295833333333	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+67.482125	0.247104166666667	word	n/a	? U n t	? U n t	? U n t	und	CONJ.Coord	und	229
+67.482125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	229
+67.51925	0.109979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	229
+67.62925	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	229
+67.67925	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	229
+67.72925	0.219979166666667	word	n/a	d i:	d i:	d i:	die	ART.Def.Acc.Sg.Fem	die	230
+67.72925	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	230
+67.76925	0.179979166666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	230
+67.94925	0.4156875	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	231
+67.94925	0.379979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	231
+68.32925	0.0356875	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	231
+68.3649583333333	0.0371041666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+68.4020833333333	0.369979166666667	word	n/a	b @.d i:.n U N	b @ d i: n U N	b @ . d i: . n U N	Bedienung	N.Reg.Nom.Sg.Fem	Bedienung	232
+68.4020833333333	0.0399791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	232
+68.4420833333333	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	232
+68.4920833333333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	232
+68.5220833333333	0.0799791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	232
+68.6020833333333	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	232
+68.6520833333333	0.0899791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	232
+68.7420833333333	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	232
+68.7720833333333	0.409979166666667	word	n/a	v a: r	v a: r	v a: r	war	VFIN.Aux.3.Sg.Past.Ind	sein	233
+68.7720833333333	0.0499791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	233
+68.8220833333333	0.299979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	233
+69.1220833333333	0.0599791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	233
+69.1820833333333	0.369979166666667	word	n/a	t o.t a: l	t o t a: l	t o . t a: l	total	ADJD.Pos	total	234
+69.1820833333333	0.109979166666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	234
+69.2920833333333	0.0499791666666667	phoneme	o	n/a	n/a	n/a	n/a	n/a	n/a	234
+69.3420833333333	0.0799791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	234
+69.4220833333333	0.0899791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	234
+69.5120833333333	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	234
+69.5520833333333	0.499979166666667	word	n/a	h I l.f r aI C	h I l f r aI C	h I l . f r aI C	hilfreich	ADJD.Pos	hilfreich	235
+69.5520833333333	0.0899791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	235
+69.6420833333333	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	235
+69.6920833333333	0.0599791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	235
+69.7520833333333	0.0599791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	235
+69.8120833333333	0.0799791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	235
+69.8920833333333	0.119979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	235
+70.0120833333333	0.0399791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	235
+70.0520833333333	0.0999791666666667	word	n/a	d i:	d i:	d i:	die	ART.Def.Nom.Sg.Fem	die	236
+70.0520833333333	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	236
+70.0920833333333	0.0599791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	236
+70.1520833333333	0.0699791666666667	word	n/a	a t	h a t	h a t	hat	VFIN.Aux.3.Sg.Pres.Ind	haben	237
+70.1520833333333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	237
+70.1820833333333	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	237
+70.2220833333333	0.239979166666667	word	n/a	U n s	? U n s	? U n s	uns	PRO.Pers.Subst.1.Acc.Pl.*	sie	238
+70.2220833333333	0.0699791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	238
+70.2920833333333	0.0799791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	238
+70.3720833333333	0.0899791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	238
+70.4620833333333	0.279979166666667	word	n/a	E C t	? E C t	? E C t	echt	ADJD.Pos	echt	239
+70.4620833333333	0.0999791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	239
+70.5620833333333	0.0799791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	239
+70.6420833333333	0.0999791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	239
+70.7420833333333	0.389979166666667	word	n/a	m e:.g a	m e: g a	m e: . g a	mega	ADJD.Pos	mega	240
+70.7420833333333	0.189979166666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	240
+70.9320833333333	0.0899791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	240
+71.0220833333333	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	240
+71.0520833333333	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	240
+71.1320833333333	0.399979166666667	word	n/a	g @.h O l.f n	g @ h O l f @ n	g @ . h O l . f @ n	geholfen	ADJD.Pos	geholfen	241
+71.1320833333333	0.0699791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	241
+71.2020833333333	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	241
+71.2320833333333	0.0699791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	241
+71.3020833333333	0.0499791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	241
+71.3520833333333	0.0999791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	241
+71.4520833333333	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	241
+71.4820833333333	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	241
+71.5320833333333	0.239979166666667	word	n/a	m aI.n 6	m aI n 6	m aI . n 6	meiner	PRO.Poss.Attr.Dat.Sg.Fem	meine	242
+71.5320833333333	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	242
+71.5920833333333	0.0399791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	242
+71.6320833333333	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	242
+71.6920833333333	0.0799791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	242
+71.7720833333333	0.279979166666667	word	n/a	f r OY.n I n	f r OY n d I n	f r OY n . d I n	Freundin	N.Reg.Dat.Sg.Fem	Freundin	243
+71.7720833333333	0.0499791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	243
+71.8220833333333	0.0399791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	243
+71.8620833333333	0.0799791666666667	phoneme	OY	n/a	n/a	n/a	n/a	n/a	n/a	243
+71.9420833333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	243
+71.9820833333333	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	243
+72.0120833333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	243
+72.0520833333333	0.129979166666667	word	n/a	U n	? U n t	? U n t	und	CONJ.Coord	und	244
+72.0520833333333	0.0699791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	244
+72.1220833333333	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	244
+72.1820833333333	0.199979166666667	word	n/a	m i:6	m i: 6	m i:6	mir	PRO.Pers.Subst.1.Dat.Sg.*	sie	245
+72.1820833333333	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	245
+72.2120833333333	0.0899791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	245
+72.3020833333333	0.0799791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	245
+72.3820833333333	0.620020833333333	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+73.002125	0.157104166666667	word	n/a	? U n	? U n t	? U n t	und	CONJ.Coord	und	246
+73.002125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	246
+73.03925	0.0799791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	246
+73.11925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	246
+73.15925	0.159979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	247
+73.15925	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	247
+73.21925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	247
+73.26925	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	247
+73.31925	0.149979166666667	word	n/a	a l s	? a l s	? a l s	als	CONJ.SubFin	als	248
+73.31925	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	248
+73.35925	0.0699791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	248
+73.42925	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	248
+73.46925	0.0599791666666667	word	n/a	v @	v i: 6	v i:6	wir	PRO.Pers.Subst.1.Nom.Pl.*	sie	249
+73.46925	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	249
+73.49925	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	249
+73.52925	0.109979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Acc.Sg.Neut	die	250
+73.52925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	250
+73.55925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	250
+73.60925	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	250
+73.63925	0.00997916666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+73.64925	0.159979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	251
+73.64925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	251
+73.67925	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	251
+73.73925	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	251
+73.80925	0.359979166666667	word	n/a	b @.k O m	b @ k O m @ n	b @ . k O m . @ n	bekommen	VPP.Full.Psp	bekommen	252
+73.80925	0.0799791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	252
+73.88925	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	252
+73.91925	0.119979166666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	252
+74.03925	0.0799791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	252
+74.11925	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	252
+74.16925	0.189979166666667	word	n/a	h a: m	h a: b @ n	h a: . b @ n	haben	VFIN.Aux.1.Pl.Pres.Ind	haben	253
+74.16925	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	253
+74.19925	0.0999791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	253
+74.29925	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	253
+74.35925	0.139979166666667	word	n/a	aU f	? aU f	? aU f	auf	APPR	auf	254
+74.35925	0.109979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	254
+74.46925	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	254
+74.49925	0.00997916666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+74.50925	0.109979166666667	word	n/a	z O	z O	z O	so	ADV	so	255
+74.50925	0.0599791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	255
+74.56925	0.0499791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	255
+74.61925	0.669979166666667	word	n/a	S i:.f 6.p l a.t n	S i: f 6 p l a t @ n	S i: . f 6 . p l a . t @ n	Schieferplatten	ADJA.Pos.Acc.Pl.Fem	schieferplatt	256
+74.61925	0.139979166666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	256
+74.75925	0.0699791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	256
+74.82925	0.0799791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	256
+74.90925	0.0999791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	256
+75.00925	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	256
+75.03925	0.0799791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	256
+75.11925	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	256
+75.21925	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	256
+75.24925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	256
+75.28925	0.109979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Nom.Sg.Neut	die	257
+75.28925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	257
+75.31925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	257
+75.36925	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	257
+75.39925	0.11675	word	n/a	a: r	v a: r	v a: r	war	VFIN.Aux.3.Sg.Past.Ind	sein	258
+75.39925	0.0399791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	258
+75.43925	0.07675	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	258
+75.5160208333333	0.177104166666667	word	n/a	S o: n	S o: n	S o: n	schon	ADV	schon	259
+75.5160208333333	0.0871041666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	259
+75.6031458333333	0.0499791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	259
+75.6531458333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	259
+75.6931458333333	0.279979166666667	word	n/a	v I6.k l I C	v I 6 k l I C	v I6 . k l I C	wirklich	ADJD.Pos	wirklich	260
+75.6931458333333	0.0499791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	260
+75.7431458333333	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	260
+75.7831458333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	260
+75.8131458333333	0.0299791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	260
+75.8431458333333	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	260
+75.8731458333333	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	260
+75.9131458333333	0.0599791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	260
+75.9731458333333	0.0699791666666667	word	n/a	n	? aI n	? aI n	ein	ART.Indef.Nom.Sg.Neut	eine	261
+75.9731458333333	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	261
+76.0431458333333	0.649979166666667	word	n/a	E6.l e: p.n I s	? E 6 l e: p n I s	? E6 . l e: p . n I s	Erlebnis	N.Reg.Nom.Sg.Neut	Erlebnis	262
+76.0431458333333	0.0299791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	262
+76.0731458333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	262
+76.1031458333333	0.0899791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	262
+76.1931458333333	0.159979166666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	262
+76.3531458333333	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	262
+76.3831458333333	0.129979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	262
+76.5131458333333	0.0699791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	262
+76.5831458333333	0.109979166666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	262
+76.6931458333333	0.149979166666667	word	n/a	U n	? U n t	? U n t	und	CONJ.Coord	und	263
+76.6931458333333	0.119979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	263
+76.8131458333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	263
+76.8431458333333	0.129979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Nom.Sg.Neut	die	264
+76.8431458333333	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	264
+76.8831458333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	264
+76.9331458333333	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	264
+76.9731458333333	0.319979166666667	word	n/a	S m E k.t @	S m E k t @	S m E k . t @	schmeckte	VFIN.Full.3.Sg.Past.Ind	schmecken	265
+76.9731458333333	0.0599791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	265
+77.0331458333333	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	265
+77.0931458333333	0.0899791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	265
+77.1831458333333	0.0299791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	265
+77.2131458333333	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	265
+77.2431458333333	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	265
+77.2931458333333	0.269979166666667	word	n/a	aU x	? aU x	? aU x	auch	ADV	auch	266
+77.2931458333333	0.189979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	266
+77.4831458333333	0.0799791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	266
+77.5631458333333	0.179979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+77.7431458333333	0.459979166666667	word	n/a	z u:	z u:	z u:	soo	N.Name.Nom.Sg.*	<unknown>	267
+77.7431458333333	0.109979166666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	267
+77.8531458333333	0.349979166666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	267
+78.2031458333333	0.741854166666667	word	n/a	m e:.g a	m e: g a	m e: . g a	mega	ADJD.Pos	mega	268
+78.2031458333333	0.129979166666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	268
+78.3331458333333	0.369979166666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	268
+78.7031458333333	0.0999791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	268
+78.8031458333333	0.141854166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	268
+78.9450208333333	0.477104166666667	word	n/a	l E k.6	l E k 6	l E k . 6	lecker	ADJD.Pos	lecker	269
+78.9450208333333	0.0671041666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	269
+79.0121458333333	0.0799791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	269
+79.0921458333333	0.129979166666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	269
+79.2221458333333	0.199979166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	269
+79.4221458333333	0.0199791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+79.4421458333333	0.179979166666667	word	n/a	f O n	f O n	f O n	von	APPR	von	270
+79.4421458333333	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	270
+79.4721458333333	0.0999791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	270
+79.5721458333333	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	270
+79.6221458333333	0.269979166666667	word	n/a	a n.f a N	? a n f a N	? a n . f a N	Anfang	N.Reg.Dat.Sg.Masc	Anfang	271
+79.6221458333333	0.129979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	271
+79.7521458333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	271
+79.7821458333333	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	271
+79.8121458333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	271
+79.8621458333333	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	271
+79.8921458333333	0.159979166666667	word	n/a	a n	? a n	? a n	an	APZR	an	272
+79.8921458333333	0.0899791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	272
+79.9821458333333	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	272
+80.0521458333333	0.139979166666667	word	n/a	v a:6 n	v a: r @ n	v a: . r @ n	waren	VFIN.Aux.1.Pl.Past.Ind	sein	273
+80.0521458333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	273
+80.0821458333333	0.0399791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	273
+80.1221458333333	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	273
+80.1621458333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	273
+80.1921458333333	0.0699791666666667	word	n/a	v 6	v i: 6	v i:6	wir	PRO.Pers.Subst.1.Nom.Pl.*	sie	274
+80.1921458333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	274
+80.2221458333333	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	274
+80.2621458333333	0.259979166666667	word	n/a	b aI.d @	b aI d @	b aI . d @	beide	PRO.Indef.Subst.Nom.Pl.*	beide	275
+80.2621458333333	0.0699791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	275
+80.3321458333333	0.0899791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	275
+80.4221458333333	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	275
+80.4621458333333	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	275
+80.5221458333333	0.249979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+80.7721458333333	0.169979166666667	word	n/a	f O l	f O l	f O l	voll	ADJD.Pos	voll	276
+80.7721458333333	0.0699791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	276
+80.8421458333333	0.0399791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	276
+80.8821458333333	0.0599791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	276
+80.9421458333333	0.639895833333333	word	n/a	b @.g aI.s 6 t	b @ g aI s t 6 t	b @ . g aI s . t 6 t	begeistert	ADJD.Pos	begeistert	277
+80.9421458333333	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	277
+81.0021458333333	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	277
+81.0321458333333	0.0799791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	277
+81.1121458333333	0.159979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	277
+81.2721458333333	0.109979166666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	277
+81.3821458333333	0.149979166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	277
+81.5321458333333	0.0498958333333333	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	277
+81.5820625	0.800041666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+82.382125	0.569979166666667	word	n/a	? E: m	? E: m	? E: m	ähm	ITJ	ähm	278
+82.382125	0.0671041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	278
+82.44925	0.469979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	278
+82.91925	0.0328541666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	278
+82.952125	0.479979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+83.432125	0.187104166666667	word	n/a	j a	j a	j a	ja	ITJ	ja	279
+83.432125	0.0871041666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	279
+83.51925	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	279
+83.61925	0.0999791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	280
+83.61925	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	280
+83.64925	0.0699791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	280
+83.71925	0.109979166666667	word	n/a	b I n	b I n	b I n	bin	VFIN.Aux.1.Sg.Pres.Ind	sein	281
+83.71925	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	281
+83.74925	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	281
+83.79925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	281
+83.82925	0.129979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	282
+83.82925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	282
+83.85925	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	282
+83.92925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	282
+83.95925	0.119979166666667	word	n/a	n a: x	n a: x	n a: x	nach	APPR	nach	283
+83.95925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	283
+83.98925	0.0599791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	283
+84.04925	0.0299791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	283
+84.07925	0.259979166666667	word	n/a	h aU.z @	h aU z @	h aU . z @	Hause	N.Reg.Dat.Sg.Neut	Haus	284
+84.07925	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	284
+84.10925	0.139979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	284
+84.24925	0.0399791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	284
+84.28925	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	284
+84.33925	0.449979166666667	word	n/a	g @.f a: n	g @ f a: r @ n	g @ . f a: . r @ n	gefahren	VPP.Full.Psp	fahren	285
+84.33925	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	285
+84.36925	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	285
+84.42925	0.0899791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	285
+84.51925	0.199979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	285
+84.71925	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	285
+84.78925	0.249979166666667	word	n/a	v i:.d 6	v i: d 6	v i: . d 6	wieder	ADV	wieder	286
+84.78925	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	286
+84.81925	0.0399791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	286
+84.85925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	286
+84.88925	0.149979166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	286
+85.03925	0.189979166666667	word	n/a	h a: p	h a: p	h a: p	hab	VIMP.Aux.2.Sg	haben	287
+85.03925	0.0699791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	287
+85.10925	0.0799791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	287
+85.18925	0.0399791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	287
+85.22925	0.139979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Nom.Sg.Neut	die	288
+85.22925	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	288
+85.26925	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	288
+85.33925	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	288
+85.36925	0.189979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	289
+85.36925	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	289
+85.42925	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	289
+85.52925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	289
+85.55925	0.149979166666667	word	n/a	m aI n.n	m aI n @ n	m aI . n @ n	meinen	PRO.Poss.Attr.Dat.Pl.*	meine	290
+85.55925	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	290
+85.58925	0.0599791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	290
+85.64925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	290
+85.67925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	290
+85.70925	0.2436875	word	n/a	E l.t 6 n	? E l t 6 n	? E l . t 6 n	Eltern	N.Reg.Dat.Pl.*	Eltern	291
+85.70925	0.0899791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	291
+85.79925	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	291
+85.83925	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	291
+85.86925	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	291
+85.91925	0.0336875	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	291
+85.9529583333333	0.487104166666667	word	n/a	? E6.ts E: l	? E 6 ts E: l t	? E6 . t s E: l t	erzählt	VFIN.Full.3.Sg.Pres.Ind	erzählen	292
+85.9529583333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	292
+85.9900833333333	0.0299791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	292
+86.0200833333333	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	292
+86.0700833333333	0.119979166666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	292
+86.1900833333333	0.169979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	292
+86.3600833333333	0.0799791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	292
+86.4400833333333	0.159979166666667	word	n/a	o:.d 6	? o: d 6	? o: . d 6	oder	CONJ.Coord	oder	293
+86.4400833333333	0.0599791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	293
+86.5000833333333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	293
+86.5300833333333	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	293
+86.6000833333333	0.209979166666667	word	n/a	m aI m	m aI n @ m	m aI . n @ m	meinem	PRO.Poss.Attr.Dat.Sg.Masc	meine	294
+86.6000833333333	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	294
+86.6500833333333	0.0899791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	294
+86.7400833333333	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	294
+86.8100833333333	0.349979166666667	word	n/a	p a p.a	p a p a	p a p . a	Papa	N.Reg.Dat.Sg.Masc	Papa	295
+86.8100833333333	0.119979166666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	295
+86.9300833333333	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	295
+86.9700833333333	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	295
+87.0000833333333	0.159979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	295
+87.1600833333333	0.409979166666667	word	n/a	e:6	? e: 6	? e:6	eher	ADV	eher	296
+87.1600833333333	0.209979166666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	296
+87.3700833333333	0.199979166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	296
+87.5700833333333	0.119979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+87.6900833333333	0.179979166666667	word	n/a	? U n	? U n t	? U n t	und	CONJ.Coord	und	297
+87.6900833333333	0.0399791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	297
+87.7300833333333	0.109979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	297
+87.8400833333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	297
+87.8700833333333	0.179979166666667	word	n/a	d e:6	d e: 6	d e:6	der	PRO.Dem.Subst.Nom.Sg.Masc	die	298
+87.8700833333333	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	298
+87.9300833333333	0.0799791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	298
+88.0100833333333	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	298
+88.0500833333333	0.159979166666667	word	n/a	a: r	v a: r	v a: r	war	VFIN.Aux.3.Sg.Past.Ind	sein	299
+88.0500833333333	0.129979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	299
+88.1800833333333	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	299
+88.2100833333333	0.109979166666667	word	n/a	a n	d a n	d a n	dann	ADV	dann	300
+88.2100833333333	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	300
+88.2800833333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	300
+88.3200833333333	0.199979166666667	word	n/a	aU x	? aU x	? aU x	auch	ADV	auch	301
+88.3200833333333	0.119979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	301
+88.4400833333333	0.0799791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	301
+88.5200833333333	0.139979166666667	word	n/a	h E l	h E l	h E l	hell	ADJD.Pos	hell	302
+88.5200833333333	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	302
+88.5500833333333	0.0599791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	302
+88.6100833333333	0.0499791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	302
+88.6600833333333	0.249979166666667	word	n/a	aU f	? aU f	? aU f	auf	PART.Verb	auf	303
+88.6600833333333	0.209979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	303
+88.8700833333333	0.0399791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	303
+88.9100833333333	0.0520208333333333	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+88.962125	0.219979166666667	word	n/a	v aI l	v aI l	v aI l	weil	CONJ.SubFin	weil	304
+88.962125	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	304
+89.002125	0.109979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	304
+89.112125	0.0699791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	304
+89.182125	0.159979166666667	word	n/a	v E n	v E n	v E n	wenn	CONJ.SubFin	wenn	305
+89.182125	0.0499791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	305
+89.232125	0.0499791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	305
+89.282125	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	305
+89.342125	0.149979166666667	word	n/a	v i:6	v i: 6	v i:6	wir	PRO.Pers.Subst.1.Nom.Pl.*	sie	306
+89.342125	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	306
+89.372125	0.0599791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	306
+89.432125	0.0599791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	306
+89.492125	0.239979166666667	word	n/a	b aI.d @	b aI d @	b aI . d @	beide	PRO.Indef.Subst.Nom.Pl.*	beide	307
+89.492125	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	307
+89.552125	0.0999791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	307
+89.652125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	307
+89.682125	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	307
+89.732125	0.169979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Acc.Sg.Neut	die	308
+89.732125	0.0499791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	308
+89.782125	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	308
+89.822125	0.0799791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	308
+89.902125	0.349979166666667	word	n/a	I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	309
+89.902125	0.0599791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	309
+89.962125	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	309
+89.992125	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	309
+90.022125	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	309
+90.052125	0.199979166666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	309
+90.252125	0.129979166666667	word	n/a	z O	z O	z O	so	ADV	so	310
+90.252125	0.0599791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	310
+90.312125	0.0699791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	310
+90.382125	0.159979166666667	word	n/a	f O m	f O m	f O m	vom	APPRART.Dat.Sg.Masc	von	311
+90.382125	0.0799791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	311
+90.462125	0.0499791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	311
+90.512125	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	311
+90.542125	0.419979166666667	word	n/a	d I s.k aU n.t 6	d I s k aU n t 6	d I s . k aU n . t 6	Discounter	N.Reg.Dat.Sg.Masc	Discounter	312
+90.542125	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	312
+90.582125	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	312
+90.612125	0.0699791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	312
+90.682125	0.0799791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	312
+90.762125	0.0599791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	312
+90.822125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	312
+90.852125	0.0599791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	312
+90.912125	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	312
+90.962125	0.0999791666666667	word	n/a	m a:	m a: l	m a: l	mal	ADV	mal	313
+90.962125	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	313
+91.022125	0.0399791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	313
+91.062125	0.489979166666667	word	n/a	m I t.g @.b r a x t	m I t g @ b r a x t	m I t . g @ . b r a x t	mitgebracht	VPP.Full.Psp	mitbringen	314
+91.062125	0.0899791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.152125	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.192125	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.222125	0.0699791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.292125	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.322125	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.382125	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.412125	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.452125	0.0599791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.512125	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	314
+91.552125	0.149979166666667	word	n/a	h a.? n	h a t @ n	h a t . @ n	hatten	VFIN.Aux.3.Pl.Past.Ind	haben	315
+91.552125	0.0399791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	315
+91.592125	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	315
+91.642125	0.0299791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	315
+91.672125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	315
+91.702125	0.109979166666667	word	n/a	d a n	d a n	d a n	dann	CONJ.Coord	<unknown>	316
+91.702125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	316
+91.732125	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	316
+91.782125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	316
+91.812125	0.119979166666667	word	n/a	h a: m	h a: b @ n	h a: . b @ n	haben	VFIN.Aux.1.Pl.Pres.Ind	haben	317
+91.812125	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	317
+91.842125	0.0599791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	317
+91.902125	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	317
+91.932125	0.119979166666667	word	n/a	v i:6	v i: 6	v i:6	wir	PRO.Pers.Subst.1.Nom.Pl.*	sie	318
+91.932125	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	318
+91.962125	0.0399791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	318
+92.002125	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	318
+92.052125	0.279979166666667	word	n/a	b aI.d @	b aI d @	b aI . d @	beide	PRO.Indef.Subst.Nom.Pl.*	beide	319
+92.052125	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	319
+92.082125	0.149979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	319
+92.232125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	319
+92.262125	0.0699791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	319
+92.332125	0.129979166666667	word	n/a	m 6	? I m 6	? I m . 6	immer	ADV	immer	320
+92.332125	0.0799791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	320
+92.412125	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	320
+92.462125	0.249979166666667	word	n/a	g E6.n @	g E 6 n @	g E6 . n @	gerne	ADV	gerne	321
+92.462125	0.0799791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	321
+92.542125	0.0299791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	321
+92.572125	0.0599791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	321
+92.632125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	321
+92.662125	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	321
+92.712125	0.329979166666667	word	n/a	d a f.O n	d a f O n	d a f . O n	davon	PROADV.Dem	davon	322
+92.712125	0.0499791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	322
+92.762125	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	322
+92.832125	0.109979166666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	322
+92.942125	0.0399791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	322
+92.982125	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	322
+93.042125	0.560020833333333	word	n/a	g @.g E s.n	g @ g E s @ n	g @ . g E s . @ n	gegessen	ADJD.Pos	gegessen	323
+93.042125	0.0499791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	323
+93.092125	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	323
+93.132125	0.0599791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	323
+93.192125	0.119979166666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	323
+93.312125	0.0899791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	323
+93.402125	0.200020833333333	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	323
+93.6021666666667	0.8099375	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+94.412125	0.387104166666667	word	n/a	? U n t	? U n t	? U n t	und	CONJ.Coord	und	324
+94.412125	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	324
+94.44925	0.149979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	324
+94.59925	0.129979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	324
+94.72925	0.0699791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	324
+94.79925	0.412854166666667	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	325
+94.79925	0.249979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	325
+95.04925	0.162854166666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	325
+95.212125	1.07279166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+96.2849375	0.157104166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	326
+96.2849375	0.0371041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	326
+96.3220625	0.0899791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	326
+96.4120625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	326
+96.4420625	0.129979166666667	word	n/a	h a t	h a t	h a t	hat	VFIN.Aux.3.Sg.Pres.Ind	haben	327
+96.4420625	0.0399791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	327
+96.4820625	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	327
+96.5420625	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	327
+96.5720625	0.0799791666666667	word	n/a	E6	? E 6	? E6	er	PRO.Pers.Subst.3.Nom.Sg.Masc	sie	328
+96.5720625	0.0499791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	328
+96.6220625	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	328
+96.6520625	0.119979166666667	word	n/a	m I C	m I C	m I C	mich	PRO.Pers.Subst.1.Acc.Sg.*	sie	329
+96.6520625	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	329
+96.7020625	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	329
+96.7320625	0.0399791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	329
+96.7720625	0.319979166666667	word	n/a	I6 N.v a n	? I 6 g @ n t v a n	? I6 . g @ n t . v a n	irgendwann	ADV	irgendwann	330
+96.7720625	0.0999791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	330
+96.8720625	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	330
+96.9020625	0.0499791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	330
+96.9520625	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	330
+96.9820625	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	330
+97.0420625	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	330
+97.0920625	0.109979166666667	word	n/a	m a: l	m a: l	m a: l	mal	ADV	mal	331
+97.0920625	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	331
+97.1320625	0.0399791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	331
+97.1720625	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	331
+97.2020625	0.669979166666667	word	n/a	b @.g l aI.t @ t	b @ g l aI t @ t	b @ . g l aI . t @ t	begleitet	VPP.Full.Psp	begleiten	332
+97.2020625	0.0499791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	332
+97.2520625	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	332
+97.3120625	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	332
+97.3520625	0.0499791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	332
+97.4020625	0.149979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	332
+97.5520625	0.119979166666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	332
+97.6720625	0.0899791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	332
+97.7620625	0.109979166666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	332
+97.8720625	0.359979166666667	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	333
+97.8720625	0.289979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	333
+98.1620625	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	333
+98.2320625	0.109979166666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	334
+98.2320625	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	334
+98.2820625	0.0599791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	334
+98.3420625	0.189979166666667	word	n/a	g l aU b	g l aU b @	g l aU . b @	glaube	VFIN.Full.1.Sg.Pres.Ind	glauben	335
+98.3420625	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	335
+98.3820625	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	335
+98.4120625	0.0699791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	335
+98.4820625	0.0499791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	335
+98.5320625	0.0999791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	336
+98.5320625	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	336
+98.5620625	0.0699791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	336
+98.6320625	0.259979166666667	word	n/a	m U s.t @	m U s t @	m U s . t @	musste	VFIN.Mod.1.Sg.Past.Ind	müssen	337
+98.6320625	0.0499791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	337
+98.6820625	0.0999791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	337
+98.7820625	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	337
+98.8220625	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	337
+98.8620625	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	337
+98.8920625	0.0899791666666667	word	n/a	n O	n O x	n O x	noch	ADV	noch	338
+98.8920625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	338
+98.9220625	0.0599791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	338
+98.9820625	0.279979166666667	word	n/a	I6 N.v a s	? I 6 g @ n t v a s	? I6 . g @ n t . v a s	irgendwas	PRO.Indef.Subst.*.*.*	irgendwas	339
+98.9820625	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	339
+99.0320625	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	339
+99.0620625	0.0399791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	339
+99.1020625	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	339
+99.1320625	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	339
+99.2020625	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	339
+99.2620625	0.0138541666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+99.2759375	0.487104166666667	word	n/a	? a p.g e: m	? a p g e: b @ n	? a p . g e: . b @ n	abgeben	VINF.Full	abgeben	340
+99.2759375	0.0571041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	340
+99.3330625	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	340
+99.3630625	0.109979166666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	340
+99.4730625	0.0499791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	340
+99.5230625	0.149979166666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	340
+99.6730625	0.0899791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	340
+99.7630625	0.129979166666667	word	n/a	a n	? a n	? a n	an	APPR	an	341
+99.7630625	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	341
+99.8430625	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	341
+99.8930625	0.179979166666667	word	n/a	m aI.n 6	m aI n 6	m aI . n 6	meiner	PRO.Poss.Attr.Dat.Sg.Fem	meine	342
+99.8930625	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	342
+99.9330625	0.0399791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	342
+99.9730625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	342
+100.0030625	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	342
+100.0730625	0.729979166666667	word	n/a	h o: x.S u:.l @	h o: x S u: l @	h o: x . S u: . l @	Hochschule	N.Reg.Dat.Sg.Fem	Hochschule	343
+100.0730625	0.0999791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	343
+100.1730625	0.139979166666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	343
+100.3130625	0.0499791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	343
+100.3630625	0.0999791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	343
+100.4630625	0.109979166666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	343
+100.5730625	0.0499791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	343
+100.6230625	0.179979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	343
+100.8030625	0.139979166666667	word	n/a	U n	? U n t	? U n t	und	CONJ.Coord	und	344
+100.8030625	0.109979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	344
+100.9130625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	344
+100.9430625	0.189979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	345
+100.9430625	0.0499791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	345
+100.9930625	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	345
+101.0730625	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	345
+101.1330625	0.159979166666667	word	n/a	h a t	h a t	h a t	hat	VFIN.Aux.3.Sg.Pres.Ind	haben	346
+101.1330625	0.0799791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	346
+101.2130625	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	346
+101.2530625	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	346
+101.2930625	0.169979166666667	word	n/a	E6	? E 6	? E6	er	PRO.Pers.Subst.3.Nom.Sg.Masc	sie	347
+101.2930625	0.0399791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	347
+101.3330625	0.129979166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	347
+101.4630625	0.289979166666667	word	n/a	z I C	z I C	z I C	sich	PRO.Refl.Subst.3.Dat.Sg.*	sie	348
+101.4630625	0.0699791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	348
+101.5330625	0.0699791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	348
+101.6030625	0.149979166666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	348
+101.7530625	0.519979166666667	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	349
+101.7530625	0.489979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	349
+102.2430625	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	349
+102.2730625	0.185854166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+102.4589375	0.157104166666667	word	n/a	? I s	? I s t	? I s t	ist	VFIN.Aux.3.Sg.Pres.Ind	sein	350
+102.4589375	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	350
+102.4960625	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	350
+102.5260625	0.0899791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	350
+102.6160625	0.0660416666666667	word	n/a	E6	? E 6	? E6	er	PRO.Pers.Subst.3.Nom.Sg.Masc	sie	351
+102.6160625	0.0299791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	351
+102.6460625	0.0360416666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	351
+102.682125	0.647104166666667	word	n/a	m I t.g @.f a: n	m I t g @ f a: r @ n	m I t . g @ . f a: . r @ n	mitgefahren	ADJD.Pos	mitgefahren	352
+102.682125	0.0371041666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	352
+102.71925	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	352
+102.76925	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	352
+102.80925	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	352
+102.84925	0.139979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	352
+102.98925	0.0499791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	352
+103.03925	0.229979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	352
+103.26925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	352
+103.32925	0.239979166666667	word	n/a	U n t	? U n t	? U n t	und	CONJ.Coord	und	353
+103.32925	0.0999791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	353
+103.42925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	353
+103.48925	0.0799791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	353
+103.56925	0.412854166666667	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	354
+103.56925	0.379979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	354
+103.94925	0.0328541666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	354
+103.982125	1.20710416666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+105.18925	0.202854166666667	word	n/a	j a	j a	j a	ja	ITJ	ja	355
+105.18925	0.0899791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	355
+105.27925	0.112854166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	355
+105.392125	0.157104166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	356
+105.392125	0.0371041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	356
+105.42925	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	356
+105.48925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	356
+105.54925	0.192854166666667	word	n/a	a:6 n	v a: r @ n	v a: . r @ n	waren	VFIN.Aux.1.Pl.Past.Ind	sein	357
+105.54925	0.129979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	357
+105.67925	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	357
+105.70925	0.0328541666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	357
+105.742125	0.187104166666667	word	n/a	v i:6	v i: 6	v i:6	wir	PRO.Pers.Subst.1.Nom.Pl.*	sie	358
+105.742125	0.0371041666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	358
+105.77925	0.0799791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	358
+105.85925	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	358
+105.92925	0.589979166666667	word	n/a	b aI.d @	b aI d @	b aI . d @	beide	PRO.Indef.Subst.Nom.Pl.*	beide	359
+105.92925	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	359
+105.98925	0.139979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	359
+106.12925	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	359
+106.16925	0.349979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	359
+106.51925	0.0399791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+106.55925	0.452854166666667	word	n/a	ts u.z a.m @ n	ts u z a m @ n	t s u . z a . m @ n	zusammen	ADV	zusammen	360
+106.55925	0.0699791666666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	360
+106.62925	0.0399791666666667	phoneme	u	n/a	n/a	n/a	n/a	n/a	n/a	360
+106.66925	0.0599791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	360
+106.72925	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	360
+106.82925	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	360
+106.85925	0.119979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	360
+106.97925	0.0328541666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	360
+107.012125	1.05685416666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+108.069	0.197104166666667	word	n/a	? aU.f n	? aU f m	? aU . f m	aufm	ADJD.Pos	<unknown>	361
+108.069	0.0471041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	361
+108.116125	0.0699791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	361
+108.186125	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	361
+108.216125	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	361
+108.266125	0.369979166666667	word	n/a	r Y k.v e: k	r Y k v e: k	r Y k . v e: k	Rückweg	N.Reg.Acc.Sg.Masc	Rückweg	362
+108.266125	0.0699791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	362
+108.336125	0.0899791666666667	phoneme	Y	n/a	n/a	n/a	n/a	n/a	n/a	362
+108.426125	0.0799791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	362
+108.506125	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	362
+108.546125	0.0599791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	362
+108.606125	0.0299791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	362
+108.636125	0.129979166666667	word	n/a	n t	? U n t	? U n t	und	CONJ.Coord	und	363
+108.636125	0.0899791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	363
+108.726125	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	363
+108.766125	0.0671041666666667	word	n/a	d a	d a n	d a n	dann	ADV	dann	364
+108.766125	0.0371041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	364
+108.80325	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	364
+108.83325	0.142854166666667	word	n/a	h a: p	h a: p	h a: p	hab	VIMP.Aux.2.Sg	haben	365
+108.83325	0.0399791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	365
+108.87325	0.0699791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	365
+108.94325	0.0328541666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	365
+108.976125	0.147104166666667	word	n/a	? I	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	366
+108.976125	0.0971041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	366
+109.07325	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	366
+109.12325	0.239979166666667	word	n/a	@.d a x	g @ d a x t	g @ . d a x t	gedacht	VPP.Full.Psp	denken|gedenken	367
+109.12325	0.0999791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	367
+109.22325	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	367
+109.25325	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	367
+109.32325	0.0399791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	367
+109.36325	0.0299791666666667	word	n/a	x	? a x	? a x	ach	ITJ	ach	368
+109.36325	0.0299791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	368
+109.39325	0.179979166666667	word	n/a	k O m	k O m	k O m	komm	VIMP.Full.2.Sg	kommen	369
+109.39325	0.0599791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	369
+109.45325	0.0799791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	369
+109.53325	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	369
+109.57325	0.309979166666667	word	n/a	f r a: k s	f r a: k s t	f r a: k s t	fragst	VFIN.Full.2.Sg.Pres.Ind	fragen	370
+109.57325	0.0399791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	370
+109.61325	0.0499791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	370
+109.66325	0.109979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	370
+109.77325	0.0499791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	370
+109.82325	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	370
+109.88325	0.0799791666666667	word	n/a	i: n	? i: n	? i: n	ihn	PRO.Pers.Subst.3.Acc.Sg.Masc	sie	371
+109.88325	0.0499791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	371
+109.93325	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	371
+109.96325	0.119979166666667	word	n/a	m a: l	m a: l	m a: l	mal	ADV	mal	372
+109.96325	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	372
+109.99325	0.0599791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	372
+110.05325	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	372
+110.08325	0.109979166666667	word	n/a	O b	? O p	? O p	ob	CONJ.SubFin	ob	373
+110.08325	0.0499791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	373
+110.13325	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	373
+110.19325	0.0599791666666667	word	n/a	E6	? E 6	? E6	er	PRO.Pers.Subst.3.Nom.Sg.Masc	sie	374
+110.19325	0.0299791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	374
+110.22325	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	374
+110.25325	0.119979166666667	word	n/a	n I C t	n I C t	n I C t	nicht	PART.Neg	nicht	375
+110.25325	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	375
+110.28325	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	375
+110.31325	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	375
+110.34325	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	375
+110.37325	0.0199791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+110.39325	0.199979166666667	word	n/a	b O k	b O k	b O k	Bock	TRUNC.Noun	<unknown>	376
+110.39325	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	376
+110.45325	0.0999791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	376
+110.55325	0.0399791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	376
+110.59325	0.179979166666667	word	n/a	h a t	h a t	h a t	hat	VFIN.Aux.3.Sg.Pres.Ind	haben	377
+110.59325	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	377
+110.62325	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	377
+110.72325	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	377
+110.77325	0.159979166666667	word	n/a	m a:	m a: l	m a: l	mal	ADV	mal	378
+110.77325	0.0799791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	378
+110.85325	0.0799791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	378
+110.93325	0.379979166666667	word	n/a	E:	? E:	? E:	äh	ITJ	äh	379
+110.93325	0.379979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	379
+111.31325	0.388854166666667	word	n/a	z O	z O	z O	so	ADV	so	380
+111.31325	0.0699791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	380
+111.38325	0.318854166666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	380
+111.702125	0.369979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+112.072125	0.247854166666667	word	n/a	S I k	S I k	S I k	schick	ADJD.Pos	schick	381
+112.072125	0.127104166666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	381
+112.19925	0.0799791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	381
+112.27925	0.0407291666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	381
+112.32	0.287104166666667	word	n/a	? E s.@ n	? E s @ n	? E s . @ n	essen	VINF.Full	essen	382
+112.32	0.0471041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	382
+112.367125	0.0999791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	382
+112.467125	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	382
+112.517125	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	382
+112.577125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	382
+112.607125	0.199979166666667	word	n/a	ts u	ts u	t s u	zu	PART.Zu	zu	383
+112.607125	0.0899791666666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	383
+112.697125	0.109979166666667	phoneme	u	n/a	n/a	n/a	n/a	n/a	n/a	383
+112.807125	0.399979166666667	word	n/a	g e: n	g e: @ n	g e: . @ n	gehen	VINF.Full	gehen	384
+112.807125	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	384
+112.837125	0.279979166666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	384
+113.117125	0.0899791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	384
+113.207125	0.349979166666667	word	n/a	z U S.i	z U S i	z U S . i	Sushi	N.Reg.Acc.Pl.Neut	Sushi	385
+113.207125	0.0899791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	385
+113.297125	0.0899791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	385
+113.387125	0.0999791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	385
+113.487125	0.0699791666666667	phoneme	i	n/a	n/a	n/a	n/a	n/a	n/a	385
+113.557125	0.279979166666667	word	n/a	j a	j a	j a	ja	ADV	ja	386
+113.557125	0.139979166666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	386
+113.697125	0.139979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	386
+113.837125	0.129979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	387
+113.837125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	387
+113.867125	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	387
+113.937125	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	387
+113.967125	0.119979166666667	word	n/a	h a: m	h a: b @ n	h a: . b @ n	haben	VFIN.Aux.1.Pl.Pres.Ind	haben	388
+113.967125	0.0399791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	388
+114.007125	0.0399791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	388
+114.047125	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	388
+114.087125	0.0599791666666667	word	n/a	v @	v i: 6	v i:6	wir	PRO.Pers.Subst.1.Nom.Pl.*	sie	389
+114.087125	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	389
+114.117125	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	389
+114.147125	0.0599791666666667	word	n/a	d a	d a	d a	da	ADV	da	390
+114.147125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	390
+114.177125	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	390
+114.207125	0.0899791666666667	word	n/a	aU	? aU x	? aU x	auch	ADV	auch	391
+114.207125	0.0899791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	391
+114.297125	0.129979166666667	word	n/a	n O	n O x	n O x	noch	ADV	noch	392
+114.297125	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	392
+114.337125	0.0899791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	392
+114.427125	0.277875	word	n/a	p l a t s	p l a t s	p l a t s	Platz	N.Reg.Acc.Sg.Masc	Platz	393
+114.427125	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	393
+114.457125	0.0599791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	393
+114.517125	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	393
+114.617125	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	393
+114.667125	0.037875	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	393
+114.705020833333	0.419958333333333	word	n/a	g @.k r i: C t	g @ k r i: k t	g @ . k r i: k t	gekriegt	ADJD.Pos	gekriegt	394
+114.705020833333	0.0371041666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	394
+114.742145833333	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	394
+114.782145833333	0.0699791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	394
+114.852145833333	0.0399791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	394
+114.892145833333	0.0799791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	394
+114.972145833333	0.0799791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	394
+115.052145833333	0.0728333333333333	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	394
+115.125	1.272	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+116.397020833333	0.487104166666667	word	n/a	? a l.z o:	? a l z o:	? a l . z o:	also	ADV	also	395
+116.397020833333	0.0471041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	395
+116.444145833333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	395
+116.474145833333	0.0499791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	395
+116.524145833333	0.109979166666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	395
+116.634145833333	0.249979166666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	395
+116.884145833333	0.355833333333333	word	n/a	? E6	? E 6	? E6	er	PRO.Pers.Subst.3.Nom.Sg.Masc	sie	396
+116.884145833333	0.189979166666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	396
+117.074145833333	0.109979166666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	396
+117.184145833333	0.0558333333333333	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	396
+117.24	0.947104166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+118.187125	0.477104166666667	word	n/a	v a: n.z I n.I C	v a: n z I n I C	v a: n . z I n . I C	wahnsinnig	ADJD.Pos	wahnsinnig	397
+118.187125	0.0871041666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	397
+118.27425	0.139979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	397
+118.41425	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	397
+118.45425	0.0499791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	397
+118.50425	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	397
+118.53425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	397
+118.56425	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	397
+118.61425	0.0499791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	397
+118.66425	0.00997916666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+118.67425	0.469979166666667	word	n/a	b @.g aI s.t 6 t	b @ g aI s t 6 t	b @ . g aI s . t 6 t	begeistert	VFIN.Full.3.Sg.Pres.Ind	begeistern	398
+118.67425	0.0499791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	398
+118.72425	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	398
+118.76425	0.0599791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	398
+118.82425	0.119979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	398
+118.94425	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	398
+119.00425	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	398
+119.04425	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	398
+119.11425	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	398
+119.14425	0.0899791666666667	word	n/a	U n	? U n t	? U n t	und	CONJ.Coord	und	399
+119.14425	0.0299791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	399
+119.17425	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	399
+119.23425	0.269979166666667	word	n/a	j e:.d @ s	j e: d @ s	j e: . d @ s	jedes	PRO.Indef.Subst.Nom.Sg.Neut	jede	400
+119.23425	0.0299791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	400
+119.26425	0.0699791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	400
+119.33425	0.0499791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	400
+119.38425	0.0599791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	400
+119.44425	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	400
+119.50425	0.129979166666667	word	n/a	m a:	m a: l	m a: l	mal	ADV	mal	401
+119.50425	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	401
+119.56425	0.0699791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	401
+119.63425	0.0999791666666667	word	n/a	v E n	v E n	v E n	wenn	CONJ.SubFin	wenn	402
+119.63425	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	402
+119.66425	0.0399791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	402
+119.70425	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	402
+119.73425	0.0799791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	403
+119.73425	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	403
+119.78425	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	403
+119.81425	0.169979166666667	word	n/a	j E t s	j E t s t	j E t s t	jetzt	ADV	jetzt	404
+119.81425	0.0499791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	404
+119.86425	0.0599791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	404
+119.92425	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	404
+119.95425	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	404
+119.98425	0.229979166666667	word	n/a	I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	405
+119.98425	0.0799791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	405
+120.06425	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	405
+120.09425	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	405
+120.12425	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	405
+120.15425	0.0599791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	405
+120.21425	0.2836875	word	n/a	z a:.g @	z a: g @	z a: . g @	sage	VFIN.Full.1.Sg.Pres.Ind	sagen	406
+120.21425	0.0799791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	406
+120.29425	0.139979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	406
+120.43425	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	406
+120.46425	0.0336875	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	406
+120.497958333333	0.0871041666666667	word	n/a	? C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	407
+120.497958333333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	407
+120.535083333333	0.0499791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	407
+120.585083333333	0.209979166666667	word	n/a	k O m	k O m	k O m	komm	VIMP.Full.2.Sg	kommen	408
+120.585083333333	0.0799791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	408
+120.665083333333	0.0699791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	408
+120.735083333333	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	408
+120.795083333333	0.0799791666666667	word	n/a	a m	? a m	? a m	am	APPRART.Dat.Sg.Neut	an	409
+120.795083333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	409
+120.845083333333	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	409
+120.875083333333	0.449979166666667	word	n/a	v O x.n E n.d @	v O x @ n ? E n d @	v O x . @ n . ? E n . d @	Wochenende	N.Reg.Dat.Sg.Neut	Wochenende	410
+120.875083333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	410
+120.905083333333	0.0799791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	410
+120.985083333333	0.0899791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	410
+121.075083333333	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	410
+121.125083333333	0.0899791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	410
+121.215083333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	410
+121.255083333333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	410
+121.285083333333	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	410
+121.325083333333	0.139979166666667	word	n/a	n a: x	n a: x	n a: x	nach	APPR	nach	411
+121.325083333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	411
+121.365083333333	0.0699791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	411
+121.435083333333	0.0299791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	411
+121.465083333333	0.703916666666667	word	n/a	h aU.z @	h aU z @	h aU . z @	Hause	N.Reg.Dat.Sg.Neut	Haus	412
+121.465083333333	0.0299791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	412
+121.495083333333	0.269979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	412
+121.765083333333	0.0799791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	412
+121.845083333333	0.323916666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	412
+122.169020833333	0.547104166666667	word	n/a	? o:.d 6	? o: d 6	? o: . d 6	oder	CONJ.Coord	oder	413
+122.169020833333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	413
+122.206145833333	0.0699791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	413
+122.276145833333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	413
+122.306145833333	0.409979166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	413
+122.716145833333	0.270958333333333	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	414
+122.716145833333	0.229979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	414
+122.946145833333	0.0409583333333333	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	414
+122.987125	0.6278125	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+123.614958333333	0.257104166666667	word	n/a	? I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	415
+123.614958333333	0.0471041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	415
+123.662083333333	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	415
+123.712083333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	415
+123.742083333333	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	415
+123.772083333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	415
+123.802083333333	0.0699791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	415
+123.872083333333	0.169979166666667	word	n/a	I n.6	? I n 6	? I n . 6	inner	ADJA.Pos.Dat.Sg.Fem	<unknown>	416
+123.872083333333	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	416
+123.902083333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	416
+123.942083333333	0.0999791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	416
+124.042083333333	0.229979166666667	word	n/a	v O x.@	v O x @	v O x . @	Woche	N.Reg.Dat.Sg.Fem	Woche	417
+124.042083333333	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	417
+124.082083333333	0.0899791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	417
+124.172083333333	0.0499791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	417
+124.222083333333	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	417
+124.272083333333	0.409979166666667	word	n/a	m a: l	m a: l	m a: l	mal	ADV	mal	418
+124.272083333333	0.0999791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	418
+124.372083333333	0.229979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	418
+124.602083333333	0.0799791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	418
+124.682083333333	0.279979166666667	word	n/a	U n t	? U n t	? U n t	und	CONJ.Coord	und	419
+124.682083333333	0.139979166666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	419
+124.822083333333	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	419
+124.892083333333	0.0699791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	419
+124.962083333333	0.279979166666667	word	n/a	E: m	? E: m	? E: m	ähm	ITJ	ähm	420
+124.962083333333	0.219979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	420
+125.182083333333	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	420
+125.242083333333	0.109979166666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	421
+125.242083333333	0.0699791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	421
+125.312083333333	0.0399791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	421
+125.352083333333	0.429979166666667	word	n/a	t e.l e.f o.n i:6	t e l e f o n i: 6	t e . l e . f o . n i:6	telefonier	ADJD.Comp	<unknown>	422
+125.352083333333	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.402083333333	0.109979166666667	phoneme	e	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.512083333333	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.552083333333	0.0399791666666667	phoneme	e	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.592083333333	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.622083333333	0.0499791666666667	phoneme	o	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.672083333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.702083333333	0.0499791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.752083333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	422
+125.782083333333	0.249979166666667	word	n/a	g r a:.d @	g @ r a: d @	g @ . r a: . d @	gerade	ADV	gerade	423
+125.782083333333	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	423
+125.812083333333	0.0299791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	423
+125.842083333333	0.0799791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	423
+125.922083333333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	423
+125.952083333333	0.0799791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	423
+126.032083333333	0.309979166666667	word	n/a	ts u:.f E l.I C	ts u: f E l I C	t s u: . f E l . I C	zufällig	ADJD.Pos	zufällig	424
+126.032083333333	0.0699791666666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	424
+126.102083333333	0.0599791666666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	424
+126.162083333333	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	424
+126.192083333333	0.0499791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	424
+126.242083333333	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	424
+126.272083333333	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	424
+126.312083333333	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	424
+126.342083333333	0.169979166666667	word	n/a	m I d	m I t	m I t	mit	APPR	mit	425
+126.342083333333	0.0899791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	425
+126.432083333333	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	425
+126.482083333333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	425
+126.512083333333	0.109979166666667	word	n/a	i: m	? i: m	? i: m	ihm	PRO.Pers.Subst.3.Dat.Sg.Masc	sie	426
+126.512083333333	0.0799791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	426
+126.592083333333	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	426
+126.622083333333	0.119979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	427
+126.622083333333	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	427
+126.662083333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	427
+126.712083333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	427
+126.742083333333	0.169979166666667	word	n/a	k O m	k O m t	k O m t	kommt	VFIN.Full.3.Sg.Pres.Ind	kommen	428
+126.742083333333	0.0599791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	428
+126.802083333333	0.0699791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	428
+126.872083333333	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	428
+126.912083333333	0.309979166666667	word	n/a	m aI s.t n s	m aI s t @ n s	m aI s . t @ n s	meistens	ADV	meistens	429
+126.912083333333	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	429
+126.942083333333	0.119979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	429
+127.062083333333	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	429
+127.102083333333	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	429
+127.132083333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	429
+127.172083333333	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	429
+127.222083333333	0.149979166666667	word	n/a	z O n	z O n	z O n	son	SYM.Other.Auth	<unknown>	430
+127.222083333333	0.0299791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	430
+127.252083333333	0.0599791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	430
+127.312083333333	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	430
+127.372083333333	0.229979166666667	word	n/a	z a t s	z a t s	z a t s	Satz	N.Reg.Nom.Sg.Masc	Satz	431
+127.372083333333	0.0299791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	431
+127.402083333333	0.0999791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	431
+127.502083333333	0.0499791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	431
+127.552083333333	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	431
+127.602083333333	0.225020833333333	word	n/a	v i:	v i:	v i:	wie	PROADV.Inter	wie	432
+127.602083333333	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	432
+127.642083333333	0.185020833333333	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	432
+127.827125	0.974854166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+128.802	0.295104166666667	word	n/a	k a n s t	k a n s t	k a n s t	kannst	VFIN.Mod.2.Sg.Pres.Ind	können	433
+128.802	0.0371041666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	433
+128.839125	0.119979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	433
+128.959125	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	433
+129.019125	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	433
+129.059125	0.0379791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	433
+129.097125	0.0271041666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+129.12425	0.196729166666667	word	n/a	f i.l aI t	f i l aI C t	f i . l aI C t	vielleicht	ADV	vielleicht	434
+129.12425	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	434
+129.15425	0.0499791666666667	phoneme	i	n/a	n/a	n/a	n/a	n/a	n/a	434
+129.20425	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	434
+129.23425	0.0499791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	434
+129.28425	0.0367291666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	434
+129.321	0.0871041666666667	word	n/a	n O	n O x	n O x	noch	ADV	noch	435
+129.321	0.0371041666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	435
+129.358125	0.0499791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	435
+129.408125	0.128979166666667	word	n/a	n E	n E	n E	ne	PART.Ans	ne	436
+129.408125	0.0899791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	436
+129.498125	0.0389791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	436
+129.537125	0.327104166666667	word	n/a	z U S.i	z U S i	z U S . i	Sushi	N.Reg.Nom.Sg.Neut	Sushi	437
+129.537125	0.0871041666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	437
+129.62425	0.0899791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	437
+129.71425	0.0599791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	437
+129.77425	0.0899791666666667	phoneme	i	n/a	n/a	n/a	n/a	n/a	n/a	437
+129.86425	0.379979166666667	word	n/a	p l a t.@	p l a t @	p l a t . @	Platte	N.Reg.Acc.Sg.Fem	Platte	438
+129.86425	0.0399791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	438
+129.90425	0.0499791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	438
+129.95425	0.129979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	438
+130.08425	0.129979166666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	438
+130.21425	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	438
+130.24425	0.602895833333333	word	n/a	m I t.b r I N.@ n	m I t b r I N @ n	m I t . b r I N . @ n	mitbringen	VINF.Full	mitbringen	439
+130.24425	0.0699791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.31425	0.109979166666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.42425	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.45425	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.48425	0.0999791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.58425	0.139979166666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.72425	0.0499791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.77425	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.81425	0.0328958333333333	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	439
+130.847166666667	0.498833333333333	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+131.346020833333	0.116083333333333	word	n/a	j a	j a	j a	ja	ADV	ja	440
+131.346020833333	0.0471041666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	440
+131.393145833333	0.0689583333333333	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	440
+131.462125	0.408854166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+131.871	0.237104166666667	word	n/a	? a l.z o:	? a l z o:	? a l . z o:	also	ADV	also	441
+131.871	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	441
+131.908125	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	441
+131.938125	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	441
+131.978125	0.0399791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	441
+132.018125	0.0899791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	441
+132.108125	0.109979166666667	word	n/a	d a	d a	d a	da	ADV	da	442
+132.108125	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	442
+132.138125	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	442
+132.218125	0.129979166666667	word	n/a	b I n	b I n	b I n	bin	VFIN.Aux.1.Sg.Pres.Ind	sein	443
+132.218125	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	443
+132.278125	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	443
+132.308125	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	443
+132.348125	0.0899791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	444
+132.348125	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	444
+132.398125	0.0399791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	444
+132.438125	0.239979166666667	word	n/a	v I6.k l I C	v I 6 k l I C	v I6 . k l I C	wirklich	ADJD.Pos	wirklich	445
+132.438125	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	445
+132.468125	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	445
+132.518125	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	445
+132.548125	0.0299791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	445
+132.578125	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	445
+132.608125	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	445
+132.638125	0.0399791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	445
+132.678125	0.0499791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+132.728125	0.289979166666667	word	n/a	h E l.aU f	h E l aU f	h E l . aU f	hellauf	ADV	hellauf	446
+132.728125	0.0899791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	446
+132.818125	0.0599791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	446
+132.878125	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	446
+132.918125	0.0699791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	446
+132.988125	0.0299791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	446
+133.018125	0.559979166666667	word	n/a	b @.g aI s.t 6 t	b @ g aI s t 6 t	b @ . g aI s . t 6 t	begeistert	ADJD.Pos	begeistert	447
+133.018125	0.0799791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	447
+133.098125	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	447
+133.138125	0.0599791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	447
+133.198125	0.149979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	447
+133.348125	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	447
+133.388125	0.0799791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	447
+133.468125	0.0799791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	447
+133.548125	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	447
+133.578125	0.287875	word	n/a	? U n t	? U n t	? U n t	und	CONJ.Coord	und	448
+133.578125	0.0499791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	448
+133.628125	0.0899791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	448
+133.718125	0.0799791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	448
+133.798125	0.067875	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	448
+133.866020833333	0.287979166666667	word	n/a	? E:	? E:	? E:	äh	ITJ	äh	449
+133.866020833333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	449
+133.903145833333	0.250854166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	449
+134.154020833333	0.215979166666667	word	n/a	? a l.z o:	? a l z o:	? a l . z o:	also	ADV	also	450
+134.154020833333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	450
+134.191145833333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	450
+134.221145833333	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	450
+134.251145833333	0.0499791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	450
+134.301145833333	0.0688541666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	450
+134.370020833333	0.487104166666667	word	n/a	m I n.d @ s.t @ n s	m I n d @ s t @ n s	m I n . d @ s . t @ n s	mindestens	ADV	mindestens	451
+134.370020833333	0.0671041666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.437145833333	0.0599791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.497145833333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.537145833333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.567145833333	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.617145833333	0.0899791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.707145833333	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.747145833333	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.797145833333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.827145833333	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	451
+134.857145833333	0.219979166666667	word	n/a	a l.@	? a l @	? a l . @	alle	PRO.Indef.Attr.Nom.Pl.Fem	alle	452
+134.857145833333	0.109979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	452
+134.967145833333	0.0799791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	452
+135.047145833333	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	452
+135.077145833333	0.229979166666667	word	n/a	ts v aI	ts v aI	t s v aI	zwei	CARD	zwei	453
+135.077145833333	0.0999791666666667	phoneme	ts	n/a	n/a	n/a	n/a	n/a	n/a	453
+135.177145833333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	453
+135.207145833333	0.0999791666666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	453
+135.307145833333	0.564958333333333	word	n/a	v O x.@ n	v O x @ n	v O x . @ n	Wochen	N.Reg.Acc.Pl.Fem	Woche	454
+135.307145833333	0.0599791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	454
+135.367145833333	0.0999791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	454
+135.467145833333	0.0799791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	454
+135.547145833333	0.289979166666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	454
+135.837145833333	0.0349583333333333	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	454
+135.872125	0.689979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+136.562125	0.107104166666667	word	n/a	v Y6	v Y 6 t	v Y6 t	würd	VFIN.Full.1.Sg.Pres.Ind	<unknown>	455
+136.562125	0.0371041666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	455
+136.59925	0.0299791666666667	phoneme	Y	n/a	n/a	n/a	n/a	n/a	n/a	455
+136.62925	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	455
+136.66925	0.0899791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	456
+136.66925	0.0599791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	456
+136.72925	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	456
+136.75925	0.279979166666667	word	n/a	z a: N	z a: g @ n	z a: . g @ n	sagen	VINF.Full	sagen	457
+136.75925	0.0799791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	457
+136.83925	0.169979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	457
+137.00925	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	457
+137.03925	0.28575	word	n/a	b @.S t E l	b @ S t E l	b @ . S t E l	bestell	VIMP.Full.2.Sg	bestellen	458
+137.03925	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	458
+137.06925	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	458
+137.10925	0.0799791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	458
+137.18925	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	458
+137.22925	0.0599791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	458
+137.28925	0.03575	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	458
+137.325020833333	0.0971041666666667	word	n/a	? I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	459
+137.325020833333	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	459
+137.362145833333	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	459
+137.392145833333	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	459
+137.422145833333	0.159979166666667	word	n/a	d a s	d a s	d a s	das	ART.Def.Acc.Sg.Neut	die	460
+137.422145833333	0.0699791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	460
+137.492145833333	0.0599791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	460
+137.552145833333	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	460
+137.582145833333	0.409958333333333	word	n/a	S o: n	S o: n	S o: n	schon	ADV	schon	461
+137.582145833333	0.119979166666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	461
+137.702145833333	0.159979166666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	461
+137.862145833333	0.129958333333333	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	461
+137.992125	0.707104166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+138.69925	0.773729166666667	word	n/a	l aI.d 6	l aI d 6	l aI . d 6	leider	ADV	leider	462
+138.69925	0.109979166666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	462
+138.80925	0.209979166666667	phoneme	aI	n/a	n/a	n/a	n/a	n/a	n/a	462
+139.01925	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	462
+139.07925	0.393729166666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	462
+139.473	0.439104166666667	word	n/a	? E: m	? E: m	? E: m	ähm	ITJ	ähm	463
+139.473	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	463
+139.510125	0.359979166666667	phoneme	E:	n/a	n/a	n/a	n/a	n/a	n/a	463
+139.870125	0.0419791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	463
+139.912125	0.6099375	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+140.522083333333	0.277104166666667	word	n/a	S m E k	S m E k t	S m E k t	schmeckt	VFIN.Full.3.Sg.Pres.Ind	schmecken	464
+140.522083333333	0.0971041666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	464
+140.619208333333	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	464
+140.679208333333	0.0699791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	464
+140.749208333333	0.0499791666666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	464
+140.799208333333	0.0599791666666667	word	n/a	E s	? E s	? E s	es	PRO.Pers.Subst.3.Nom.Sg.Neut	sie	465
+140.799208333333	0.0299791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	465
+140.829208333333	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	465
+140.859208333333	0.179979166666667	word	n/a	h a l	h a l t	h a l t	halt	ADV	halt	466
+140.859208333333	0.0899791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	466
+140.949208333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	466
+140.999208333333	0.0399791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	466
+141.039208333333	0.199979166666667	word	n/a	I m.6	? I m 6	? I m . 6	immer	ADV	immer	467
+141.039208333333	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	467
+141.079208333333	0.0899791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	467
+141.169208333333	0.0699791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	467
+141.239208333333	0.269979166666667	word	n/a	a n.6 s	? a n d 6 s	? a n . d 6 s	anders	ADV	anders	468
+141.239208333333	0.0799791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	468
+141.319208333333	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	468
+141.369208333333	0.0999791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	468
+141.469208333333	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	468
+141.509208333333	0.109979166666667	word	n/a	v E n	v E n	v E n	wenn	CONJ.SubFin	wenn	469
+141.509208333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	469
+141.539208333333	0.0499791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	469
+141.589208333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	469
+141.619208333333	0.119979166666667	word	n/a	m a n	m a n	m a n	man	PRO.Indef.Subst.Nom.Sg.*	man	470
+141.619208333333	0.0599791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	470
+141.679208333333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	470
+141.709208333333	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	470
+141.739208333333	0.139979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Acc.Sg.Neut	die	471
+141.739208333333	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	471
+141.769208333333	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	471
+141.819208333333	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	471
+141.879208333333	0.602895833333333	word	n/a	a p.h o: l t	? a p h o: l t	? a p . h o: l t	abholt	VFIN.Full.3.Sg.Pres.Ind	abholen	472
+141.879208333333	0.189979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	472
+142.069208333333	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	472
+142.099208333333	0.0499791666666667	phoneme	h	n/a	n/a	n/a	n/a	n/a	n/a	472
+142.149208333333	0.149979166666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	472
+142.299208333333	0.0999791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	472
+142.399208333333	0.0828958333333333	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	472
+142.482125	0.609979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+143.092125	0.297104166666667	word	n/a	? a:.b 6	? a: b 6	? a: . b 6	aber	ADV	aber	473
+143.092125	0.0671041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	473
+143.15925	0.0999791666666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	473
+143.25925	0.0399791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	473
+143.29925	0.0899791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	473
+143.38925	0.209979166666667	word	n/a	z O n s	z O n s t	z O n s t	sonst	ADV	sonst	474
+143.38925	0.0599791666666667	phoneme	z	n/a	n/a	n/a	n/a	n/a	n/a	474
+143.44925	0.0599791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	474
+143.50925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	474
+143.54925	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	474
+143.59925	0.129979166666667	word	n/a	I s t	? I s t	? I s t	ist	VFIN.Aux.3.Sg.Pres.Ind	sein	475
+143.59925	0.0499791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	475
+143.64925	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	475
+143.69925	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	475
+143.72925	0.109979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Nom.Sg.Neut	die	476
+143.72925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	476
+143.75925	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	476
+143.78925	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	476
+143.83925	0.419979166666667	word	n/a	n a t.l I C	n a t y: 6 l I C	n a t . y:6 . l I C	natürlich	ADV	natürlich	477
+143.83925	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	477
+143.87925	0.119979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	477
+143.99925	0.0699791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	477
+144.06925	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	477
+144.09925	0.0799791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	477
+144.17925	0.0799791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	477
+144.25925	0.479979166666667	word	n/a	m e:.g a	m e: g a	m e: . g a	mega	ADJD.Pos	mega	478
+144.25925	0.0999791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	478
+144.35925	0.109979166666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	478
+144.46925	0.0599791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	478
+144.52925	0.209979166666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	478
+144.73925	0.109979166666667	word	n/a	n	? aI n	? aI n	ein	ART.Indef.Nom.Sg.Neut	eine	479
+144.73925	0.109979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	479
+144.84925	0.439979166666667	word	n/a	E6.l e: p.n I s	? E 6 l e: p n I s	? E6 . l e: p . n I s	Erlebnis	N.Reg.Nom.Sg.Neut	Erlebnis	480
+144.84925	0.0599791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	480
+144.90925	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	480
+144.95925	0.0599791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	480
+145.01925	0.0699791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	480
+145.08925	0.0299791666666667	phoneme	p	n/a	n/a	n/a	n/a	n/a	n/a	480
+145.11925	0.0799791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	480
+145.19925	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	480
+145.22925	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	480
+145.28925	0.169979166666667	word	n/a	v E n	v E n	v E n	wenn	CONJ.SubFin	wenn	481
+145.28925	0.0699791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	481
+145.35925	0.0399791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	481
+145.39925	0.0599791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	481
+145.45925	0.119979166666667	word	n/a	m a n	m a n	m a n	man	PRO.Indef.Subst.Nom.Sg.*	man	482
+145.45925	0.0399791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	482
+145.49925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	482
+145.54925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	482
+145.57925	0.259979166666667	word	n/a	d a n	d a n	d a n	dann	ADV	dann	483
+145.57925	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	483
+145.60925	0.0699791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	483
+145.67925	0.159979166666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	483
+145.83925	0.0299791666666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+145.86925	0.439979166666667	word	n/a	? E s.@ n	? E s @ n	? E s . @ n	essen	VINF.Full	essen	484
+145.86925	0.189979166666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	484
+146.05925	0.0799791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	484
+146.13925	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	484
+146.17925	0.0299791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	484
+146.20925	0.0999791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	484
+146.30925	0.209979166666667	word	n/a	g e: t	g e: t	g e: t	geht	VFIN.Full.3.Sg.Pres.Ind	gehen	485
+146.30925	0.0499791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	485
+146.35925	0.0999791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	485
+146.45925	0.0599791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	485
+146.51925	0.119979166666667	word	n/a	U n	? U n t	? U n t	und	CONJ.Coord	und	486
+146.51925	0.0499791666666667	phoneme	U	n/a	n/a	n/a	n/a	n/a	n/a	486
+146.56925	0.0699791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	486
+146.63925	0.159979166666667	word	n/a	j E t s	j E t s t	j E t s t	jetzt	ADV	jetzt	487
+146.63925	0.0499791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	487
+146.68925	0.0499791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	487
+146.73925	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	487
+146.76925	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	487
+146.79925	0.0999791666666667	word	n/a	I s	? I s t	? I s t	ist	VFIN.Aux.3.Sg.Pres.Ind	sein	488
+146.79925	0.0399791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	488
+146.83925	0.0599791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	488
+146.89925	0.159979166666667	word	n/a	g l aU b	g l aU b @	g l aU . b @	glaube	VFIN.Full.1.Sg.Pres.Ind	glauben	489
+146.89925	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	489
+146.93925	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	489
+146.96925	0.0599791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	489
+147.02925	0.0299791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	489
+147.05925	0.0699791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	490
+147.05925	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	490
+147.08925	0.0399791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	490
+147.12925	0.0899791666666667	word	n/a	aU	? aU x	? aU x	auch	ADV	auch	491
+147.12925	0.0899791666666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	491
+147.21925	0.109979166666667	word	n/a	d i:	d i:	d i:	die	ART.Def.Acc.Sg.Fem	die	492
+147.21925	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	492
+147.27925	0.0499791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	492
+147.32925	0.579979166666667	word	n/a	aU.s n.g a.S t r o	? aU s @ n g a S t r o	? aU . s @ n . g a . S t r o	Außengastro	N.Name.Acc.Sg.Fem	<unknown>	493
+147.32925	0.149979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.47925	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.50925	0.0799791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.58925	0.0399791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.62925	0.0899791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.71925	0.0299791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.74925	0.0399791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.78925	0.0599791666666667	phoneme	r	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.84925	0.0599791666666667	phoneme	o	n/a	n/a	n/a	n/a	n/a	n/a	493
+147.90925	0.189979166666667	word	n/a	v i:.d 6	v i: d 6	v i: . d 6	wieder	ADV	wieder	494
+147.90925	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	494
+147.93925	0.0499791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	494
+147.98925	0.0599791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	494
+148.04925	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	494
+148.09925	0.442854166666667	word	n/a	aU f	? aU f	? aU f	auf	APPR	auf	495
+148.09925	0.389979166666667	phoneme	aU	n/a	n/a	n/a	n/a	n/a	n/a	495
+148.48925	0.0528541666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	495
+148.542125	1.36997916666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+149.912125	0.117104166666667	word	n/a	d a	d a	d a	da	ADV	da	496
+149.912125	0.0671041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	496
+149.97925	0.0499791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	496
+150.02925	0.189979166666667	word	n/a	k a n	k a n	k a n	kann	VFIN.Mod.1.Sg.Pres.Ind	können	497
+150.02925	0.129979166666667	phoneme	k	n/a	n/a	n/a	n/a	n/a	n/a	497
+150.15925	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	497
+150.18925	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	497
+150.21925	0.0599791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	498
+150.21925	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	498
+150.24925	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	498
+150.27925	0.109979166666667	word	n/a	m i:6	m i: 6	m i:6	mir	PRO.Refl.Subst.1.Dat.Sg.*	sie	499
+150.27925	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	499
+150.30925	0.0399791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	499
+150.34925	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	499
+150.38925	0.0999791666666667	word	n/a	g u:	g u: t	g u: t	gut	ADJD.Pos	gut	500
+150.38925	0.0299791666666667	phoneme	g	n/a	n/a	n/a	n/a	n/a	n/a	500
+150.41925	0.0699791666666667	phoneme	u:	n/a	n/a	n/a	n/a	n/a	n/a	500
+150.48925	0.4076875	word	n/a	f o:6.S t E l n	f o: 6 S t E l @ n	f o:6 . S t E l . @ n	vorstellen	VINF.Full	vorstellen	501
+150.48925	0.0999791666666667	phoneme	f	n/a	n/a	n/a	n/a	n/a	n/a	501
+150.58925	0.0599791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	501
+150.64925	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	501
+150.69925	0.0699791666666667	phoneme	S	n/a	n/a	n/a	n/a	n/a	n/a	501
+150.76925	0.0299791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	501
+150.79925	0.0299791666666667	phoneme	E	n/a	n/a	n/a	n/a	n/a	n/a	501
+150.82925	0.0299791666666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	501
+150.85925	0.0376875	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	501
+150.896958333333	0.157104166666667	word	n/a	d a s	d a s	d a s	dass	CONJ.SubFin	dass	502
+150.896958333333	0.0771041666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	502
+150.974083333333	0.0299791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	502
+151.004083333333	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	502
+151.054083333333	0.0599791666666667	word	n/a	I C	? I C	? I C	ich	PRO.Pers.Subst.1.Nom.Sg.*	sie	503
+151.054083333333	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	503
+151.084083333333	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	503
+151.114083333333	0.209979166666667	word	n/a	? I6 N.v i:	? I 6 g @ n t v i:	? I6 . g @ n t . v i:	irgendwie	ADV	irgendwie	504
+151.114083333333	0.0299791666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	504
+151.144083333333	0.0299791666666667	phoneme	I	n/a	n/a	n/a	n/a	n/a	n/a	504
+151.174083333333	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	504
+151.204083333333	0.0299791666666667	phoneme	N	n/a	n/a	n/a	n/a	n/a	n/a	504
+151.234083333333	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	504
+151.264083333333	0.0599791666666667	phoneme	i:	n/a	n/a	n/a	n/a	n/a	n/a	504
+151.324083333333	0.256833333333333	word	n/a	n e: C s.s @	n E: C s t @	n E: C s . t @	nächste	ADJA.Sup.Acc.Sg.Fem	nah	505
+151.324083333333	0.0399791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	505
+151.364083333333	0.0799791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	505
+151.444083333333	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	505
+151.474083333333	0.0299791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	505
+151.504083333333	0.0399791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	505
+151.544083333333	0.0368333333333333	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	505
+151.5809375	0.107104166666667	word	n/a	? o:6	? o: d 6	? o: . d 6	oder	CONJ.Coord	oder	506
+151.5809375	0.0371041666666667	phoneme	?	n/a	n/a	n/a	n/a	n/a	n/a	506
+151.6180625	0.0399791666666667	phoneme	o:	n/a	n/a	n/a	n/a	n/a	n/a	506
+151.6580625	0.0299791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	506
+151.6880625	0.459979166666667	word	n/a	y:.b 6.n e: C s.t @	? y: b 6 n E: C s t @	? y: . b 6 . n E: C s . t @	übernächste	ADJA.Sup.Acc.Sg.Fem	übernah	507
+151.6880625	0.0399791666666667	phoneme	y:	n/a	n/a	n/a	n/a	n/a	n/a	507
+151.7280625	0.0599791666666667	phoneme	b	n/a	n/a	n/a	n/a	n/a	n/a	507
+151.7880625	0.0499791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	507
+151.8380625	0.0499791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	507
+151.8880625	0.0699791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	507
+151.9580625	0.0299791666666667	phoneme	C	n/a	n/a	n/a	n/a	n/a	n/a	507
+151.9880625	0.0499791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	507
+152.0380625	0.0599791666666667	phoneme	t	n/a	n/a	n/a	n/a	n/a	n/a	507
+152.0980625	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	507
+152.1480625	0.229979166666667	word	n/a	v O x.@	v O x @	v O x . @	Woche	N.Reg.Acc.Sg.Fem	Woche	508
+152.1480625	0.0399791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	508
+152.1880625	0.0499791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	508
+152.2380625	0.0999791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	508
+152.3380625	0.0399791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	508
+152.3780625	0.159979166666667	word	n/a	d a s	d a s	d a s	das	PRO.Dem.Subst.Nom.Sg.Neut	die	509
+152.3780625	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	509
+152.4180625	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	509
+152.4580625	0.0799791666666667	phoneme	s	n/a	n/a	n/a	n/a	n/a	n/a	509
+152.5380625	0.129979166666667	word	n/a	d O x	d O x	d O x	doch	ADV	doch	510
+152.5380625	0.0299791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	510
+152.5680625	0.0499791666666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	510
+152.6180625	0.0499791666666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	510
+152.6680625	0.159979166666667	word	n/a	n O	n O x	n O x	noch	ADV	noch	511
+152.6680625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	511
+152.6980625	0.129979166666667	phoneme	O	n/a	n/a	n/a	n/a	n/a	n/a	511
+152.8280625	0.339979166666667	word	n/a	m a: l	m a: l	m a: l	mal	ADV	mal	512
+152.8280625	0.0299791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	512
+152.8580625	0.179979166666667	phoneme	a:	n/a	n/a	n/a	n/a	n/a	n/a	512
+153.0380625	0.129979166666667	phoneme	l	n/a	n/a	n/a	n/a	n/a	n/a	512
+153.1680625	0.379979166666667	pause	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+153.5480625	0.329979166666667	word	n/a	m a x.@ n	m a x @ n	m a x . @ n	machen	VINF.Full	machen	513
+153.5480625	0.0799791666666667	phoneme	m	n/a	n/a	n/a	n/a	n/a	n/a	513
+153.6280625	0.0399791666666667	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	513
+153.6680625	0.129979166666667	phoneme	x	n/a	n/a	n/a	n/a	n/a	n/a	513
+153.7980625	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	513
+153.8480625	0.0299791666666667	phoneme	n	n/a	n/a	n/a	n/a	n/a	n/a	513
+153.8780625	0.219979166666667	word	n/a	v e:6.d @	v e: 6 d @	v e:6 . d @	werde	VFIN.Aux.3.Sg.Pres.Subj	werden	514
+153.8780625	0.0299791666666667	phoneme	v	n/a	n/a	n/a	n/a	n/a	n/a	514
+153.9080625	0.0599791666666667	phoneme	e:	n/a	n/a	n/a	n/a	n/a	n/a	514
+153.9680625	0.0399791666666667	phoneme	6	n/a	n/a	n/a	n/a	n/a	n/a	514
+154.0080625	0.0399791666666667	phoneme	d	n/a	n/a	n/a	n/a	n/a	n/a	514
+154.0480625	0.0499791666666667	phoneme	@	n/a	n/a	n/a	n/a	n/a	n/a	514
+154.0980625	0.174	word	n/a	j a	j a	j a	ja	ADV	ja	515
+154.0980625	0.0799791666666667	phoneme	j	n/a	n/a	n/a	n/a	n/a	n/a	515
+154.1780625	0.094	phoneme	a	n/a	n/a	n/a	n/a	n/a	n/a	515

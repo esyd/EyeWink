@@ -1,0 +1,1424 @@
+t_start,t_end,text,frames,valid_gaze_frames,valid_gaze_pct,gaze_nx_mean,gaze_ny_mean,gaze_x_left_pct,gaze_x_center_pct,gaze_x_right_pct,gaze_y_up_pct,gaze_y_center_pct,gaze_y_down_pct,blink_count
+0.0,2.0,The following content is provided under a Creative,0,0,,,,,,,,,,0
+2.0,4.0,Commons license.,0,0,,,,,,,,,,0
+4.0,7.0,Your support will help MIT OpenCourseWare continue to,0,0,,,,,,,,,,0
+7.0,10.0,offer high quality educational resources for free.,0,0,,,,,,,,,,0
+10.0,13.0,To make a donation or view additional materials from,0,0,,,,,,,,,,0
+13.0,19.0,"hundreds of MIT courses, visit MIT OpenCourseWare at",0,0,,,,,,,,,,0
+19.0,34.0,ocw.mit.edu.,0,0,,,,,,,,,,0
+34.0,35.0,PROFESSOR: Sometimes psychologists like to talk,0,0,,,,,,,,,,0
+35.0,40.0,"about two aspects of our mind, the hot and the cool.",0,0,,,,,,,,,,0
+40.0,44.0,"So the cool parts we've been talking about recently,",0,0,,,,,,,,,,0
+44.0,47.0,"thinking parts, like language, thought, things related to",11,5,45.45454545454545,0.5176338314814496,0.3710071642136629,0.0,0.8,0.2,0.6,0.2,0.2,1
+47.0,52.0,"intelligence, problem solving, the rational aspects of the",25,21,84.0,0.5435941788505121,0.2619922343803068,0.0,0.7142857142857143,0.2857142857142857,0.8095238095238095,0.19047619047619047,0.0,1
+52.0,53.0,human mind.,5,5,100.0,0.490804767680307,0.23513239823300386,0.0,1.0,0.0,1.0,0.0,0.0,1
+53.0,56.0,And today we're going to focus on maybe the hottest of the,8,4,50.0,0.6269658002255202,0.16908523454764018,0.0,0.75,0.25,1.0,0.0,0.0,3
+56.0,61.0,"hot, the emotions that we feel and that color our lives in",22,13,59.09090909090909,0.5162520623671196,0.23499946750399897,0.0,1.0,0.0,0.7692307692307693,0.23076923076923078,0.0,2
+61.0,66.0,terms of intensity and arousal and what matters to us.,15,13,86.66666666666667,0.5708581691360245,0.3794901150219569,0.0,0.6153846153846154,0.38461538461538464,0.5384615384615384,0.46153846153846156,0.0,1
+66.0,69.0,"And so we'll talk a little bit about, just very briefly about",7,3,42.857142857142854,0.5179167957960255,0.20554381715113787,0.0,1.0,0.0,1.0,0.0,0.0,1
+69.0,71.0,"a thumbnail history of the study of emotion, the",0,0,,,,,,,,,,0
+71.0,75.0,"scientific study of emotion, ideas about how to define it,",0,0,,,,,,,,,,0
+75.0,78.0,"a few models of emotion, how emotion might work, some big",0,0,,,,,,,,,,0
+78.0,82.0,"questions about things like is emotion universal, does it",0,0,,,,,,,,,,0
+82.0,84.0,correlate to bodily feelings?,0,0,,,,,,,,,,0
+84.0,86.0,Why do we have emotion?,0,0,,,,,,,,,,0
+86.0,89.0,And then things about the brain basis of emotions.,0,0,,,,,,,,,,0
+89.0,93.0,"So we have a huge number of words, by one count about 550",0,0,,,,,,,,,,0
+93.0,96.0,"words, that describe the feelings we have,",0,0,,,,,,,,,,0
+96.0,98.0,the emotions we have.,0,0,,,,,,,,,,0
+98.0,101.0,"And there's a lot of overlap conceptually among them, but",0,0,,,,,,,,,,0
+101.0,105.0,"we have so many words because we think that, we feel that",0,0,,,,,,,,,,0
+105.0,108.0,"from our daily lives, the feelings and emotions that we",0,0,,,,,,,,,,0
+108.0,111.0,"have are such a big part of our human existence, how we",0,0,,,,,,,,,,0
+111.0,115.0,"relate to other people, how we feel when we're by ourselves.",0,0,,,,,,,,,,0
+115.0,118.0,"Emotions are just a big, big part of how we",0,0,,,,,,,,,,0
+118.0,121.0,go about our lives.,0,0,,,,,,,,,,0
+121.0,125.0,And they're readily apparent to us everywhere we look on,0,0,,,,,,,,,,0
+125.0,126.0,the faces of others.,0,0,,,,,,,,,,0
+126.0,129.0,"Positive emotions, negative emotions, fearful emotions,",0,0,,,,,,,,,,0
+129.0,133.0,you see them around you all the time.,0,0,,,,,,,,,,0
+133.0,137.0,"In psychology, a lot of ideas about formulating the field go",0,0,,,,,,,,,,0
+137.0,139.0,"back to William James, who worked at Harvard, who",0,0,,,,,,,,,,0
+139.0,142.0,"articulated in many ways, in language that's still relevant",0,0,,,,,,,,,,0
+142.0,146.0,"to this day, the basic ideas, the basic things about being a",0,0,,,,,,,,,,0
+146.0,148.0,human that one wants to understand out of a,0,0,,,,,,,,,,0
+148.0,149.0,psychology.,0,0,,,,,,,,,,0
+149.0,152.0,"And he wrote about emotion this way, ""If you can conceive",0,0,,,,,,,,,,0
+152.0,155.0,of yourself suddenly stripped of all the emotion with which,0,0,,,,,,,,,,0
+155.0,158.0,"our world now inspires you, no one portion of the universe",0,0,,,,,,,,,,0
+158.0,160.0,would have more important characteristics beyond,0,0,,,,,,,,,,0
+160.0,163.0,another; and the whole character of its things and,0,0,,,,,,,,,,0
+163.0,165.0,"series of events would be without significance,",0,0,,,,,,,,,,0
+165.0,168.0,"character, expression, or perspective."" That what we",0,0,,,,,,,,,,0
+168.0,173.0,"fear, what we desire, what we enjoy, what we find",0,0,,,,,,,,,,0
+173.0,174.0,disgusting--,0,0,,,,,,,,,,0
+174.0,176.0,we'll talk a little bit about disgust today-- that all those,0,0,,,,,,,,,,0
+176.0,179.0,things tell us what's important and whether it's to,0,0,,,,,,,,,,0
+179.0,184.0,"be avoided or approached, enjoyed or loathed.",0,0,,,,,,,,,,0
+184.0,186.0,And so people have thought about emotions.,0,0,,,,,,,,,,0
+186.0,188.0,You could pick a million different cultural directions.,0,0,,,,,,,,,,0
+188.0,191.0,Here's a picture from Greek philosophy.,0,0,,,,,,,,,,0
+191.0,192.0,But you could pick practically every,0,0,,,,,,,,,,0
+192.0,193.0,culture around the world.,0,0,,,,,,,,,,0
+193.0,196.0,You can't be a human and not think about the,0,0,,,,,,,,,,0
+196.0,198.0,feelings you have.,0,0,,,,,,,,,,0
+198.0,202.0,"But kind of strikingly in terms of research, for a very,",0,0,,,,,,,,,,0
+202.0,206.0,very long time compared to language or thinking or many,0,0,,,,,,,,,,0
+206.0,210.0,"topics, people didn't study emotion because it seemed hard",0,0,,,,,,,,,,0
+210.0,213.0,to study scientifically.,0,0,,,,,,,,,,0
+213.0,215.0,"And it's still harder to study scientifically in many ways, I",0,0,,,,,,,,,,0
+215.0,217.0,"think, than cognition.",0,0,,,,,,,,,,0
+217.0,220.0,But there's been tremendous progress in bringing,0,0,,,,,,,,,,0
+220.0,222.0,scientific approaches to understanding something about,0,0,,,,,,,,,,0
+222.0,227.0,"emotions in you and I. And like many things, it was",0,0,,,,,,,,,,0
+227.0,230.0,reinvigorated around the Renaissance and the mystery of,0,0,,,,,,,,,,0
+230.0,233.0,Mona Lisa's smile.,0,0,,,,,,,,,,0
+233.0,235.0,And now there's entire journals and conferences and,0,0,,,,,,,,,,0
+235.0,237.0,organizations of scientific psychology,0,0,,,,,,,,,,0
+237.0,238.0,devoted to study emotion.,0,0,,,,,,,,,,0
+238.0,240.0,It's a big part of our lives.,0,0,,,,,,,,,,0
+240.0,242.0,You would think in the study of the human mind and brain it,0,0,,,,,,,,,,0
+242.0,243.0,would be a big endeavor.,0,0,,,,,,,,,,0
+243.0,244.0,And it is now.,0,0,,,,,,,,,,0
+244.0,249.0,But that wouldn't have been true even 20 years ago.,0,0,,,,,,,,,,0
+249.0,253.0,How might we define emotion just to sort of have some,0,0,,,,,,,,,,0
+253.0,253.0,boundaries?,0,0,,,,,,,,,,0
+253.0,256.0,So we could say that emotions are biologically-based,0,0,,,,,,,,,,0
+256.0,258.0,responses to situations that are seen,0,0,,,,,,,,,,0
+258.0,259.0,as personally relevant.,0,0,,,,,,,,,,0
+259.0,261.0,They are shaped by learning and usually involves changes,0,0,,,,,,,,,,0
+261.0,263.0,in peripheral physiology.,0,0,,,,,,,,,,0
+263.0,265.0,Your hands are trembling or things like that.,0,0,,,,,,,,,,0
+265.0,266.0,Your heart is pounding.,0,0,,,,,,,,,,0
+266.0,270.0,"Expressive behavior, the intonation with which you",0,0,,,,,,,,,,0
+270.0,273.0,"speak, the facial expression that you",0,0,,,,,,,,,,0
+273.0,275.0,have or see in others.,0,0,,,,,,,,,,0
+275.0,276.0,And subjective experience.,0,0,,,,,,,,,,0
+276.0,279.0,The emotions you have go with what you feel is going on,0,0,,,,,,,,,,0
+279.0,281.0,inside you.,0,0,,,,,,,,,,0
+281.0,284.0,Research has tried to distinguish between moods and,0,0,,,,,,,,,,0
+284.0,287.0,"emotions, and talk about moods as diffuse, long-lasting",0,0,,,,,,,,,,0
+287.0,288.0,emotional states.,0,0,,,,,,,,,,0
+288.0,292.0,"When you're in a funk or a positive mood over days,",0,0,,,,,,,,,,0
+292.0,295.0,"weeks, months, that's not what we're going",0,0,,,,,,,,,,0
+295.0,296.0,to talk about today.,0,0,,,,,,,,,,0
+296.0,298.0,That's interesting and important also.,0,0,,,,,,,,,,0
+298.0,299.0,"We're going to talk about emotions, which are very",0,0,,,,,,,,,,0
+299.0,303.0,"punctate, immediate responses to situations, to a specific",0,0,,,,,,,,,,0
+303.0,306.0,thing or a specific stress or a specific element of your,0,0,,,,,,,,,,0
+306.0,311.0,"environment, an immediate, strong response.",0,0,,,,,,,,,,0
+311.0,313.0,"And within that, one more distinction has turned out to",0,0,,,,,,,,,,0
+313.0,316.0,be useful for thinking about emotions between two,0,0,,,,,,,,,,0
+316.0,318.0,"dimensions, arousal, or you could call it",0,0,,,,,,,,,,0
+318.0,321.0,"intensity, and valence.",0,0,,,,,,,,,,0
+321.0,324.0,"Arousal means things that are exciting, intense, if they're",0,0,,,,,,,,,,0
+324.0,326.0,"high arousal, or calm or lethargic",0,0,,,,,,,,,,0
+326.0,328.0,if they're low arousal.,0,0,,,,,,,,,,0
+328.0,330.0,Valence refers to whether it's a positive thing that makes,0,0,,,,,,,,,,0
+330.0,335.0,"you elated or contented, negative sad or gloomy.",0,0,,,,,,,,,,0
+335.0,337.0,"And you can already see, for example,",0,0,,,,,,,,,,0
+337.0,338.0,take positive valence.,0,0,,,,,,,,,,0
+338.0,341.0,Elated is high arousal.,0,0,,,,,,,,,,0
+341.0,344.0,"Contented, ah, that's low arousal.",0,0,,,,,,,,,,0
+344.0,346.0,"They're both positive, but they're kind of different.",0,0,,,,,,,,,,0
+346.0,348.0,So is calm versus lethargic.,0,0,,,,,,,,,,0
+348.0,350.0,Being calm can be sometimes good.,0,0,,,,,,,,,,0
+350.0,354.0,"Feeling really slow, really lethargic, also is low",0,0,,,,,,,,,,0
+354.0,357.0,"arousal, but it's usually not a desirable low arousal.",0,0,,,,,,,,,,0
+357.0,359.0,And so people think that they can take basically these two,0,0,,,,,,,,,,0
+359.0,362.0,"dimensions, valence and arousal, and use it as a",0,0,,,,,,,,,,0
+362.0,366.0,useful way to say something like calm is here.,0,0,,,,,,,,,,0
+366.0,368.0,It's a little bit positive and it's low,0,0,,,,,,,,,,0
+368.0,370.0,on the arousal dimension.,0,0,,,,,,,,,,0
+370.0,371.0,Excited is up here.,0,0,,,,,,,,,,0
+371.0,374.0,It's a positive valence.,0,0,,,,,,,,,,0
+374.0,378.0,"Different things, gloomy is negative and it's fairly",0,0,,,,,,,,,,0
+378.0,381.0,"intense feeling, as opposed to merely lethargic.",0,0,,,,,,,,,,0
+381.0,384.0,These two dimensions can cover a big sense of the life of,0,0,,,,,,,,,,0
+384.0,388.0,emotions that inhabit us.,0,0,,,,,,,,,,0
+388.0,391.0,"And a huge question, and one that's brutally hard to",0,0,,,,,,,,,,0
+391.0,393.0,"satisfy in some deep scientific way, of course, is",0,0,,,,,,,,,,0
+393.0,395.0,it restricted to humans?,0,0,,,,,,,,,,0
+395.0,400.0,So if you hang around pets and animals in various,0,0,,,,,,,,,,0
+400.0,402.0,"circumstances, you can't help but feel they have emotions.",0,0,,,,,,,,,,0
+402.0,404.0,It's just very hard for us to ask them to fill out,0,0,,,,,,,,,,0
+404.0,407.0,questionnaires telling us their emotions.,0,0,,,,,,,,,,0
+407.0,413.0,Here's a chimp that has lost its mother recently.,0,0,,,,,,,,,,0
+413.0,417.0,Here's a dog going out for a good old night.,0,0,,,,,,,,,,0
+417.0,419.0,"Here's an armadillo going, whee!",0,0,,,,,,,,,,0
+419.0,422.0,It looks pretty aroused.,0,0,,,,,,,,,,0
+422.0,425.0,We don't know how much of this in some cases is us reading,0,0,,,,,,,,,,0
+425.0,429.0,"human feelings into their expressions, how much of that",0,0,,,,,,,,,,0
+429.0,431.0,is them feeling the same as we do.,0,0,,,,,,,,,,0
+431.0,434.0,"There's a lot of sense, obviously, that many species",0,0,,,,,,,,,,0
+434.0,435.0,have feelings as well as humans.,0,0,,,,,,,,,,0
+435.0,438.0,We'll focus just on humans today.,0,0,,,,,,,,,,0
+438.0,440.0,And the other thing that's important is,0,0,,,,,,,,,,0
+440.0,441.0,they're shaped by learning.,0,0,,,,,,,,,,0
+441.0,443.0,"What that means is many different things, but for",0,0,,,,,,,,,,0
+443.0,447.0,"example, they can vary from one culture to another in",0,0,,,,,,,,,,0
+447.0,449.0,certain ways.,0,0,,,,,,,,,,0
+449.0,453.0,And here's one example of a movie that's bringing tears to,0,0,,,,,,,,,,0
+453.0,455.0,"everybody's eyes, except this person who",0,0,,,,,,,,,,0
+455.0,458.0,finds it utterly hilarious.,0,0,,,,,,,,,,0
+458.0,459.0,"If you work in emotion research, I can",0,0,,,,,,,,,,0
+459.0,461.0,tell you you get that.,0,0,,,,,,,,,,0
+461.0,463.0,I worked a little bit on that.,0,0,,,,,,,,,,0
+463.0,465.0,You show some really horrible pictures to everybody.,0,0,,,,,,,,,,0
+465.0,466.0,"They go, oh, horrible, horrible, horrible.",0,0,,,,,,,,,,0
+466.0,468.0,And somebody else starts laughing.,0,0,,,,,,,,,,0
+468.0,468.0,It's like horror movies.,0,0,,,,,,,,,,0
+468.0,471.0,Have you've been around horror movies where some people are,0,0,,,,,,,,,,0
+471.0,473.0,really scared out of their seats and very worried about,0,0,,,,,,,,,,0
+473.0,475.0,the characters and other people think,0,0,,,,,,,,,,0
+475.0,476.0,it's all pretty funny?,0,0,,,,,,,,,,0
+476.0,477.0,So that's your prospective.,0,0,,,,,,,,,,0
+477.0,482.0,It's not an automatic response to many situations.,0,0,,,,,,,,,,0
+482.0,485.0,So how have people thought about the emotion you feel,0,0,,,,,,,,,,0
+485.0,490.0,when a bear jumps out of your closet unexpectedly?,0,0,,,,,,,,,,0
+490.0,492.0,Here's the logical one.,0,0,,,,,,,,,,0
+492.0,493.0,Common sense.,0,0,,,,,,,,,,0
+493.0,495.0,Bear is scary.,0,0,,,,,,,,,,0
+495.0,496.0,You feel fearful.,0,0,,,,,,,,,,0
+496.0,498.0,That's your subjective experience.,0,0,,,,,,,,,,0
+498.0,500.0,And your body starts to do things like your,0,0,,,,,,,,,,0
+500.0,501.0,heart starts to pump.,0,0,,,,,,,,,,0
+501.0,504.0,"Your sweat glands start to sweat, because",0,0,,,,,,,,,,0
+504.0,505.0,"you go, this is dangerous.",0,0,,,,,,,,,,0
+505.0,506.0,This is scary.,0,0,,,,,,,,,,0
+506.0,507.0,Here comes my body.,0,0,,,,,,,,,,0
+507.0,508.0,That would be the intuitive one.,0,0,,,,,,,,,,0
+508.0,511.0,My heart is pounding because I feel afraid.,0,0,,,,,,,,,,0
+511.0,516.0,"Interestingly, you can reverse the order and find some things",0,0,,,,,,,,,,0
+516.0,518.0,that are better explained that way.,0,0,,,,,,,,,,0
+518.0,521.0,"It's sometimes nice, sometimes people will say, oh my gosh.",0,0,,,,,,,,,,0
+521.0,523.0,Everything in psychology is so obvious.,0,0,,,,,,,,,,0
+523.0,525.0,"For some reason, they always say, my grandmother",0,0,,,,,,,,,,0
+525.0,525.0,would have known it.,0,0,,,,,,,,,,0
+525.0,527.0,I don't know why they pick that example.,0,0,,,,,,,,,,0
+527.0,530.0,Show us something that science only can tell you.,0,0,,,,,,,,,,0
+530.0,534.0,So here's a very clever reversal from William James,0,0,,,,,,,,,,0
+534.0,535.0,and also Lange.,0,0,,,,,,,,,,0
+535.0,536.0,They reversed it.,0,0,,,,,,,,,,0
+536.0,540.0,They said that first comes the bodily response to the,0,0,,,,,,,,,,0
+540.0,545.0,situation and second comes your mind interpreting your,0,0,,,,,,,,,,0
+545.0,546.0,body's primary response.,0,0,,,,,,,,,,0
+546.0,551.0,The exact opposite order of why we feel as we do.,0,0,,,,,,,,,,0
+551.0,554.0,"""We feel sorry because we cry, angry because we strike,",0,0,,,,,,,,,,0
+554.0,557.0,"afraid because we tremble, and not that we strike, cry, or",0,0,,,,,,,,,,0
+557.0,559.0,"tremble because we are sorry, angry, or fearful."" He sees",0,0,,,,,,,,,,0
+559.0,560.0,the exact opposite.,0,0,,,,,,,,,,0
+560.0,563.0,Here it says first comes an emotion that's shaking your,0,0,,,,,,,,,,0
+563.0,566.0,"body in some way, and then comes to your mind saying,",0,0,,,,,,,,,,0
+566.0,568.0,"aha, I'm afraid--",0,0,,,,,,,,,,0
+568.0,569.0,pretty fast--,0,0,,,,,,,,,,0
+569.0,571.0,or I'm happy or whatever.,0,0,,,,,,,,,,0
+571.0,574.0,"Here's some examples, because you could think, OK, yes, you",0,0,,,,,,,,,,0
+574.0,575.0,can cleverly reverse them.,0,0,,,,,,,,,,0
+575.0,577.0,But is there any science to suggest that in some cases,0,0,,,,,,,,,,0
+577.0,579.0,that relationship does reverse?,0,0,,,,,,,,,,0
+579.0,580.0,So here's what people did.,0,0,,,,,,,,,,0
+580.0,581.0,And I'll show you a picture for this.,0,0,,,,,,,,,,0
+581.0,584.0,"They said, how can peripheral bodily events, things on sort",0,0,,,,,,,,,,0
+584.0,586.0,"of the edge of our bodies, influence the",0,0,,,,,,,,,,0
+586.0,588.0,emotions we feel inside?,0,0,,,,,,,,,,0
+588.0,590.0,So they would have people do things like hold a pencil,0,0,,,,,,,,,,0
+590.0,593.0,tightly between their teeth and--,0,0,,,,,,,,,,0
+593.0,595.0,look at that pencil.,10,10,100.0,0.4917464359602672,0.46443394775263896,0.0,1.0,0.0,0.0,1.0,0.0,0
+595.0,596.0,They're not told to smile.,5,5,100.0,0.4896487818041744,0.4621973286885693,0.0,1.0,0.0,0.0,1.0,0.0,0
+596.0,598.0,They're just told to keep that pencil there.,10,10,100.0,0.4891961659824153,0.4614789575800967,0.0,1.0,0.0,0.0,1.0,0.0,0
+598.0,600.0,And what does that look like?,9,9,100.0,0.4890733925142421,0.4608474052060621,0.0,1.0,0.0,0.0,1.0,0.0,0
+600.0,601.0,"A smile, right?",5,5,100.0,0.4890173003416313,0.4606377782673038,0.0,1.0,0.0,0.0,1.0,0.0,0
+601.0,601.0,OK.,0,0,,,,,,,,,,0
+601.0,604.0,You've tricked the person's face into smiling.,15,15,100.0,0.48904081399998245,0.46046317631070005,0.0,1.0,0.0,0.0,1.0,0.0,0
+604.0,605.0,"And they don't even know that, necessarily.",5,5,100.0,0.4889749494674159,0.46034257921456867,0.0,1.0,0.0,0.0,1.0,0.0,0
+605.0,607.0,"They're thinking, this is a weird psychology experiment",10,10,100.0,0.4889688596534456,0.4604025780279728,0.0,1.0,0.0,0.0,1.0,0.0,0
+607.0,609.0,"about how long can you hold a pencil in your mouth, although",10,10,100.0,0.48905738269604393,0.4603794335740754,0.0,1.0,0.0,0.0,1.0,0.0,0
+609.0,613.0,they're going to know something more in a moment.,11,11,100.0,0.48899226574444615,0.46035253873797477,0.0,1.0,0.0,0.0,1.0,0.0,0
+613.0,616.0,"Or between the lips, hold that pencil.",7,7,100.0,0.48334328325747494,0.46201212647697104,0.0,1.0,0.0,0.0,1.0,0.0,0
+616.0,618.0,"Now, does this person look happy?",10,10,100.0,0.4887098657113344,0.46033180836438603,0.0,1.0,0.0,0.0,1.0,0.0,0
+618.0,618.0,No.,0,0,,,,,,,,,,0
+618.0,620.0,"A little bit not happy, right?",10,10,100.0,0.4888850148535969,0.4603742642720262,0.0,1.0,0.0,0.0,1.0,0.0,0
+620.0,622.0,OK.,10,10,100.0,0.48893009408335386,0.4604844561473332,0.0,1.0,0.0,0.0,1.0,0.0,0
+622.0,627.0,And then you have them watch a funny movie that most people,1,1,100.0,0.48896436204765037,0.46048734511458733,0.0,1.0,0.0,0.0,1.0,0.0,0
+627.0,629.0,find funny.,0,0,,,,,,,,,,0
+629.0,631.0,And they rate how much they like it.,0,0,,,,,,,,,,0
+631.0,636.0,And the person who had this one rates it as more enjoyable,0,0,,,,,,,,,,0
+636.0,639.0,"than the person holding a pencil this way, as if already",0,0,,,,,,,,,,0
+639.0,643.0,having the muscles in your face moved into a position,18,18,100.0,0.48509304116990354,0.4602005499847166,0.0,1.0,0.0,0.0,1.0,0.0,0
+643.0,647.0,that typically signals happiness or laughter makes,20,20,100.0,0.4885460295096782,0.4601534302808111,0.0,1.0,0.0,0.0,1.0,0.0,0
+647.0,651.0,you feel happy inside and the funny movie is even funnier.,20,20,100.0,0.48883330006227926,0.4604743224935012,0.0,1.0,0.0,0.0,1.0,0.0,0
+651.0,655.0,Being in a somewhat neutral to negative position makes that,20,20,100.0,0.48899038393946226,0.4604639382952481,0.0,1.0,0.0,0.0,1.0,0.0,0
+655.0,658.0,same funny movie seem less funny.,15,15,100.0,0.48900087517333807,0.46051146197064174,0.0,1.0,0.0,0.0,1.0,0.0,0
+658.0,662.0,You're interpreting where your muscles are that normally go,20,20,100.0,0.488955280006213,0.46040765411400864,0.0,1.0,0.0,0.0,1.0,0.0,0
+662.0,664.0,"with one emotion or another, and that's driving your",10,10,100.0,0.48882542546260366,0.4604208867968468,0.0,1.0,0.0,0.0,1.0,0.0,0
+664.0,668.0,internal final emotion about how you feel about the movie.,20,20,100.0,0.48895292404612334,0.46043063438172255,0.0,1.0,0.0,0.0,1.0,0.0,0
+668.0,670.0,Was there a question?,10,10,100.0,0.488946017576549,0.4604188240086522,0.0,1.0,0.0,0.0,1.0,0.0,0
+670.0,670.0,AUDIENCE: Could it require more,0,0,,,,,,,,,,0
+670.0,673.0,"concentration, or patience?",15,15,100.0,0.4890046014475725,0.4605500258259647,0.0,1.0,0.0,0.0,1.0,0.0,0
+673.0,675.0,PROFESSOR: Does one require more concentration?,10,10,100.0,0.4889654275892005,0.4604622716005222,0.0,1.0,0.0,0.0,1.0,0.0,0
+675.0,677.0,"That's an excellent question, because we always like to say,",10,10,100.0,0.4889662926647686,0.4604808933301622,0.0,1.0,0.0,0.0,1.0,0.0,0
+677.0,678.0,"oh, it's this thing.",1,1,100.0,0.4890236393612899,0.4604313000130228,0.0,1.0,0.0,0.0,1.0,0.0,0
+678.0,680.0,What if this is a harder thing like that?,0,0,,,,,,,,,,0
+680.0,682.0,And so when one have to hope-- and I have to,0,0,,,,,,,,,,0
+682.0,683.0,admit I don't know--,0,0,,,,,,,,,,0
+683.0,686.0,that they've controlled for things like that in some way.,0,0,,,,,,,,,,0
+686.0,687.0,"If you read the research paper,",0,0,,,,,,,,,,0
+687.0,688.0,you'd want to be concerned.,0,0,,,,,,,,,,0
+688.0,689.0,That's an excellent question.,0,0,,,,,,,,,,0
+689.0,692.0,If this is just harder work than maybe you're paying less,0,0,,,,,,,,,,0
+692.0,694.0,attention to the movie and just hanging onto that pencil.,0,0,,,,,,,,,,0
+694.0,695.0,I don't know.,0,0,,,,,,,,,,0
+695.0,697.0,And I have to hope they did a good job on this.,0,0,,,,,,,,,,0
+697.0,700.0,That's an excellent question.,0,0,,,,,,,,,,0
+700.0,702.0,"And here's other ones, again, where they're trying to get",0,0,,,,,,,,,,0
+702.0,706.0,the face to go smiley or go frowny.,1,1,100.0,0.47923359878642324,0.3822583179068175,0.0,1.0,0.0,1.0,0.0,0.0,1
+706.0,709.0,"And then they just ask them, how do you feel?",15,14,93.33333333333333,0.5129863850766351,0.2644891624096263,0.0,1.0,0.0,1.0,0.0,0.0,1
+709.0,711.0,And this person will rate themselves as feeling happier,10,10,100.0,0.484341441505426,0.3986894927628343,0.0,1.0,0.0,0.5,0.5,0.0,1
+711.0,714.0,than this person as they answer on a piece of paper in,15,15,100.0,0.5112165841713004,0.3399054512019679,0.0,1.0,0.0,1.0,0.0,0.0,2
+714.0,715.0,front of them.,5,5,100.0,0.4811737270527788,0.42505191259222064,0.0,1.0,0.0,0.2,0.8,0.0,0
+715.0,718.0,"Again, they're trying to say, if I can move your peripheral",15,15,100.0,0.4869366934401109,0.3526677041538081,0.0,1.0,0.0,1.0,0.0,0.0,1
+718.0,721.0,facial expressions into--,15,15,100.0,0.5048109898247289,0.39689594439997883,0.0,1.0,0.0,0.9333333333333333,0.06666666666666667,0.0,1
+721.0,724.0,"your muscles into expressions, the feelings will follow from",15,15,100.0,0.4873777072389037,0.3856883513876547,0.0,1.0,0.0,0.8666666666666667,0.13333333333333333,0.0,1
+724.0,727.0,the expressions.,14,14,100.0,0.4827037067972823,0.42831539688962705,0.0,1.0,0.0,0.14285714285714285,0.8571428571428571,0.0,2
+727.0,729.0,"You can also do something else, which is you can tell",10,10,100.0,0.4945265506586374,0.42064066062871985,0.0,1.0,0.0,0.0,1.0,0.0,0
+729.0,731.0,"people-- so Paul Ekman, his name will come up a lot today.",10,10,100.0,0.49625641402678866,0.4209529258576373,0.0,1.0,0.0,0.0,1.0,0.0,0
+731.0,734.0,"He's done a fantastic amount of the key research on this,",15,15,100.0,0.49677062505381403,0.42068024850602626,0.0,1.0,0.0,0.06666666666666667,0.9333333333333333,0.0,0
+734.0,737.0,making emotions into a research topic in many ways.,15,15,100.0,0.4970843278091725,0.4206730838044696,0.0,1.0,0.0,0.06666666666666667,0.9333333333333333,0.0,0
+737.0,740.0,"What he developed is a way that he said, I'm going to",15,15,100.0,0.49713497126525635,0.4203562676183245,0.0,1.0,0.0,0.06666666666666667,0.9333333333333333,0.0,0
+740.0,745.0,describe objectively which muscles are in which position,25,25,100.0,0.4969224625565126,0.42081785259691984,0.0,1.0,0.0,0.0,1.0,0.0,0
+745.0,748.0,for each of six fundamental emotional expressions.,15,15,100.0,0.4970672624274401,0.4207105239931758,0.0,1.0,0.0,0.0,1.0,0.0,0
+748.0,750.0,We'll come back to those.,10,10,100.0,0.4971997073512927,0.421033421865791,0.0,1.0,0.0,0.0,1.0,0.0,0
+750.0,753.0,"So he would tell a person, raise your eyebrows and pull",15,15,100.0,0.49703998883475864,0.42082358726298824,0.0,1.0,0.0,0.0,1.0,0.0,0
+753.0,754.0,them together.,5,5,100.0,0.4971335150602473,0.42036122103643486,0.0,1.0,0.0,0.0,1.0,0.0,0
+754.0,755.0,Raise your upper eyelids.,5,5,100.0,0.4970361017809538,0.42045898077182275,0.0,1.0,0.0,0.0,1.0,0.0,0
+755.0,757.0,Now stretch your lips horizontally back,10,10,100.0,0.49714096032358046,0.42059646745862145,0.0,1.0,0.0,0.0,1.0,0.0,0
+757.0,758.0,towards your ears.,5,5,100.0,0.4971232562528908,0.4209433507614361,0.0,1.0,0.0,0.0,1.0,0.0,0
+758.0,761.0,"So what he's giving this person, step by step, is",15,15,100.0,0.4971017193375418,0.42090048387571677,0.0,1.0,0.0,0.0,1.0,0.0,0
+761.0,765.0,directions that move the muscles into an expression of,20,20,100.0,0.4972451892537005,0.4203396500269216,0.0,1.0,0.0,0.2,0.8,0.0,0
+765.0,768.0,"fear, by the time you end up there.",15,15,100.0,0.4971360662290817,0.4205573357944391,0.0,1.0,0.0,0.0,1.0,0.0,0
+768.0,769.0,"The participant usually doesn't know that, because",5,5,100.0,0.4971035792093975,0.4209831770152884,0.0,1.0,0.0,0.0,1.0,0.0,0
+769.0,771.0,it's so weird.,10,10,100.0,0.49696841568687306,0.42057879851515106,0.0,1.0,0.0,0.0,1.0,0.0,0
+771.0,772.0,You're moving your mouth.,5,5,100.0,0.49691558696026783,0.4200970508202646,0.0,1.0,0.0,0.4,0.6,0.0,0
+772.0,772.0,You're moving--,0,0,,,,,,,,,,0
+772.0,774.0,it's just so weird.,10,10,100.0,0.4970733223980742,0.4207396050512055,0.0,1.0,0.0,0.0,1.0,0.0,0
+774.0,776.0,But then they can do these kinds of experiments.,10,10,100.0,0.497039241952156,0.42083589890178896,0.0,1.0,0.0,0.0,1.0,0.0,0
+776.0,779.0,And these people will report a fearful movie as being more,15,15,100.0,0.4970277721163575,0.4212606113183756,0.0,1.0,0.0,0.0,1.0,0.0,0
+779.0,782.0,fearful than somebody who just gets to sit there or whose,15,15,100.0,0.4969731804535943,0.4208458459167168,0.0,1.0,0.0,0.0,1.0,0.0,0
+782.0,785.0,muscles are moved into a happy position.,11,11,100.0,0.49677666227649175,0.42036426491348705,0.0,1.0,0.0,0.0,1.0,0.0,0
+785.0,788.0,So all of a sudden you've got all these peripheral things,0,0,,,,,,,,,,0
+788.0,790.0,being interpreted by our mind as a signal for what emotion,0,0,,,,,,,,,,0
+790.0,793.0,"you have, or enhancing it anyway.",0,0,,,,,,,,,,0
+793.0,796.0,And then because any strong theory usually turns out to be,0,0,,,,,,,,,,0
+796.0,799.0,"not nearly complicated enough, you get the wishy-washy middle",0,0,,,,,,,,,,0
+799.0,802.0,"that probably covers more of the truth, which is both",0,0,,,,,,,,,,0
+802.0,804.0,things are going on.,0,0,,,,,,,,,,0
+804.0,806.0,Both you're having a subjective cognitive,0,0,,,,,,,,,,0
+806.0,808.0,interpretation of your environment and a bodily,0,0,,,,,,,,,,0
+808.0,810.0,"response, maybe more in parallel than",0,0,,,,,,,,,,0
+810.0,812.0,one driving the other.,0,0,,,,,,,,,,0
+812.0,815.0,"So again, how can peripheral bodily",0,0,,,,,,,,,,0
+815.0,818.0,events influence emotions?,0,0,,,,,,,,,,0
+818.0,821.0,"One idea that's floated around, and probably true, is",0,0,,,,,,,,,,0
+821.0,823.0,"that the perception or thought, your mental",0,0,,,,,,,,,,0
+823.0,826.0,interpretation of your emotion tells you the type of emotion.,0,0,,,,,,,,,,0
+826.0,830.0,"so if a bear jumps out, you can say, OK, I know",0,0,,,,,,,,,,0
+830.0,832.0,something's pretty intense.,0,0,,,,,,,,,,0
+832.0,835.0,And I can tell you right away it's bad.,0,0,,,,,,,,,,0
+835.0,837.0,But if something wonderful jumps out of your closet,0,0,,,,,,,,,,0
+837.0,840.0,"unexpectedly, then you go, oh my gosh.",0,0,,,,,,,,,,0
+840.0,843.0,I can't believe Lindsay Lohan is visiting me and I didn't,0,0,,,,,,,,,,0
+843.0,845.0,even know it.,0,0,,,,,,,,,,0
+845.0,850.0,"Then if that is considered a good visit, that would",0,0,,,,,,,,,,0
+850.0,852.0,"influence again, the interpretation, but the",0,0,,,,,,,,,,0
+852.0,854.0,intensity might come from the bodily parts.,0,0,,,,,,,,,,0
+854.0,857.0,How intense it is might be signaled from that.,0,0,,,,,,,,,,0
+857.0,860.0,So here's a couple of ways that people explore this.,0,0,,,,,,,,,,0
+860.0,863.0,"Here's a study from years ago from Schacter, where he",0,0,,,,,,,,,,0
+863.0,865.0,injected people with adrenaline--,0,0,,,,,,,,,,0
+865.0,871.0,"adrenaline is the neurohormone that goes with high arousal,",0,0,,,,,,,,,,0
+871.0,873.0,it raises your heart rate--,0,0,,,,,,,,,,0
+873.0,874.0,or a placebo.,0,0,,,,,,,,,,0
+874.0,877.0,So he's directly taking the chemical that we normally,0,0,,,,,,,,,,0
+877.0,880.0,produce under higher arousal conditions.,0,0,,,,,,,,,,0
+880.0,882.0,"And the first question you might ask is, and you might be",0,0,,,,,,,,,,0
+882.0,886.0,"curious about, if somebody gave you a shot of adrenaline,",0,0,,,,,,,,,,0
+886.0,887.0,what would happen?,0,0,,,,,,,,,,0
+887.0,888.0,Would you like jump out of your seat and run,0,0,,,,,,,,,,0
+888.0,889.0,laps around the room?,0,0,,,,,,,,,,0
+889.0,891.0,What would you do?,0,0,,,,,,,,,,0
+891.0,894.0,"And surprisingly, all by itself, not very much.",0,0,,,,,,,,,,0
+894.0,896.0,"People said they feel a bit jittery, like if you've had",0,0,,,,,,,,,,0
+896.0,899.0,maybe a little too much coffee or Red Bull--,0,0,,,,,,,,,,0
+899.0,903.0,is that the current?--,0,0,,,,,,,,,,0
+903.0,904.0,that little jittery feeling.,0,0,,,,,,,,,,0
+904.0,907.0,But they're not like jumping up and do jumping jacks and,0,0,,,,,,,,,,0
+907.0,910.0,one-armed push-ups and stuff like that.,0,0,,,,,,,,,,0
+910.0,913.0,"Now, having had the placebo or the adrenaline injected into",0,0,,,,,,,,,,0
+913.0,916.0,"you, and you don't know that, they show you an",0,0,,,,,,,,,,0
+916.0,918.0,emotion-eliciting--,0,0,,,,,,,,,,0
+918.0,920.0,"they'll show you a movie, like a horror movie.",0,0,,,,,,,,,,0
+920.0,924.0,And the people who had the adrenaline will report more,0,0,,,,,,,,,,0
+924.0,927.0,"fear when they see the horror movie, more anger when they",0,0,,,,,,,,,,0
+927.0,928.0,get insulted.,0,0,,,,,,,,,,0
+928.0,931.0,That's a fun experiment when you insult them.,0,0,,,,,,,,,,0
+931.0,933.0,"I'm sure the IRB, you have to be pretty careful.",0,0,,,,,,,,,,0
+933.0,936.0,More laughter for a comedy.,0,0,,,,,,,,,,0
+936.0,940.0,Adrenaline seemed to amplify the intensity of the emotion.,0,0,,,,,,,,,,0
+940.0,942.0,But the emotion was driven by the situation.,0,0,,,,,,,,,,0
+942.0,943.0,Does that make sense?,0,0,,,,,,,,,,0
+943.0,944.0,OK?,0,0,,,,,,,,,,0
+944.0,947.0,"But here's something quite interesting about humans,",0,0,,,,,,,,,,0
+947.0,949.0,"which is that if you told them, we've given you",0,0,,,,,,,,,,0
+949.0,952.0,"adrenaline and it usually amplifies stuff, then it",0,0,,,,,,,,,,0
+952.0,953.0,disappeared.,0,0,,,,,,,,,,0
+953.0,957.0,"Once the person knew that, they could discount that in",0,0,,,,,,,,,,0
+957.0,957.0,their mind.,0,0,,,,,,,,,,0
+957.0,961.0,"So it's not like adrenaline is your master, and that I must",0,0,,,,,,,,,,0
+961.0,962.0,have twice as big a response.,0,0,,,,,,,,,,0
+962.0,965.0,"Once you knew that was in the picture, then the ratings went",0,0,,,,,,,,,,0
+965.0,968.0,back to placebo.,0,0,,,,,,,,,,0
+968.0,970.0,It's not that biology is destiny.,0,0,,,,,,,,,,0
+970.0,973.0,"But under normal circumstances, it seems like",0,0,,,,,,,,,,0
+973.0,975.0,the adrenaline accentuates the intensity.,0,0,,,,,,,,,,0
+975.0,977.0,So that would go with the possibility that peripheral,0,0,,,,,,,,,,0
+977.0,980.0,"stuff drives the intensity, peripherally injected",0,0,,,,,,,,,,0
+980.0,982.0,"adrenaline, and our mind's",0,0,,,,,,,,,,0
+982.0,985.0,interpretation drives the content.,0,0,,,,,,,,,,0
+985.0,990.0,"Here's a sort of fun, slightly sexist experiment that in the",0,0,,,,,,,,,,0
+990.0,993.0,"end, I think, explains the following phenomenon.",0,0,,,,,,,,,,0
+993.0,996.0,"When you see famous movie stars go into a movie set, on",0,0,,,,,,,,,,0
+996.0,999.0,"set, or whatever they call it, you incredibly often hear",0,0,,,,,,,,,,0
+999.0,1001.0,"about romances occurring between the leads, right?",0,0,,,,,,,,,,0
+1001.0,1003.0,And there's debates about what this is just the press agent,0,0,,,,,,,,,,0
+1003.0,1004.0,selling their movie or whatever.,0,0,,,,,,,,,,0
+1004.0,1006.0,"But you hear that all the time, right?",0,0,,,,,,,,,,0
+1006.0,1006.0,OK.,0,0,,,,,,,,,,0
+1006.0,1008.0,So I'm going to tell you why that happens,0,0,,,,,,,,,,0
+1008.0,1010.0,when it really happens.,0,0,,,,,,,,,,0
+1010.0,1011.0,I can't really tell you that.,0,0,,,,,,,,,,0
+1011.0,1012.0,But I can tell you an experiment that,0,0,,,,,,,,,,0
+1012.0,1013.0,might touch on that.,0,0,,,,,,,,,,0
+1013.0,1014.0,So here's the experiment.,0,0,,,,,,,,,,0
+1014.0,1016.0,This was done by Dutton and Aron in,0,0,,,,,,,,,,0
+1016.0,1017.0,"North Vancouver, Canada.",0,0,,,,,,,,,,0
+1017.0,1019.0,And they did the experiment in an area where there were two,0,0,,,,,,,,,,0
+1019.0,1023.0,"bridges not right next to each other, pretty near each other.",0,0,,,,,,,,,,0
+1023.0,1027.0,"One was a flimsy suspension bridge, five feet wide,",0,0,,,,,,,,,,0
+1027.0,1031.0,swaying and wobbling 320 feet over jagged,0,0,,,,,,,,,,0
+1031.0,1032.0,boulders and river rapids.,0,0,,,,,,,,,,0
+1032.0,1035.0,"So you have to imagine Indiana Jones, OK?",0,0,,,,,,,,,,0
+1035.0,1036.0,And you come to this bridge and you're,0,0,,,,,,,,,,0
+1036.0,1038.0,"going, I don't know.",0,0,,,,,,,,,,0
+1038.0,1039.0,OK.,0,0,,,,,,,,,,0
+1039.0,1043.0,"The other one, upstream, same river, same Canadian district.",0,0,,,,,,,,,,0
+1043.0,1045.0,"There's a steady, low, broad bridge.",0,0,,,,,,,,,,0
+1045.0,1046.0,No problem at all.,0,0,,,,,,,,,,0
+1046.0,1048.0,"You could drive your car over that, no problem.",0,0,,,,,,,,,,0
+1048.0,1051.0,"Two bridges over the same waters, one",0,0,,,,,,,,,,0
+1051.0,1054.0,"seeming scary, one not.",0,0,,,,,,,,,,0
+1054.0,1057.0,Then what they did is in the middle of each bridge they,0,0,,,,,,,,,,0
+1057.0,1060.0,"placed an attractive, in this case female, confederate.",0,0,,,,,,,,,,0
+1060.0,1062.0,Maybe somebody's done the reverse gender experiment.,0,0,,,,,,,,,,0
+1062.0,1063.0,I don't know.,0,0,,,,,,,,,,0
+1063.0,1067.0,"Anyway, as men walk across the bridge, they ask them to fill",0,0,,,,,,,,,,0
+1067.0,1071.0,"out a questionnaire, some boring questionnaire.",0,0,,,,,,,,,,0
+1071.0,1073.0,"And they casually mentioned that if that person, as they",0,0,,,,,,,,,,0
+1073.0,1077.0,"finish the questionnaire, has more questions, he can call",0,0,,,,,,,,,,0
+1077.0,1079.0,the woman providing the questionnaire at home.,0,0,,,,,,,,,,0
+1079.0,1083.0,And she provides him her home number.,0,0,,,,,,,,,,0
+1083.0,1087.0,And the measure that they have is how many phone calls go,0,0,,,,,,,,,,0
+1087.0,1092.0,from the male subjects to the female experimenter at home.,0,0,,,,,,,,,,0
+1092.0,1094.0,And they're betting that it's not really scientific,0,0,,,,,,,,,,0
+1094.0,1096.0,curiosity that's driving a lot of the phone calling.,0,0,,,,,,,,,,0
+1096.0,1098.0,But here's what they actually find.,0,0,,,,,,,,,,0
+1098.0,1102.0,More males will call that female at home if they were on,0,0,,,,,,,,,,0
+1102.0,1105.0,the dangerous bridge than on the safe bridge.,0,0,,,,,,,,,,0
+1105.0,1107.0,That's the actual finding.,0,0,,,,,,,,,,0
+1107.0,1110.0,"And the interpretation is this, the dangerous bridge,",0,0,,,,,,,,,,0
+1110.0,1113.0,"because of the true feeling of danger, produces high arousal,",0,0,,,,,,,,,,0
+1113.0,1115.0,increased adrenalin.,0,0,,,,,,,,,,0
+1115.0,1118.0,"And that's misinterpreted, if you want to call it that, by",0,0,,,,,,,,,,0
+1118.0,1122.0,the male because he thinks now he's super-attracted to that,0,0,,,,,,,,,,0
+1122.0,1125.0,woman because of the swaying bridge.,0,0,,,,,,,,,,0
+1125.0,1130.0,"Another reason to take somebody you want to win over,",0,0,,,,,,,,,,0
+1130.0,1134.0,"whatever the gender situation is, a really scary roller",0,0,,,,,,,,,,0
+1134.0,1137.0,coaster ride is highly recommended together with that,0,0,,,,,,,,,,0
+1137.0,1141.0,"warm beverage, as long as it doesn't spill on them.",0,0,,,,,,,,,,0
+1141.0,1146.0,I'm making you too powerful to control people.,0,0,,,,,,,,,,0
+1146.0,1149.0,"Again, the arousal of the bridge has been misinterpreted",0,0,,,,,,,,,,0
+1149.0,1152.0,by that person as an intense attraction to that woman.,0,0,,,,,,,,,,0
+1152.0,1154.0,And you could imagine making movies are probably high,0,0,,,,,,,,,,0
+1154.0,1157.0,"arousal exciting situations, and that would promote",0,0,,,,,,,,,,0
+1157.0,1160.0,romantic relations and high intense situations that might,0,0,,,,,,,,,,0
+1160.0,1161.0,not otherwise occur.,0,0,,,,,,,,,,0
+1161.0,1161.0,Yes?,0,0,,,,,,,,,,0
+1161.0,1164.0,AUDIENCE: [INAUDIBLE]?,0,0,,,,,,,,,,0
+1164.0,1165.0,They had to randomly assign them to one bridge or the,0,0,,,,,,,,,,0
+1165.0,1168.0,"other, you would hope.",0,0,,,,,,,,,,0
+1168.0,1170.0,I can tell you there's been a bunch of other experiments,0,0,,,,,,,,,,0
+1170.0,1171.0,sort of like this.,0,0,,,,,,,,,,0
+1171.0,1173.0,"This is the most what you could call ecological, silly,",0,0,,,,,,,,,,0
+1173.0,1175.0,"or sexist, you could figure.",0,0,,,,,,,,,,0
+1175.0,1178.0,But they all go with this idea that if you're in a high,0,0,,,,,,,,,,0
+1178.0,1181.0,"arousal situation, you sort of move over that arousal into",0,0,,,,,,,,,,0
+1181.0,1185.0,whatever it is you're encoding.,0,0,,,,,,,,,,0
+1185.0,1186.0,Does that make sense?,0,0,,,,,,,,,,0
+1186.0,1188.0,"And in this case, because you're creating an interaction",0,0,,,,,,,,,,0
+1188.0,1191.0,"between a man and woman, it's promoting this probability of",0,0,,,,,,,,,,0
+1191.0,1193.0,a sense of romance in the male.,0,0,,,,,,,,,,0
+1193.0,1194.0,Is that OK?,0,0,,,,,,,,,,0
+1194.0,1196.0,But it could be any situation.,0,0,,,,,,,,,,0
+1196.0,1198.0,"The arousal will make it-- if it's something, it can make",0,0,,,,,,,,,,0
+1198.0,1199.0,you feel worse about it.,0,0,,,,,,,,,,0
+1199.0,1203.0,AUDIENCE: [INAUDIBLE]?,0,0,,,,,,,,,,0
+1203.0,1204.0,PROFESSOR: Ah.,0,0,,,,,,,,,,0
+1204.0,1205.0,Totally excellent question.,0,0,,,,,,,,,,0
+1205.0,1210.0,You're asking awesome questions.,0,0,,,,,,,,,,0
+1210.0,1212.0,I have to assume-- and I should,0,0,,,,,,,,,,0
+1212.0,1213.0,"know this, but I don't--",0,0,,,,,,,,,,0
+1213.0,1214.0,that they weren't.,0,0,,,,,,,,,,0
+1214.0,1218.0,"Yes, because if you had males self-selecting, you had some",0,0,,,,,,,,,,0
+1218.0,1220.0,"males running to the danger bridge, drawn to danger, and",0,0,,,,,,,,,,0
+1220.0,1224.0,"others saying, oh, please give me a safe road, is that the",0,0,,,,,,,,,,0
+1224.0,1224.0,real difference.,0,0,,,,,,,,,,0
+1224.0,1226.0,So you have to presume they did something to,0,0,,,,,,,,,,0
+1226.0,1227.0,"control that, yes.",0,0,,,,,,,,,,0
+1227.0,1231.0,Excellent question.,0,0,,,,,,,,,,0
+1231.0,1235.0,"The current view is something like that there's two factors,",0,0,,,,,,,,,,0
+1235.0,1236.0,that there's both.,0,0,,,,,,,,,,0
+1236.0,1239.0,"A bodily response that happens pretty fast, pretty",0,0,,,,,,,,,,0
+1239.0,1240.0,"automatically, pretty unconsciously.",0,0,,,,,,,,,,0
+1240.0,1242.0,There's a lot of interpretation.,0,0,,,,,,,,,,0
+1242.0,1244.0,And the combination of that bodily response and an,0,0,,,,,,,,,,0
+1244.0,1246.0,interpretation leads you finally to the subjective,0,0,,,,,,,,,,0
+1246.0,1250.0,"experience you have, and probably works differently for",0,0,,,,,,,,,,0
+1250.0,1251.0,different emotions.,0,0,,,,,,,,,,0
+1251.0,1253.0,And things are complicated.,0,0,,,,,,,,,,0
+1253.0,1257.0,But we're pretty far from this first guess in terms of the,0,0,,,,,,,,,,0
+1257.0,1260.0,fact that peripheral things can have very powerful effects,0,0,,,,,,,,,,0
+1260.0,1263.0,"on how you interpret situations, the intensity of",0,0,,,,,,,,,,0
+1263.0,1264.0,your interpretations.,0,0,,,,,,,,,,0
+1264.0,1267.0,And the intensity itself can change the behaviors that,0,0,,,,,,,,,,0
+1267.0,1269.0,follows the situation.,0,0,,,,,,,,,,0
+1269.0,1272.0,"Three questions in the field are, are emotions universal?",0,0,,,,,,,,,,0
+1272.0,1274.0,Are they in you from when you're born?,0,0,,,,,,,,,,0
+1274.0,1277.0,Are they the same for people around the world?,0,0,,,,,,,,,,0
+1277.0,1278.0,Do they have unique physiological signatures?,0,0,,,,,,,,,,0
+1278.0,1280.0,Could we define--,0,0,,,,,,,,,,0
+1280.0,1284.0,"if we knew your heart rate, if we knew your pulse and so on,",0,0,,,,,,,,,,0
+1284.0,1287.0,could we know what emotional state you're in.,0,0,,,,,,,,,,0
+1287.0,1290.0,And then speculations as to why we have emotions at all.,0,0,,,,,,,,,,0
+1290.0,1294.0,What's the use of having emotions?,7,7,100.0,0.5008678071534562,0.46093160341073436,0.0,1.0,0.0,0.0,1.0,0.0,0
+1294.0,1296.0,"Brilliant as he is in so many ways, in many ways this",10,10,100.0,0.5115648608853822,0.48118575604614905,0.0,1.0,0.0,0.0,1.0,0.0,0
+1296.0,1299.0,"dialogue began in modern times with Charles Darwin, who",15,15,100.0,0.5088818457697556,0.48029462828662495,0.0,1.0,0.0,0.0,1.0,0.0,0
+1299.0,1302.0,"noticed that animals had very striking facial expressions,",15,15,100.0,0.5092266315171996,0.48162595612696346,0.0,1.0,0.0,0.0,1.0,0.0,0
+1302.0,1303.0,as we saw before.,5,5,100.0,0.5095479860991045,0.4817654579494799,0.0,1.0,0.0,0.0,1.0,0.0,0
+1303.0,1305.0,And that made him think about the evolution of facial,7,7,100.0,0.5097068215080467,0.48133897752775984,0.0,1.0,0.0,0.0,1.0,0.0,0
+1305.0,1306.0,expressions.,0,0,,,,,,,,,,0
+1306.0,1311.0,This is one of his drawings of a cat.,0,0,,,,,,,,,,0
+1311.0,1316.0,"Here are infants having early displays of emotions, joy,",0,0,,,,,,,,,,0
+1316.0,1320.0,"disgust, surprise, sadness, anger, fear.",0,0,,,,,,,,,,0
+1320.0,1323.0,So people have been very impressed that very early on,0,0,,,,,,,,,,0
+1323.0,1325.0,infants are having the full array of expressions.,0,0,,,,,,,,,,0
+1325.0,1327.0,"Of course, they might see them.",0,0,,,,,,,,,,0
+1327.0,1329.0,From moments from their birth they have people around them.,0,0,,,,,,,,,,0
+1329.0,1333.0,"But it's very early, that's almost for sure.",0,0,,,,,,,,,,0
+1333.0,1335.0,A really interesting line of research-- and I'll show you,0,0,,,,,,,,,,0
+1335.0,1337.0,"an example-- has been looking at emotional expressions,",0,0,,,,,,,,,,0
+1337.0,1340.0,"emotional facial expressions, in people who are born deaf or",0,0,,,,,,,,,,0
+1340.0,1344.0,"born blind, so they never hear intonation.",0,0,,,,,,,,,,0
+1344.0,1346.0,They never see a facial expression.,0,0,,,,,,,,,,0
+1346.0,1349.0,They can't learn it from their environments.,0,0,,,,,,,,,,0
+1349.0,1354.0,So they're sort of a natural window into is this inborn in,0,0,,,,,,,,,,0
+1354.0,1357.0,"us, or do we learn it from people around us?",0,0,,,,,,,,,,0
+1357.0,1360.0,Here's an experiment where they took spontaneous facial,0,0,,,,,,,,,,0
+1360.0,1363.0,expressions of emotion in athletes from both the,0,0,,,,,,,,,,0
+1363.0,1365.0,Olympics and the Paralympics.,0,0,,,,,,,,,,0
+1365.0,1367.0,"And they looked especially at congenitally blind people,",0,0,,,,,,,,,,0
+1367.0,1370.0,"born blind, never saw a face, and sighted athletes.",0,0,,,,,,,,,,0
+1370.0,1372.0,And they looked at the expressions after winning or,0,0,,,,,,,,,,0
+1372.0,1375.0,losing an Olympic-level match.,0,0,,,,,,,,,,0
+1375.0,1378.0,"Before I show you this, you may know the story.",0,0,,,,,,,,,,0
+1378.0,1382.0,What happens after an Olympic event?,0,0,,,,,,,,,,0
+1382.0,1385.0,Somebody wins and where do they go?,0,0,,,,,,,,,,0
+1385.0,1387.0,You know this podium thing?,0,0,,,,,,,,,,0
+1387.0,1390.0,"The gold medal winners up here, and the silvers here and",0,0,,,,,,,,,,0
+1390.0,1391.0,the bronzes here.,0,0,,,,,,,,,,0
+1391.0,1392.0,And they've also done studies--this,0,0,,,,,,,,,,0
+1392.0,1393.0,is just a side note--,0,0,,,,,,,,,,0
+1393.0,1398.0,"saying, who looks the happiest in those pictures?",0,0,,,,,,,,,,0
+1398.0,1399.0,AUDIENCE: Bronze.,0,0,,,,,,,,,,0
+1399.0,1400.0,PROFESSOR: The bronze medal winner.,0,0,,,,,,,,,,0
+1400.0,1402.0,Who looks the saddest in those pictures?,0,0,,,,,,,,,,0
+1402.0,1403.0,AUDIENCE: Silver.,0,0,,,,,,,,,,0
+1403.0,1404.0,"PROFESSOR: The silver, right?",0,0,,,,,,,,,,0
+1404.0,1407.0,"Because the bronze medal winner's going, thank goodness",0,0,,,,,,,,,,0
+1407.0,1408.0,I came in third place.,0,0,,,,,,,,,,0
+1408.0,1408.0,I'm on the podium.,0,0,,,,,,,,,,0
+1408.0,1409.0,I have an Olympic medal.,0,0,,,,,,,,,,0
+1409.0,1412.0,"If I'm in fourth place, fourth through infinity gets the same",0,0,,,,,,,,,,0
+1412.0,1414.0,"Olympic medal, right?",0,0,,,,,,,,,,0
+1414.0,1416.0,"The silver medalist, what's he or she thinking?",0,0,,,,,,,,,,0
+1416.0,1418.0,On average.,0,0,,,,,,,,,,0
+1418.0,1421.0,"Man, if I had just one more fraction of a millisecond, I",0,0,,,,,,,,,,0
+1421.0,1424.0,could be the gold medalist.,0,0,,,,,,,,,,0
+1424.0,1426.0,It's kind of an interesting thing of when we consider,0,0,,,,,,,,,,0
+1426.0,1427.0,things satisfactory or not.,0,0,,,,,,,,,,0
+1427.0,1430.0,But now let's turn back to this question.,0,0,,,,,,,,,,0
+1430.0,1435.0,Here's two people who just lost Olympic medal matches.,0,0,,,,,,,,,,0
+1435.0,1438.0,And your question is which is a sighted person and which is,0,0,,,,,,,,,,0
+1438.0,1439.0,a blind person?,0,0,,,,,,,,,,0
+1439.0,1442.0,"And to the extent it's hard to be certain, that would be a",0,0,,,,,,,,,,0
+1442.0,1446.0,"big suggestion that these expressions are inborn in us,",0,0,,,,,,,,,,0
+1446.0,1450.0,because a person who's never seen a sad expression still,0,0,,,,,,,,,,0
+1450.0,1453.0,has a sad expression.,0,0,,,,,,,,,,0
+1453.0,1456.0,"And the answer is, that's the blind athlete and that's the",0,0,,,,,,,,,,0
+1456.0,1456.0,sighted athlete.,0,0,,,,,,,,,,0
+1456.0,1460.0,"So it's pretty convincing, I think, that we're born with",0,0,,,,,,,,,,0
+1460.0,1468.0,this set of expressions as a core entity of being human.,7,7,100.0,0.4480056107082589,0.490218692939271,0.0,1.0,0.0,0.14285714285714285,0.8571428571428571,0.0,0
+1468.0,1470.0,"Even though we're born with that, we live in different",10,10,100.0,0.44309806579335886,0.5101124547984619,0.0,1.0,0.0,0.0,1.0,0.0,0
+1470.0,1472.0,"cultures, very different cultures around the world, and",10,10,100.0,0.44381602278017274,0.5090771725210224,0.0,1.0,0.0,0.0,1.0,0.0,0
+1472.0,1474.0,even within countries and across countries.,10,10,100.0,0.4442318058687196,0.5087592960883845,0.0,1.0,0.0,0.0,1.0,0.0,0
+1474.0,1477.0,So how universal are these sorts of things?,15,15,100.0,0.44432126602303107,0.5088790920882258,0.0,1.0,0.0,0.0,1.0,0.0,0
+1477.0,1481.0,And there's lots of evidence of a degree of influence of,20,20,100.0,0.4444752825517833,0.5089675909081356,0.0,1.0,0.0,0.0,1.0,0.0,0
+1481.0,1486.0,cultures around this core universality.,25,25,100.0,0.4444380816177012,0.5087000883583235,0.0,1.0,0.0,0.0,1.0,0.0,0
+1486.0,1488.0,So does a smile mean friendship to everyone?,10,10,100.0,0.44454873378133336,0.5082639420539807,0.0,1.0,0.0,0.0,1.0,0.0,0
+1488.0,1492.0,"And again, Ekman and Izard made a big study in which they",0,0,,,,,,,,,,0
+1492.0,1494.0,argued that as far as they can tell in looking around at,0,0,,,,,,,,,,0
+1494.0,1498.0,"facial expressions, there's six basic emotional",0,0,,,,,,,,,,0
+1498.0,1503.0,"expressions that signal feelings, happiness, sadness,",0,0,,,,,,,,,,0
+1503.0,1508.0,"fear, anger, surprise, or disgust.",0,0,,,,,,,,,,0
+1508.0,1512.0,These are all people who are trained to try to make the,0,0,,,,,,,,,,0
+1512.0,1514.0,perfect expression of those things.,0,0,,,,,,,,,,0
+1514.0,1516.0,"They look kind of weird by themselves, right?",0,0,,,,,,,,,,0
+1516.0,1518.0,They look kind of weird.,0,0,,,,,,,,,,0
+1518.0,1520.0,You don't see a neutral one here.,0,0,,,,,,,,,,0
+1520.0,1521.0,Maybe we'll see a neutral one later.,0,0,,,,,,,,,,0
+1521.0,1522.0,"Neutral is kind of weird, because you",0,0,,,,,,,,,,0
+1522.0,1523.0,"go, well, it's neutral.",0,0,,,,,,,,,,0
+1523.0,1527.0,"But I can tell you, a totally neutral face looking at you",0,0,,,,,,,,,,0
+1527.0,1528.0,can be kind of creepy.,0,0,,,,,,,,,,0
+1528.0,1530.0,Because if you interact with somebody and they have no,0,0,,,,,,,,,,0
+1530.0,1534.0,"expression at all, it's a little disturbing.",0,0,,,,,,,,,,0
+1534.0,1539.0,"But these are ones are pretty universally recognized, but",0,0,,,,,,,,,,0
+1539.0,1540.0,not completely.,0,0,,,,,,,,,,0
+1540.0,1542.0,"Let's take Westerners, people from the",0,0,,,,,,,,,,0
+1542.0,1545.0,United States or Europe.,0,0,,,,,,,,,,0
+1545.0,1546.0,We're not perfect in that.,0,0,,,,,,,,,,0
+1546.0,1548.0,"Even with these posed pictures, this is how often",0,0,,,,,,,,,,0
+1548.0,1550.0,people came up with the correct labels.,0,0,,,,,,,,,,0
+1550.0,1553.0,"Pretty often, not perfect.",0,0,,,,,,,,,,0
+1553.0,1555.0,There's a lot of mystery at the edges of this.,0,0,,,,,,,,,,0
+1555.0,1557.0,But here's how people came up from non-Western cultures for,0,0,,,,,,,,,,0
+1557.0,1558.0,the same Western faces.,0,0,,,,,,,,,,0
+1558.0,1563.0,"Well above chance, but not the same as Westerners looking at",0,0,,,,,,,,,,0
+1563.0,1565.0,Western expressions.,0,0,,,,,,,,,,0
+1565.0,1568.0,And it would reverse if Westerners had to look at,0,0,,,,,,,,,,0
+1568.0,1569.0,non-Western expressions.,0,0,,,,,,,,,,0
+1569.0,1572.0,So there's definitely a degree of cultural influences on the,0,0,,,,,,,,,,0
+1572.0,1574.0,recognition of these expressions as well.,0,0,,,,,,,,,,0
+1574.0,1577.0,"It's partly innate and universal, and there's a",0,0,,,,,,,,,,0
+1577.0,1581.0,cultural overlay as well.,0,0,,,,,,,,,,0
+1581.0,1582.0,This is a joke.,0,0,,,,,,,,,,0
+1582.0,1583.0,"""Shoot!",0,0,,,,,,,,,,0
+1583.0,1585.0,"You've got not only the wrong planet, but you've got the",0,0,,,,,,,,,,0
+1585.0,1586.0,wrong solar system.,0,0,,,,,,,,,,0
+1586.0,1587.0,"I mean, a wrong planet I can understand.",0,0,,,,,,,,,,0
+1587.0,1589.0,"But a wrong solar system--"" And you can tell with just a",0,0,,,,,,,,,,0
+1589.0,1592.0,little information that this is a sheepish smile of,0,0,,,,,,,,,,0
+1592.0,1593.0,embarrassment.,0,0,,,,,,,,,,0
+1593.0,1595.0,And this is a little bit of the body expression of a,0,0,,,,,,,,,,0
+1595.0,1597.0,little bit of irksomeness.,0,0,,,,,,,,,,0
+1597.0,1599.0,Irked.,0,0,,,,,,,,,,0
+1599.0,1602.0,But here's an isolated pre-literate,0,0,,,,,,,,,,0
+1602.0,1603.0,tribe in New Guinea.,0,0,,,,,,,,,,0
+1603.0,1608.0,And that smile looks like the smile of any kid you ever saw.,0,0,,,,,,,,,,0
+1608.0,1610.0,"That's sadness, the sadness of any kid you every saw.",0,0,,,,,,,,,,0
+1610.0,1614.0,That's a little bit of a disgust.,0,0,,,,,,,,,,0
+1614.0,1616.0,"And some people have built up a model, something like",0,0,,,,,,,,,,0
+1616.0,1620.0,there's things in the environment that happen that,0,0,,,,,,,,,,0
+1620.0,1624.0,drive some sort of facial affect program.,0,0,,,,,,,,,,0
+1624.0,1628.0,Your muscles in your face move to express 6 or so different,0,0,,,,,,,,,,0
+1628.0,1630.0,kinds of feelings.,0,0,,,,,,,,,,0
+1630.0,1633.0,"Cultural rules about what should you show, what should",0,0,,,,,,,,,,0
+1633.0,1635.0,you not show in different cultures.,0,0,,,,,,,,,,0
+1635.0,1638.0,Some face's expressions are more appreciated than others.,0,0,,,,,,,,,,0
+1638.0,1640.0,"And finally, all of that moves into the facial",0,0,,,,,,,,,,0
+1640.0,1643.0,expression you make.,0,0,,,,,,,,,,0
+1643.0,1646.0,"So now the second question we have, we think to a first",0,0,,,,,,,,,,0
+1646.0,1649.0,"approximation emotions, at least as far as we can tell,",0,0,,,,,,,,,,0
+1649.0,1653.0,are pretty universal but there's cultural and learned,0,0,,,,,,,,,,0
+1653.0,1655.0,pieces as well.,0,0,,,,,,,,,,0
+1655.0,1657.0,Do emotions have unique physiological signatures?,0,0,,,,,,,,,,0
+1657.0,1658.0,Can we tell from your,0,0,,,,,,,,,,0
+1658.0,1660.0,physiology what you're feeling?,0,0,,,,,,,,,,0
+1660.0,1662.0,"And there was a lot of hope that this would work, because",0,0,,,,,,,,,,0
+1662.0,1665.0,intuitively emotions differ from one another.,0,0,,,,,,,,,,0
+1665.0,1667.0,Our body feels different as we go from,0,0,,,,,,,,,,0
+1667.0,1670.0,one emotion to another.,0,0,,,,,,,,,,0
+1670.0,1673.0,"And we use language words like ""she got hot and bothered.""",0,0,,,,,,,,,,0
+1673.0,1676.0,"""You make my blood boil."" ""He's just letting off steam.""",0,0,,,,,,,,,,0
+1676.0,1678.0,Different physiologies go with different feelings.,0,0,,,,,,,,,,0
+1678.0,1681.0,And so people hoped they could make decision trees like this.,0,0,,,,,,,,,,0
+1681.0,1683.0,"Let's measure your heart rate, high or low.",0,0,,,,,,,,,,0
+1683.0,1685.0,"Well, if it's high, then we get your skin temperature.",0,0,,,,,,,,,,0
+1685.0,1687.0,And then we can tell if you're angry or fear or sad.,0,0,,,,,,,,,,0
+1687.0,1690.0,That you could make a decision tree by looking at peripheral,0,0,,,,,,,,,,0
+1690.0,1691.0,measures of physiology.,0,0,,,,,,,,,,0
+1691.0,1694.0,But it never worked.,0,0,,,,,,,,,,0
+1694.0,1696.0,It's never been strongly discriminating.,0,0,,,,,,,,,,0
+1696.0,1700.0,People have not been able to have a physiological,0,0,,,,,,,,,,0
+1700.0,1703.0,fingerprint for the emotion that you feel that's,0,0,,,,,,,,,,0
+1703.0,1705.0,reasonably accurate.,0,0,,,,,,,,,,0
+1705.0,1706.0,Yes?,0,0,,,,,,,,,,0
+1706.0,1708.0,AUDIENCE: So why are they [INAUDIBLE] as something that,0,0,,,,,,,,,,0
+1708.0,1710.0,"could go in that tree, for instance?",0,0,,,,,,,,,,0
+1710.0,1713.0,Could they measure chemical concentrations in places?,0,0,,,,,,,,,,0
+1713.0,1713.0,"PROFESSOR: It's possible, yes.",0,0,,,,,,,,,,0
+1713.0,1715.0,Here's a very good question.,0,0,,,,,,,,,,0
+1715.0,1717.0,Here they're measuring peripheral physiology or,0,0,,,,,,,,,,0
+1717.0,1720.0,"autonomic systems, skin temperature, heart rate.",0,0,,,,,,,,,,0
+1720.0,1722.0,"Could there be other things like chemicals, right?",0,0,,,,,,,,,,0
+1722.0,1726.0,"So I'd say yes, but we just don't know them well enough.",0,0,,,,,,,,,,0
+1726.0,1728.0,Or could you have brain measures that ultimately would,0,0,,,,,,,,,,0
+1728.0,1730.0,be sophisticated enough?,0,0,,,,,,,,,,0
+1730.0,1731.0,I can tell you that brain measures are not that,0,0,,,,,,,,,,0
+1731.0,1732.0,good at that now.,0,0,,,,,,,,,,0
+1732.0,1734.0,But could they be someday?,0,0,,,,,,,,,,0
+1734.0,1734.0,Yes.,0,0,,,,,,,,,,0
+1734.0,1739.0,"So yes, it's the specific measures that we have.",0,0,,,,,,,,,,0
+1739.0,1743.0,A really deep question will be at some level when you're,0,0,,,,,,,,,,0
+1743.0,1746.0,"fearful and I'm fearful, how identical will those be,",0,0,,,,,,,,,,0
+1746.0,1749.0,"depending on our cultural background, depending on",8,7,87.5,0.5980143642067686,0.27439955297790514,0.0,0.5714285714285714,0.42857142857142855,1.0,0.0,0.0,1
+1749.0,1751.0,situations we've experienced?,10,8,80.0,0.5817348674652448,0.1725442508177902,0.0,0.5,0.5,0.875,0.125,0.0,1
+1751.0,1754.0,"We can both agree we're scared of something, but it could be",15,8,53.333333333333336,0.575535544208011,0.26625375837722104,0.0,0.625,0.375,0.875,0.125,0.0,2
+1754.0,1757.0,pretty different.,9,7,77.77777777777779,0.6090078036364643,0.20552017442758713,0.0,0.2857142857142857,0.7142857142857143,1.0,0.0,0.0,1
+1757.0,1759.0,So it's a really deep question.,4,2,50.0,0.5629712301631989,0.2767120558389192,0.0,1.0,0.0,1.0,0.0,0.0,1
+1759.0,1761.0,"In the end, how close are these things from one person",10,8,80.0,0.6182566489010358,0.24032366231805802,0.0,0.375,0.625,1.0,0.0,0.0,2
+1761.0,1762.0,to another?,0,0,,,,,,,,,,0
+1762.0,1768.0,"Now, at least at speculative is why we have emotions.",10,8,80.0,0.4942873040677763,0.336158814022105,0.0,1.0,0.0,0.875,0.0,0.125,2
+1768.0,1773.0,And sometimes people think it's intrapersonal,13,9,69.23076923076923,0.5137452519952608,0.29356021118381115,0.0,1.0,0.0,0.8888888888888888,0.1111111111111111,0.0,2
+1773.0,1774.0,functions within us.,5,2,40.0,0.5420248212170191,0.15637704841078542,0.0,0.5,0.5,1.0,0.0,0.0,1
+1774.0,1776.0,We're organizing ourselves-- what's our basic feeling?,5,1,20.0,0.5774492048835701,0.31201916843669375,0.0,1.0,0.0,1.0,0.0,0.0,1
+1776.0,1779.0,Are we basically happy or sad about something or fearful of,0,0,,,,,,,,,,0
+1779.0,1781.0,something?--,0,0,,,,,,,,,,0
+1781.0,1783.0,so that we use that feeling as a source of information to,0,0,,,,,,,,,,0
+1783.0,1785.0,"sort of pull ourselves to say, this is",0,0,,,,,,,,,,0
+1785.0,1786.0,basically where I'm at.,0,0,,,,,,,,,,0
+1786.0,1789.0,It's a source of information for me.,0,0,,,,,,,,,,0
+1789.0,1791.0,And it can tell me what behavior makes sense to do in,0,0,,,,,,,,,,0
+1791.0,1793.0,this context.,0,0,,,,,,,,,,0
+1793.0,1795.0,"And then from one person to another, interpersonally.",0,0,,,,,,,,,,0
+1795.0,1796.0,What does that person feel?,0,0,,,,,,,,,,0
+1796.0,1798.0,What am I signalling to that person?,0,0,,,,,,,,,,0
+1798.0,1801.0,So here's an experiment.,0,0,,,,,,,,,,0
+1801.0,1803.0,"And I'll show you just a brief YouTube video on this, because",0,0,,,,,,,,,,0
+1803.0,1806.0,I think it's really cute.,0,0,,,,,,,,,,0
+1806.0,1808.0,"But it's almost a life and death experiment, although no",0,0,,,,,,,,,,0
+1808.0,1811.0,infant was harmed in the making of this experiment.,0,0,,,,,,,,,,0
+1811.0,1815.0,"So what they do is, this is a visual cliff.",0,0,,,,,,,,,,0
+1815.0,1817.0,"An infant is put on this, a very tiny baby.",0,0,,,,,,,,,,0
+1817.0,1820.0,Here it's hard Plexiglas.,0,0,,,,,,,,,,0
+1820.0,1824.0,There is no danger to the baby.,0,0,,,,,,,,,,0
+1824.0,1826.0,But there is a drop here and a drop here.,0,0,,,,,,,,,,0
+1826.0,1829.0,"Now, as the baby approaches this, they're not used to the",0,0,,,,,,,,,,0
+1829.0,1831.0,idea of Plexiglas.,0,0,,,,,,,,,,0
+1831.0,1834.0,Even you and I would be pretty worried about that if it was,0,0,,,,,,,,,,0
+1834.0,1835.0,on a larger scale.,0,0,,,,,,,,,,0
+1835.0,1837.0,We'd want to be pretty sure about the strength of the,0,0,,,,,,,,,,0
+1837.0,1840.0,"Plexiglas But to the infant's eyes, they're approaching what",0,0,,,,,,,,,,0
+1840.0,1842.0,they call a visual cliff.,0,0,,,,,,,,,,0
+1842.0,1843.0,On the other side--,0,0,,,,,,,,,,0
+1843.0,1844.0,I'll show the film in a moment--,0,0,,,,,,,,,,0
+1844.0,1846.0,is a mother.,0,0,,,,,,,,,,0
+1846.0,1850.0,And the mother can either be showing a positive expression,0,0,,,,,,,,,,0
+1850.0,1851.0,or a negative expression.,0,0,,,,,,,,,,0
+1851.0,1854.0,And look what happens to the infants in this perilous,0,0,,,,,,,,,,0
+1854.0,1861.0,"situation where they see a drop that's a big, and how",0,0,,,,,,,,,,0
+1861.0,1865.0,much they trust their mother's expression to know what to do.,0,0,,,,,,,,,,0
+1865.0,1869.0,"So if the mother is looking happy, like it's OK.",0,0,,,,,,,,,,0
+1869.0,1869.0,This is going to be great.,0,0,,,,,,,,,,0
+1869.0,1871.0,We're having a lot of fun.,0,0,,,,,,,,,,0
+1871.0,1873.0,3/4 of the time the infant goes for it.,0,0,,,,,,,,,,0
+1873.0,1877.0,"If the mother looks scary, never.",0,0,,,,,,,,,,0
+1877.0,1882.0,They're making kind of a dangerous decision entirely on,0,0,,,,,,,,,,0
+1882.0,1884.0,the facial expression of the mother and their trust that,0,0,,,,,,,,,,0
+1884.0,1887.0,the mother knows the right thing to do and is giving them,0,0,,,,,,,,,,0
+1887.0,1895.0,the right advice.,0,0,,,,,,,,,,0
+1895.0,1897.0,"Sometimes everything in psychology can just seem like,",0,0,,,,,,,,,,0
+1897.0,1898.0,"oh, it's just another thing.",0,0,,,,,,,,,,0
+1898.0,1902.0,But facial expressions are an unbelievable powerful way that,0,0,,,,,,,,,,0
+1902.0,1907.0,we communicate with one another.,0,0,,,,,,,,,,0
+1907.0,1911.0,"Here's an extremely clever experiment from Adam Anderson,",13,7,53.84615384615385,0.5606457134219159,0.21995816370037488,0.0,0.5714285714285714,0.42857142857142855,1.0,0.0,0.0,4
+1911.0,1914.0,"who happened to be a postdoctoral fellow in my lab,",10,9,90.0,0.6021572114246801,0.23819634001238166,0.0,0.3333333333333333,0.6666666666666666,1.0,0.0,0.0,2
+1914.0,1917.0,but he did this completely independently.,5,3,60.0,0.49318686990581045,0.23464910612613799,0.0,1.0,0.0,1.0,0.0,0.0,1
+1917.0,1917.0,Here's the question.,0,0,,,,,,,,,,0
+1917.0,1919.0,So we have some different expressions.,9,3,33.33333333333333,0.529108963708875,0.1884900476036183,0.0,1.0,0.0,1.0,0.0,0.0,2
+1919.0,1923.0,"And you could say, well, are they completely random as to",20,15,75.0,0.49745980093581577,0.2734199210952705,0.0,1.0,0.0,0.9333333333333333,0.06666666666666667,0.0,1
+1923.0,1925.0,what the actual expression is?,10,5,50.0,0.5007318186568896,0.25972547945322627,0.0,1.0,0.0,0.8,0.2,0.0,1
+1925.0,1926.0,We haven't even asked this.,5,3,60.0,0.6393584105016323,0.2469116634121422,0.0,0.0,1.0,1.0,0.0,0.0,1
+1926.0,1928.0,Why does a smile go one way and a frown go the other way?,10,6,60.0,0.507315157062882,0.18729335686394735,0.0,0.8333333333333334,0.16666666666666666,1.0,0.0,0.0,1
+1928.0,1932.0,Does it mean anything or are they just arbitrary signals of,20,11,55.00000000000001,0.5107390192398267,0.24255072232653108,0.0,1.0,0.0,1.0,0.0,0.0,1
+1932.0,1934.0,different emotions that have evolved over time?,10,7,70.0,0.5675446977863504,0.28317496375641993,0.0,0.5714285714285714,0.42857142857142855,0.8571428571428571,0.14285714285714285,0.0,2
+1934.0,1937.0,And he's almost the first person I know to,7,3,42.857142857142854,0.6644677405999291,0.3021624783931154,0.0,0.0,1.0,1.0,0.0,0.0,1
+1937.0,1938.0,even ask this question.,4,3,75.0,0.5074450779452295,0.22870330557429128,0.0,1.0,0.0,1.0,0.0,0.0,1
+1938.0,1942.0,And he looked at two emotions that we'll come back to in,19,17,89.47368421052632,0.509560401162489,0.5606169110234557,0.0,1.0,0.0,0.058823529411764705,0.17647058823529413,0.7647058823529411,1
+1942.0,1948.0,"just a little bit, fear, and disgust.",30,30,100.0,0.510397217086374,0.582567615014841,0.0,1.0,0.0,0.0,0.03333333333333333,0.9666666666666667,0
+1948.0,1951.0,"And he thought, well, look, it's kind of interesting what",15,15,100.0,0.5107919596442757,0.5830579224524881,0.0,1.0,0.0,0.0,0.0,1.0,0
+1951.0,1952.0,fear and disgust do.,5,5,100.0,0.5085871537221194,0.5826453502521407,0.0,1.0,0.0,0.0,0.0,1.0,0
+1952.0,1956.0,"For example, fear, your eyes get bigger, disgust--",20,20,100.0,0.5099502247545079,0.5830521786078179,0.0,1.0,0.0,0.0,0.05,0.95,0
+1956.0,1961.0,think about something really stinky--,25,25,100.0,0.510190339960805,0.5830917546314387,0.0,1.0,0.0,0.0,0.0,1.0,0
+1961.0,1962.0,you close your eyes.,5,5,100.0,0.5099532061774763,0.583186891443978,0.0,1.0,0.0,0.0,0.0,1.0,0
+1962.0,1964.0,You sort of scrunch up your nose.,10,10,100.0,0.5101133608791096,0.5827322456324184,0.0,1.0,0.0,0.0,0.0,1.0,0
+1964.0,1965.0,Look at this.,5,5,100.0,0.5116052443440976,0.5831375184759098,0.0,1.0,0.0,0.0,0.0,1.0,0
+1965.0,1968.0,And he looked at and measured how airflow patterns and,15,15,100.0,0.5107259361547346,0.5826940040747126,0.0,1.0,0.0,0.0,0.0,1.0,0
+1968.0,1972.0,"different things happen when you go into those expressions,",20,20,100.0,0.5102059357179727,0.5828940131135776,0.0,1.0,0.0,0.0,0.0,1.0,0
+1972.0,1976.0,non-arbitrary properties of an expression.,20,20,100.0,0.5099070365975086,0.5824051997498632,0.0,1.0,0.0,0.0,0.0,1.0,0
+1976.0,1978.0,And then he did psychological expressions.,5,5,100.0,0.5092358864560322,0.5818592907821178,0.0,1.0,0.0,0.0,0.0,1.0,0
+1978.0,1980.0,He got people to get into these expressions.,0,0,,,,,,,,,,0
+1980.0,1983.0,"And he found that if they were in a fearful expression, that",0,0,,,,,,,,,,0
+1983.0,1988.0,"they would feel like they had a wider field of view, and if",0,0,,,,,,,,,,0
+1988.0,1990.0,"it's disgust, a smaller.",0,0,,,,,,,,,,0
+1990.0,1992.0,Now think about this for a moment.,0,0,,,,,,,,,,0
+1992.0,1996.0,"When it's fearful, do you want to feel like you know what's",0,0,,,,,,,,,,0
+1996.0,1998.0,going on around you?,0,0,,,,,,,,,,0
+1998.0,2001.0,Or do you want to sit back and think about stuff?,0,0,,,,,,,,,,0
+2001.0,2002.0,"Or do you want to say like, uh-oh.",0,0,,,,,,,,,,0
+2002.0,2003.0,Where do I run?,0,0,,,,,,,,,,0
+2003.0,2005.0,What's going on?,0,0,,,,,,,,,,0
+2005.0,2009.0,"When you go into some disgusting situation, do you",0,0,,,,,,,,,,0
+2009.0,2011.0,want to really look around a lot?,0,0,,,,,,,,,,0
+2011.0,2014.0,Or are you kind of happy to find some way out of it?,0,0,,,,,,,,,,0
+2014.0,2016.0,Same thing with your nose.,0,0,,,,,,,,,,0
+2016.0,2020.0,Here's the air velocity that's passing through your nose when,0,0,,,,,,,,,,0
+2020.0,2022.0,you're fearful and when you're disgusted.,0,0,,,,,,,,,,0
+2022.0,2024.0,Now you don't even think about that.,0,0,,,,,,,,,,0
+2024.0,2027.0,"Who's thinking, I'm controlling my air velocity?",0,0,,,,,,,,,,0
+2027.0,2031.0,But why do you think you might want to really sample your,0,0,,,,,,,,,,0
+2031.0,2036.0,"environment when you feel danger, visually and in an",0,0,,,,,,,,,,0
+2036.0,2036.0,olfactory way?,0,0,,,,,,,,,,0
+2036.0,2038.0,Why do you think you might want to sample?,0,0,,,,,,,,,,0
+2038.0,2039.0,"Well, you want to know what's going on.",0,0,,,,,,,,,,0
+2039.0,2041.0,You want the information as fast as possible.,0,0,,,,,,,,,,0
+2041.0,2042.0,Do I run?,0,0,,,,,,,,,,0
+2042.0,2043.0,Do I duck?,0,0,,,,,,,,,,0
+2043.0,2043.0,What do I do?,0,0,,,,,,,,,,0
+2043.0,2044.0,"Do I fight, flee?",0,0,,,,,,,,,,0
+2044.0,2045.0,What do I do?,0,0,,,,,,,,,,0
+2045.0,2048.0,"I have moments to decide, because I'm in danger.",0,0,,,,,,,,,,0
+2048.0,2051.0,"If you're in a disgust situation, are you interested,",0,0,,,,,,,,,,0
+2051.0,2054.0,"typically, in exploring the olfactory environment in as",0,0,,,,,,,,,,0
+2054.0,2058.0,much detail as you can?,0,0,,,,,,,,,,0
+2058.0,2059.0,Usually not.,0,0,,,,,,,,,,0
+2059.0,2060.0,So it's kind of interesting.,0,0,,,,,,,,,,0
+2060.0,2061.0,The very first time --,0,0,,,,,,,,,,0
+2061.0,2063.0,"I know, it's very clever --",1,1,100.0,0.5554945945113084,0.36096006144367543,0.0,1.0,0.0,1.0,0.0,0.0,0
+2063.0,2065.0,asked where do these expressions come from?,10,8,80.0,0.5347566916530483,0.2591435352932683,0.0,0.875,0.125,1.0,0.0,0.0,1
+2065.0,2068.0,"Well, maybe they tend, to a certain extent, to exaggerate",15,12,80.0,0.5411749318839482,0.1693435144555845,0.0,1.0,0.0,1.0,0.0,0.0,1
+2068.0,2072.0,or diminish forms of sensory input that are relevant for,20,16,80.0,0.5417708994809994,0.2349576531451923,0.0,0.875,0.125,1.0,0.0,0.0,1
+2072.0,2075.0,the emotion.,5,5,100.0,0.5914372904196223,0.20548003418197952,0.0,0.4,0.6,1.0,0.0,0.0,1
+2075.0,2077.0,So for the last little bit I'm going to talk about for a,1,1,100.0,0.5192621094335399,0.2425702743543988,0.0,1.0,0.0,1.0,0.0,0.0,0
+2077.0,2079.0,little while what we know about the brain,4,2,50.0,0.5414106243036358,0.4064533563230737,0.0,1.0,0.0,0.5,0.5,0.0,1
+2079.0,2080.0,basis of some emotions.,5,2,40.0,0.5630089080343064,0.30183099512581657,0.0,0.5,0.5,1.0,0.0,0.0,1
+2080.0,2083.0,We already talked about the idea that the amygdala plays a,12,10,83.33333333333334,0.5313904035518777,0.5045180011443124,0.0,0.9,0.1,0.2,0.8,0.0,1
+2083.0,2084.0,special role in fear.,5,5,100.0,0.5184211132622808,0.5747233409198698,0.0,1.0,0.0,0.0,1.0,0.0,0
+2084.0,2085.0,And I'll show you a couple different ways in,5,5,100.0,0.5185045306884852,0.5736835970686733,0.0,1.0,0.0,0.0,1.0,0.0,0
+2085.0,2086.0,which that's true.,5,5,100.0,0.5185155825097858,0.5729896178043632,0.0,1.0,0.0,0.0,1.0,0.0,0
+2086.0,2089.0,"This is just sitting in front of the hippocampus, one on the",15,15,100.0,0.518509759355486,0.5722514196223002,0.0,1.0,0.0,0.0,1.0,0.0,0
+2089.0,2091.0,"left, one on the right, the core elements",10,10,100.0,0.5184786340347145,0.5717523389660978,0.0,1.0,0.0,0.0,1.0,0.0,0
+2091.0,2093.0,of your limbic system.,10,10,100.0,0.5184265520746651,0.5716082419943356,0.0,1.0,0.0,0.0,1.0,0.0,0
+2093.0,2098.0,"Here it is viewed from the side, the amygdala.",0,0,,,,,,,,,,0
+2098.0,2103.0,Here's the actual amygdala from a post-mortem brain.,0,0,,,,,,,,,,0
+2103.0,2105.0,And there's another whole level of analysis that animal,0,0,,,,,,,,,,0
+2105.0,2108.0,"researchers do that we can't touch today, which is the",0,0,,,,,,,,,,0
+2108.0,2111.0,amygdala itself is made out of bundles of neurons called,0,0,,,,,,,,,,0
+2111.0,2114.0,"nuclei, very distinct ones that have different roles,",0,0,,,,,,,,,,0
+2114.0,2116.0,"different inputs, different outputs.",0,0,,,,,,,,,,0
+2116.0,2119.0,"And in animal research, where you can selectively influence",0,0,,,,,,,,,,0
+2119.0,2122.0,"one or the other, you can see they have quite different",0,0,,,,,,,,,,0
+2122.0,2124.0,specific roles.,0,0,,,,,,,,,,0
+2124.0,2126.0,"In humans we don't have that precision of control, so we",0,0,,,,,,,,,,0
+2126.0,2128.0,sort of have some clump average,0,0,,,,,,,,,,0
+2128.0,2130.0,statements about the amygdala.,0,0,,,,,,,,,,0
+2130.0,2133.0,But really we're mixing together a few functions.,0,0,,,,,,,,,,0
+2133.0,2137.0,"So you already saw this picture, that animals, mice or",0,0,,,,,,,,,,0
+2137.0,2140.0,"rats, that have an amygdala removed lose the fear they",0,0,,,,,,,,,,0
+2140.0,2144.0,ought to have of a cat.,0,0,,,,,,,,,,0
+2144.0,2146.0,"In primate studies, they found that if they have amygdala",0,0,,,,,,,,,,0
+2146.0,2150.0,"lesions, the loss of threat appreciation impairs social",0,0,,,,,,,,,,0
+2150.0,2152.0,"fitness, that animals that don't know what they ought to",0,0,,,,,,,,,,0
+2152.0,2155.0,be afraid of get into big trouble.,0,0,,,,,,,,,,0
+2155.0,2158.0,They lose their position in dominance hierarchies.,0,0,,,,,,,,,,0
+2158.0,2160.0,You may know primate groups tend to have dominance,0,0,,,,,,,,,,0
+2160.0,2163.0,"hierarchies, a sort of alpha male and so on.",0,0,,,,,,,,,,0
+2163.0,2165.0,They slide down that.,0,0,,,,,,,,,,0
+2165.0,2168.0,"If they lesion the dominant male, the alpha male, the male",0,0,,,,,,,,,,0
+2168.0,2170.0,"who wins all the fights and controls the group, that",0,0,,,,,,,,,,0
+2170.0,2173.0,animal will fall down the hierarchy and become,0,0,,,,,,,,,,0
+2173.0,2175.0,subordinate.,0,0,,,,,,,,,,0
+2175.0,2178.0,"And in the wild, they've shown that if they do lesions and",0,0,,,,,,,,,,0
+2178.0,2179.0,"return the animal to the social situation, they get",0,0,,,,,,,,,,0
+2179.0,2182.0,"rejected by the other animals, because the other animals feel",0,0,,,,,,,,,,0
+2182.0,2184.0,there's something weird about the animals.,0,0,,,,,,,,,,0
+2184.0,2186.0,"And they're often isolated and they get to early death,",0,0,,,,,,,,,,0
+2186.0,2188.0,because the other animals are not helping them,0,0,,,,,,,,,,0
+2188.0,2189.0,or supporting them.,0,0,,,,,,,,,,0
+2189.0,2193.0,So very important for learning what's dangerous.,0,0,,,,,,,,,,0
+2193.0,2196.0,Here's an experiment with rhesus monkeys lesioned at two,0,0,,,,,,,,,,0
+2196.0,2198.0,"weeks as infants, returned to their mothers, and tested at",0,0,,,,,,,,,,0
+2198.0,2199.0,eight weeks.,0,0,,,,,,,,,,0
+2199.0,2203.0,"And here's an example of something, this is if you show",0,0,,,,,,,,,,0
+2203.0,2205.0,an animal a novel object.,0,0,,,,,,,,,,0
+2205.0,2207.0,And this is how often they respond to it.,0,0,,,,,,,,,,0
+2207.0,2212.0,"Young animals will often not explore it, because they go,",0,0,,,,,,,,,,0
+2212.0,2213.0,"well, I don't know.",0,0,,,,,,,,,,0
+2213.0,2214.0,That could be dangerous.,0,0,,,,,,,,,,0
+2214.0,2217.0,They're waiting for their mother's expression.,0,0,,,,,,,,,,0
+2217.0,2219.0,Here's the other animals with the amygdala lesions.,0,0,,,,,,,,,,0
+2219.0,2220.0,They'll explore it.,0,0,,,,,,,,,,0
+2220.0,2223.0,"In a sense, they're fearless.",0,0,,,,,,,,,,0
+2223.0,2225.0,But that's probably not an ideal thing to do when you're,0,0,,,,,,,,,,0
+2225.0,2228.0,an infant exploring the world.,0,0,,,,,,,,,,0
+2228.0,2237.0,Or they'll put food only or food next to a play snake.,0,0,,,,,,,,,,0
+2237.0,2239.0,Snakes are dangerous for monkeys.,0,0,,,,,,,,,,0
+2239.0,2242.0,They usually don't want to figure out at this age is it a,0,0,,,,,,,,,,0
+2242.0,2244.0,play snake or a real snake?,0,0,,,,,,,,,,0
+2244.0,2247.0,"They just say, I don't really need to eat that.",0,0,,,,,,,,,,0
+2247.0,2249.0,So everybody likes the food.,0,0,,,,,,,,,,0
+2249.0,2252.0,"Put the snake next to it, and the control animals go, no, I",0,0,,,,,,,,,,0
+2252.0,2254.0,"don't think so, basically.",0,0,,,,,,,,,,0
+2254.0,2257.0,"The amygdala ones, what's for dinner?",0,0,,,,,,,,,,0
+2257.0,2260.0,"And the answer is, if it's a real snake, you're for dinner.",0,0,,,,,,,,,,0
+2260.0,2263.0,So they lose the fear of things they ought to have fear,0,0,,,,,,,,,,0
+2263.0,2267.0,"of, they lose fear of unknown things, fear of things they",0,0,,,,,,,,,,0
+2267.0,2269.0,ought to be afraid of.,0,0,,,,,,,,,,0
+2269.0,2271.0,So the amygdala plays this really important role.,0,0,,,,,,,,,,0
+2271.0,2275.0,Fear sometimes is maybe the best understood emotion in,0,0,,,,,,,,,,0
+2275.0,2278.0,"terms of brain processes, and maybe the most studied, partly",0,0,,,,,,,,,,0
+2278.0,2280.0,because we've had some success in understanding what's going,0,0,,,,,,,,,,0
+2280.0,2283.0,on and partly because fear is maybe the emotion that most,0,0,,,,,,,,,,0
+2283.0,2284.0,people think is closer to survival.,0,0,,,,,,,,,,0
+2284.0,2286.0,You fear what kills you.,0,0,,,,,,,,,,0
+2286.0,2287.0,You fear what pains you.,4,2,50.0,0.5754494955461642,0.4282265809464552,0.0,0.5,0.5,0.5,0.5,0.0,1
+2287.0,2292.0,That's a very powerful emotion for survival and safety.,9,7,77.77777777777779,0.5560578566328164,0.28015421946913727,0.0,0.7142857142857143,0.2857142857142857,0.8571428571428571,0.14285714285714285,0.0,3
+2292.0,2294.0,And you can do fear conditioning.,1,0,0.0,,,,,,,,,0
+2294.0,2297.0,"We talked about conditioning before in all species, from",0,0,,,,,,,,,,0
+2297.0,2302.0,"humans to primates, other mammals, fruit flies.",0,0,,,,,,,,,,0
+2302.0,2306.0,"All of them have, to a first approximation, similar fear",0,0,,,,,,,,,,0
+2306.0,2306.0,conditioning.,0,0,,,,,,,,,,0
+2306.0,2310.0,"It's as if you're alive, you have to fear things that are",0,0,,,,,,,,,,0
+2310.0,2312.0,scary and dangerous.,0,0,,,,,,,,,,0
+2312.0,2314.0,So people have done fear conditioning experiments.,0,0,,,,,,,,,,0
+2314.0,2316.0,And now you know this very well.,0,0,,,,,,,,,,0
+2316.0,2319.0,You might hear a tone that's not scary at first.,0,0,,,,,,,,,,0
+2319.0,2321.0,"If you put it with something that you don't like, like a",0,0,,,,,,,,,,0
+2321.0,2324.0,"foot shock, you get fearful to the tone.",0,0,,,,,,,,,,0
+2324.0,2327.0,And what people have discovered kind of remarkably,0,0,,,,,,,,,,0
+2327.0,2329.0,is that you can make lesions in many parts of the brain and,0,0,,,,,,,,,,0
+2329.0,2334.0,you don't affect that learned fearfulness to the tone.,0,0,,,,,,,,,,0
+2334.0,2337.0,"But if you make a damage in the part of the amygdala, you",0,0,,,,,,,,,,0
+2337.0,2338.0,abolish that learning.,0,0,,,,,,,,,,0
+2338.0,2343.0,These animals fail to learn the signal of something that,0,0,,,,,,,,,,0
+2343.0,2346.0,is coming up to be painful and dangerous.,0,0,,,,,,,,,,0
+2346.0,2348.0,And you can even make large lesions in the cortex.,0,0,,,,,,,,,,0
+2348.0,2350.0,That doesn't affect anything.,0,0,,,,,,,,,,0
+2350.0,2352.0,"And these animals with the amygdala lesions, they have an",0,0,,,,,,,,,,0
+2352.0,2354.0,intact unconditioned response.,0,0,,,,,,,,,,0
+2354.0,2357.0,"When they get the shock, they jump like the other animals.",0,0,,,,,,,,,,0
+2357.0,2358.0,They don't like it.,0,0,,,,,,,,,,0
+2358.0,2361.0,It's not that they can't feel pain.,0,0,,,,,,,,,,0
+2361.0,2365.0,They can't learn that the tone predicts the painful stimulus.,0,0,,,,,,,,,,0
+2365.0,2370.0,They can't learn the warning signal of danger.,0,0,,,,,,,,,,0
+2370.0,2373.0,There's very few patients with amygdala injuries only.,0,0,,,,,,,,,,0
+2373.0,2374.0,But there's a few.,0,0,,,,,,,,,,0
+2374.0,2376.0,"So here's a patient, SM, who's been studied by Damasio and",0,0,,,,,,,,,,0
+2376.0,2378.0,his colleagues.,0,0,,,,,,,,,,0
+2378.0,2380.0,This is where the amygdala ought to be.,0,0,,,,,,,,,,0
+2380.0,2383.0,It's a developmental disorder where this is calcified very,0,0,,,,,,,,,,0
+2383.0,2384.0,early in development.,0,0,,,,,,,,,,0
+2384.0,2385.0,It's not an adult lesion.,0,0,,,,,,,,,,0
+2385.0,2390.0,But it seems to be fairly amygdala-specific.,0,0,,,,,,,,,,0
+2390.0,2391.0,And people have done a couple of,0,0,,,,,,,,,,0
+2391.0,2392.0,experiments with these patients.,0,0,,,,,,,,,,0
+2392.0,2394.0,And it's sort of guided our understanding of what the,0,0,,,,,,,,,,0
+2394.0,2398.0,amygdala does in you and I. Here's one example where they,0,0,,,,,,,,,,0
+2398.0,2399.0,did conditioning.,0,0,,,,,,,,,,0
+2399.0,2401.0,"Again, in this case they didn't use shocks.",0,0,,,,,,,,,,0
+2401.0,2404.0,They used a super-loud boat horn that's,0,0,,,,,,,,,,0
+2404.0,2405.0,pretty noxious to people.,0,0,,,,,,,,,,0
+2405.0,2407.0,People don't like it.,0,0,,,,,,,,,,0
+2407.0,2409.0,And they preceded that with something gentle that warned,0,0,,,,,,,,,,0
+2409.0,2412.0,you it was coming.,0,0,,,,,,,,,,0
+2412.0,2413.0,Here's the initial response.,0,0,,,,,,,,,,0
+2413.0,2415.0,And here's the important thing.,0,0,,,,,,,,,,0
+2415.0,2416.0,"With humans, of course you can--",0,0,,,,,,,,,,0
+2416.0,2420.0,"well, let me just say they managed a skin response, a",0,0,,,,,,,,,,0
+2420.0,2423.0,galvanic skin response to the bad tones.,0,0,,,,,,,,,,0
+2423.0,2429.0,"So here's the conditioned stimulus, the response to the",0,0,,,,,,,,,,0
+2429.0,2432.0,"boat horns in the conditioning, what predicts",0,0,,,,,,,,,,0
+2432.0,2433.0,the boat horns.,0,0,,,,,,,,,,0
+2433.0,2437.0,Here's the response to the baseline.,0,0,,,,,,,,,,0
+2437.0,2441.0,And here's the performance of patients with amnesia who have,0,0,,,,,,,,,,0
+2441.0,2442.0,the amygdala--,0,0,,,,,,,,,,0
+2442.0,2445.0,"controls, I'm sorry, who both can tell you they're",0,0,,,,,,,,,,0
+2445.0,2448.0,responding selectively to the scariest tones and also,0,0,,,,,,,,,,0
+2448.0,2450.0,remember perfectly well.,0,0,,,,,,,,,,0
+2450.0,2453.0,"At the end of the testing session, you go, what went on?",0,0,,,,,,,,,,0
+2453.0,2454.0,"And they say, oh yes.",0,0,,,,,,,,,,0
+2454.0,2456.0,"Well, when I got one signal I got a horrible boat horn.",0,0,,,,,,,,,,0
+2456.0,2458.0,"And when I heard the other signal, I got nothing.",0,0,,,,,,,,,,0
+2458.0,2459.0,It's easy.,0,0,,,,,,,,,,0
+2459.0,2461.0,You do that for half an hour.,0,0,,,,,,,,,,0
+2461.0,2464.0,"You get one visual signal that means boat horn coming up, one",0,0,,,,,,,,,,0
+2464.0,2466.0,"visual signal, nothing coming up.",0,0,,,,,,,,,,0
+2466.0,2468.0,"If you have patients who have amygdala lesions, that",0,0,,,,,,,,,,0
+2468.0,2471.0,"galvanic skin response doesn't happen, even though they tell",0,0,,,,,,,,,,0
+2471.0,2473.0,you perfectly well afterwards what happened.,0,0,,,,,,,,,,0
+2473.0,2476.0,So they know just like everybody else that they got a,0,0,,,,,,,,,,0
+2476.0,2479.0,certain signal that went with a noxious boat horn.,0,0,,,,,,,,,,0
+2479.0,2483.0,But their body is not learning that association.,0,0,,,,,,,,,,0
+2483.0,2487.0,"If a patient has hippocampal damage, their body learns that",0,0,,,,,,,,,,0
+2487.0,2489.0,"association, but they don't remember it afterwards",0,0,,,,,,,,,,0
+2489.0,2491.0,consciously.,0,0,,,,,,,,,,0
+2491.0,2493.0,"So you can separate out two kinds of learning, a",0,0,,,,,,,,,,0
+2493.0,2498.0,"hippocampal-dependent learning of the facts of the session,",0,0,,,,,,,,,,0
+2498.0,2500.0,"and an amygdala-dependent learning, which is a bodily",0,0,,,,,,,,,,0
+2500.0,2503.0,response to learning that something is dangerous and,0,0,,,,,,,,,,0
+2503.0,2506.0,unpleasant.,0,0,,,,,,,,,,0
+2506.0,2509.0,"Now, we often learn things like the visual cliff without",0,0,,,,,,,,,,0
+2509.0,2512.0,"having to have a boat horn and practice, right?",0,0,,,,,,,,,,0
+2512.0,2514.0,"If somebody tells you that something is dangerous, or you",0,0,,,,,,,,,,0
+2514.0,2517.0,"figure out that something is dangerous, you don't have to",0,0,,,,,,,,,,0
+2517.0,2520.0,go through a terrible experience to pretty much,0,0,,,,,,,,,,0
+2520.0,2522.0,decide you're not going to do it.,0,0,,,,,,,,,,0
+2522.0,2528.0,So here's an experiment that was aimed at showing you that.,0,0,,,,,,,,,,0
+2528.0,2531.0,What people were shown-- there's a funny human subjects,0,0,,,,,,,,,,0
+2531.0,2532.0,wrinkle to this I'll just tell you.,0,0,,,,,,,,,,0
+2532.0,2534.0,"This occurred at Yale, where they had a",0,0,,,,,,,,,,0
+2534.0,2535.0,blue square came on.,0,0,,,,,,,,,,0
+2535.0,2536.0,That means safe.,0,0,,,,,,,,,,0
+2536.0,2537.0,You can just relax.,0,0,,,,,,,,,,0
+2537.0,2539.0,Nothing bad's going to happen.,0,0,,,,,,,,,,0
+2539.0,2541.0,"But when the yellow square comes on, get ready.",0,0,,,,,,,,,,0
+2541.0,2545.0,You might get a somewhat unpleasant shock.,0,0,,,,,,,,,,0
+2545.0,2549.0,But they never give them a shock.,0,0,,,,,,,,,,0
+2549.0,2551.0,So you're not learning that way.,0,0,,,,,,,,,,0
+2551.0,2553.0,You just factually learn that something is safe and,0,0,,,,,,,,,,0
+2553.0,2555.0,something is dangerous.,0,0,,,,,,,,,,0
+2555.0,2558.0,"And here is the amygdala response to the scary one, to",0,0,,,,,,,,,,0
+2558.0,2561.0,"a neutral situation, and to the one where you",0,0,,,,,,,,,,0
+2561.0,2563.0,"know, ah, I'm safe.",0,0,,,,,,,,,,0
+2563.0,2565.0,So you never got the shock.,0,0,,,,,,,,,,0
+2565.0,2567.0,You never got the shock.,0,0,,,,,,,,,,0
+2567.0,2568.0,You were just told about the shock.,0,0,,,,,,,,,,0
+2568.0,2570.0,"You didn't have to get it, but you're human.",0,0,,,,,,,,,,0
+2570.0,2571.0,You can figure this out.,0,0,,,,,,,,,,0
+2571.0,2574.0,"And your amygdala is going, you know, I can just figure",0,0,,,,,,,,,,0
+2574.0,2575.0,out that's dangerous.,0,0,,,,,,,,,,0
+2575.0,2577.0,That's baseline.,0,0,,,,,,,,,,0
+2577.0,2583.0,"And that's the absence of danger, positive safety.",0,0,,,,,,,,,,0
+2583.0,2587.0,"The Yale IRB, hilariously I think, said, oh, but you're",0,0,,,,,,,,,,0
+2587.0,2590.0,"deceiving the people, because you tell them they might get a",0,0,,,,,,,,,,0
+2590.0,2591.0,shock and they never got a shock.,0,0,,,,,,,,,,0
+2591.0,2593.0,So you have to give them one shock at the end of the,0,0,,,,,,,,,,0
+2593.0,2595.0,experiment.,0,0,,,,,,,,,,0
+2595.0,2597.0,"So dutifully, the experimenters gave them one",0,0,,,,,,,,,,0
+2597.0,2600.0,shock after the experiment was over so they were honest.,0,0,,,,,,,,,,0
+2600.0,2602.0,"Because during the experiment, as they measured the brain",0,0,,,,,,,,,,0
+2602.0,2606.0,activation in the amygdala responding to the threat of,0,0,,,,,,,,,,0
+2606.0,2609.0,pain without any pain being associated--,0,0,,,,,,,,,,0
+2609.0,2609.0,we're smart.,0,0,,,,,,,,,,0
+2609.0,2611.0,We can learn something is dangerous just by thinking it,0,0,,,,,,,,,,0
+2611.0,2614.0,"through, and it engages the same part of the brain that",0,0,,,,,,,,,,0
+2614.0,2618.0,learns by actual painful experience.,0,0,,,,,,,,,,0
+2618.0,2620.0,Now how about memory?,0,0,,,,,,,,,,0
+2620.0,2623.0,So here's the way this study was done.,0,0,,,,,,,,,,0
+2623.0,2625.0,People viewed a slide story with an,0,0,,,,,,,,,,0
+2625.0,2626.0,emotional middle section.,0,0,,,,,,,,,,0
+2626.0,2629.0,"So an example would be this, parents are home having",0,0,,,,,,,,,,0
+2629.0,2632.0,breakfast with a kid.,0,0,,,,,,,,,,0
+2632.0,2633.0,Parents go to work.,0,0,,,,,,,,,,0
+2633.0,2637.0,"Kid walks to school, kind of tragically, but these are all",0,0,,,,,,,,,,0
+2637.0,2638.0,"slides, again, nobody was injured,",0,0,,,,,,,,,,0
+2638.0,2640.0,child is hit by a car.,0,0,,,,,,,,,,0
+2640.0,2642.0,Something high arousing happens in the,0,0,,,,,,,,,,0
+2642.0,2643.0,middle of the story.,0,0,,,,,,,,,,0
+2643.0,2644.0,Everybody runs to the hospital.,0,0,,,,,,,,,,0
+2644.0,2646.0,The kid is OK.,0,0,,,,,,,,,,0
+2646.0,2649.0,"When people ask a week later or something like that, a week",0,0,,,,,,,,,,0
+2649.0,2652.0,"later, tell me about the stories I told you last week.",0,0,,,,,,,,,,0
+2652.0,2654.0,There's a number of stories.,0,0,,,,,,,,,,0
+2654.0,2657.0,People have best memory for the part where something,0,0,,,,,,,,,,0
+2657.0,2659.0,"highly arousing happened, like the child was hit by a car.",0,0,,,,,,,,,,0
+2659.0,2661.0,"That makes sense, right?",0,0,,,,,,,,,,0
+2661.0,2662.0,"Kid having breakfast, huh.",0,0,,,,,,,,,,0
+2662.0,2664.0,"Kid OK, huh.",0,0,,,,,,,,,,0
+2664.0,2666.0,"Car accident with a kid, you're aroused and you",0,0,,,,,,,,,,0
+2666.0,2667.0,remember that better.,0,0,,,,,,,,,,0
+2667.0,2670.0,Emotion is amplifying memory.,0,0,,,,,,,,,,0
+2670.0,2674.0,The patients with the amygdala lesions don't have that memory,0,0,,,,,,,,,,0
+2674.0,2676.0,bump based on emotion.,0,0,,,,,,,,,,0
+2676.0,2679.0,The emotion is not enhancing their memory.,0,0,,,,,,,,,,0
+2679.0,2681.0,And you can imagine that there's a pretty good reason,0,0,,,,,,,,,,0
+2681.0,2683.0,"for emotions to enhance memory, right?",0,0,,,,,,,,,,0
+2683.0,2688.0,"If something is fearful, delightful, horribly",0,0,,,,,,,,,,0
+2688.0,2691.0,"disgusting, those are all good reasons to remember.",0,0,,,,,,,,,,0
+2691.0,2693.0,"Let's do that again, if it's great.",0,0,,,,,,,,,,0
+2693.0,2696.0,"Let's avoid that, if it's terrible.",0,0,,,,,,,,,,0
+2696.0,2699.0,It's a good idea for emotions to drive memory formation.,13,10,76.92307692307693,0.5821720984301393,0.2752031734753868,0.0,0.5,0.5,0.9,0.1,0.0,1
+2699.0,2702.0,"And in your brain and mine, it appears the amygdala has this",12,8,66.66666666666666,0.7049762474291472,0.3176449348366184,0.125,0.0,0.875,0.875,0.125,0.0,1
+2702.0,2709.0,role of transforming emotions into memories.,20,18,90.0,0.5287616348000014,0.3433383259410124,0.0,0.8888888888888888,0.1111111111111111,0.6666666666666666,0.3333333333333333,0.0,1
+2709.0,2713.0,Now we also talked about six facial expressions.,0,0,,,,,,,,,,0
+2713.0,2714.0,And I showed you this before.,1,1,100.0,0.643156613909724,0.2247168461821738,0.0,0.0,1.0,1.0,0.0,0.0,0
+2714.0,2718.0,The same patients have trouble in recognizing fearful facial,18,18,100.0,0.521224565500797,0.5801235450404971,0.0,1.0,0.0,0.0,0.7222222222222222,0.2777777777777778,0
+2718.0,2718.0,expressions.,0,0,,,,,,,,,,0
+2718.0,2723.0,"So the amygdala in so many different ways, learning,",25,25,100.0,0.5212590997591375,0.5750910188463656,0.0,1.0,0.0,0.0,1.0,0.0,0
+2723.0,2727.0,"memory, perception of faces, seems to play this",20,20,100.0,0.5212755662071638,0.5742517604864816,0.0,1.0,0.0,0.0,1.0,0.0,0
+2727.0,2732.0,huge role in fear.,15,15,100.0,0.521244792711636,0.5741053115847351,0.0,1.0,0.0,0.0,1.0,0.0,0
+2732.0,2735.0,"And kind of interesting way, because you might have the",0,0,,,,,,,,,,0
+2735.0,2736.0,intuition--,0,0,,,,,,,,,,0
+2736.0,2740.0,and a lot of this came from Freud--,0,0,,,,,,,,,,0
+2740.0,2742.0,that a lot of emotions are happening kind of under our,0,0,,,,,,,,,,0
+2742.0,2744.0,conscious awareness.,0,0,,,,,,,,,,0
+2744.0,2747.0,"We almost discover them after, like why am I angry with this",0,0,,,,,,,,,,0
+2747.0,2748.0,"person, or why am I so happy?",0,0,,,,,,,,,,0
+2748.0,2750.0,"We have to think it through, almost.",0,0,,,,,,,,,,0
+2750.0,2753.0,"If you show subliminal fearful faces versus happy faces,",0,0,,,,,,,,,,0
+2753.0,2758.0,subliminally presented so people can't tell you what the,0,0,,,,,,,,,,0
+2758.0,2762.0,"facial expression was, still they turn on the amygdala.",0,0,,,,,,,,,,0
+2762.0,2765.0,So unconscious perception of a fearful,0,0,,,,,,,,,,0
+2765.0,2766.0,face engages the amygdala.,0,0,,,,,,,,,,0
+2766.0,2769.0,You don't have to go through consciousness.,0,0,,,,,,,,,,0
+2769.0,2770.0,Cortical blindness.,0,0,,,,,,,,,,0
+2770.0,2772.0,"We talked about that earlier in the course, where you're",0,0,,,,,,,,,,0
+2772.0,2774.0,blind in one visual field.,0,0,,,,,,,,,,0
+2774.0,2777.0,"And yet individual patients, a couple of them with cortical",0,0,,,,,,,,,,0
+2777.0,2780.0,"blindness, if they were shown a fearful stimulus in the",13,13,100.0,0.5261872653107011,0.5672368630867617,0.0,1.0,0.0,0.0,0.9230769230769231,0.07692307692307693,0
+2780.0,2783.0,"cortically blind field, still turn on, in the cortically",5,5,100.0,0.5213067544786325,0.5640081170815835,0.0,1.0,0.0,0.0,1.0,0.0,0
+2783.0,2787.0,"blind field, the amygdala for a fearful face versus a happy",0,0,,,,,,,,,,0
+2787.0,2792.0,"face, which indicates that a non-conscious, subcortical",0,0,,,,,,,,,,0
+2792.0,2796.0,pathway that doesn't intersect with conscious thought or,0,0,,,,,,,,,,0
+2796.0,2800.0,"cortex, is sending information from your eyes to your",0,0,,,,,,,,,,0
+2800.0,2803.0,"amygdala, a different pathway.",0,0,,,,,,,,,,0
+2803.0,2807.0,And people have speculated that maybe again because fear,0,0,,,,,,,,,,0
+2807.0,2810.0,"is survival and danger, we might have a super-highway of",0,0,,,,,,,,,,0
+2810.0,2813.0,information that sends dangerous information,0,0,,,,,,,,,,0
+2813.0,2814.0,immediately to our amygdala.,0,0,,,,,,,,,,0
+2814.0,2817.0,"It doesn't wait for you to think a lot, so to speak, in",0,0,,,,,,,,,,0
+2817.0,2818.0,your cortex.,0,0,,,,,,,,,,0
+2818.0,2819.0,Boom.,0,0,,,,,,,,,,0
+2819.0,2822.0,"Danger, danger, danger, even before you process the rest of",0,0,,,,,,,,,,0
+2822.0,2824.0,the situation.,3,3,100.0,0.4469441947647941,0.40089418076086597,0.0,1.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0
+2824.0,2827.0,So we talked about fear and the threat in the amygdala.,15,15,100.0,0.4429469805758316,0.44410185078699566,0.0,1.0,0.0,0.0,1.0,0.0,0
+2827.0,2830.0,I'll just say a word about disgust.,15,15,100.0,0.44161548356407837,0.45072338302043513,0.0,1.0,0.0,0.0,1.0,0.0,0
+2830.0,2833.0,People think there's many reasons things we can be,15,15,100.0,0.4415373778556911,0.45174345726110404,0.0,1.0,0.0,0.0,1.0,0.0,0
+2833.0,2836.0,"disgusted at or about, but that maybe in terms of",15,15,100.0,0.441582308910922,0.4517202108025136,0.0,1.0,0.0,0.0,1.0,0.0,0
+2836.0,2838.0,"evolution, it might have been a pretty good signal for",10,10,100.0,0.4416734433739909,0.45179688501250637,0.0,1.0,0.0,0.0,1.0,0.0,0
+2838.0,2842.0,"contaminated food, food that makes you sick, things to",20,20,100.0,0.44160122418088477,0.4520122020476539,0.0,1.0,0.0,0.0,1.0,0.0,0
+2842.0,2844.0,avoid that make you sick.,10,10,100.0,0.4414087222499477,0.45188982789952037,0.0,1.0,0.0,0.0,1.0,0.0,0
+2844.0,2847.0,And it turns out another part of the brain called the insula,15,15,100.0,0.44146271158751677,0.4518003590386405,0.0,1.0,0.0,0.0,1.0,0.0,0
+2847.0,2850.0,is pretty important for that.,12,12,100.0,0.4581577493025944,0.38658861493532126,0.0,1.0,0.0,0.16666666666666666,0.8333333333333334,0.0,2
+2850.0,2852.0,So here's the amygdala left and right.,9,2,22.22222222222222,0.5630582148162075,0.026636038212434952,0.0,1.0,0.0,1.0,0.0,0.0,2
+2852.0,2853.0,"Here's the insula that you have, left and",3,1,33.33333333333333,0.5645276965048639,0.05520061910427443,0.0,1.0,0.0,1.0,0.0,0.0,2
+2853.0,2856.0,"right, outlined in purple.",11,2,18.181818181818183,0.5630582148162075,0.026636038212434952,0.0,1.0,0.0,1.0,0.0,0.0,3
+2856.0,2860.0,"And again, just like with the amygdala, patients with",0,0,,,,,,,,,,0
+2860.0,2863.0,lesions of the insula don't recognize facial expressions.,0,0,,,,,,,,,,0
+2863.0,2866.0,"And imaging wise, if you see a disgusted face, that turns on",0,0,,,,,,,,,,0
+2866.0,2868.0,that part of the brain as well.,0,0,,,,,,,,,,0
+2868.0,2872.0,So those are the best understood brain pieces of,0,0,,,,,,,,,,0
+2872.0,2873.0,emotion by far.,0,0,,,,,,,,,,0
+2873.0,2876.0,"So now those are patient things, so let me turn for a",0,0,,,,,,,,,,0
+2876.0,2879.0,"moment, lastly to a few imaging studies of typical",0,0,,,,,,,,,,0
+2879.0,2882.0,people and some topics on emotion.,0,0,,,,,,,,,,0
+2882.0,2886.0,So here's some terrible pictures from 9/11.,0,0,,,,,,,,,,0
+2886.0,2888.0,"""The horror of the moment""-- and we always",0,0,,,,,,,,,,0
+2888.0,2889.0,imagine we'll remember--,0,0,,,,,,,,,,0
+2889.0,2890.0,and we've already talked a little bit about this in,0,0,,,,,,,,,,0
+2890.0,2891.0,flashbulb memories--,0,0,,,,,,,,,,0
+2891.0,2894.0,emotionally things correctly for a long time.,0,0,,,,,,,,,,0
+2894.0,2895.0,"""'The horrors of that moment,' the King went on, 'I shall",0,0,,,,,,,,,,0
+2895.0,2897.0,"never forget.'"" This is Lewis Carroll,",0,0,,,,,,,,,,0
+2897.0,2898.0,Through the Looking Glass.,0,0,,,,,,,,,,0
+2898.0,2899.0,"""'You will though,' the Queen said, 'if you don't make a",0,0,,,,,,,,,,0
+2899.0,2900.0,"memorandum of it.'""",0,0,,,,,,,,,,0
+2900.0,2902.0,And now you know that Lewis Carroll was talking about the,0,0,,,,,,,,,,0
+2902.0,2903.0,"amygdala, right?",0,0,,,,,,,,,,0
+2903.0,2905.0,"You didn't know that before, but you know that now.",0,0,,,,,,,,,,0
+2905.0,2908.0,"Because if the amygdala isn't there, the emotional intensity",0,0,,,,,,,,,,0
+2908.0,2913.0,doesn't make the memory more permanent or more powerful.,0,0,,,,,,,,,,0
+2913.0,2917.0,So Larry Cahill at UC Irvine did the first brain study on,0,0,,,,,,,,,,0
+2917.0,2917.0,this topic.,0,0,,,,,,,,,,0
+2917.0,2921.0,And what he did is he showed students while they were,0,0,,,,,,,,,,0
+2921.0,2926.0,"getting PET scanning, Positron Emission Tomography, short",0,0,,,,,,,,,,0
+2926.0,2928.0,films that were either powerfully,0,0,,,,,,,,,,0
+2928.0,2931.0,emotional or neutral.,0,0,,,,,,,,,,0
+2931.0,2934.0,And then he brought them back three weeks later.,0,0,,,,,,,,,,0
+2934.0,2936.0,And here's what he found.,0,0,,,,,,,,,,0
+2936.0,2938.0,The more activation there was in the amygdala--,0,0,,,,,,,,,,0
+2938.0,2941.0,each square here is a different person--,0,0,,,,,,,,,,0
+2941.0,2944.0,the more they remembered the emotional stuff.,0,0,,,,,,,,,,0
+2944.0,2946.0,But it didn't matter for neutral things.,0,0,,,,,,,,,,0
+2946.0,2947.0,So the amygdala seems unimportant for neutral,0,0,,,,,,,,,,0
+2947.0,2950.0,"information, but the more it was engaged, the more they",0,0,,,,,,,,,,0
+2950.0,2951.0,remembered emotional information.,0,0,,,,,,,,,,0
+2951.0,2954.0,So this is sort of evidence in the typical human mind of a,0,0,,,,,,,,,,0
+2954.0,2957.0,relationship between the amygdala,0,0,,,,,,,,,,0
+2957.0,2958.0,and emotional memories.,0,0,,,,,,,,,,0
+2958.0,2963.0,So here's an experiment actually that we did at,0,0,,,,,,,,,,0
+2963.0,2965.0,"Stanford, where we showed people stimuli that were",0,0,,,,,,,,,,0
+2965.0,2968.0,"either neutral, somewhat negative-- and I'm going to",0,0,,,,,,,,,,0
+2968.0,2970.0,show you something that's very negative.,0,0,,,,,,,,,,0
+2970.0,2972.0,"If you don't want to look, close your eyes for a moment.",0,0,,,,,,,,,,0
+2972.0,2972.0,Close your eyes.,0,0,,,,,,,,,,0
+2972.0,2973.0,Here we go.,0,0,,,,,,,,,,0
+2973.0,2973.0,Very negative.,0,0,,,,,,,,,,0
+2973.0,2974.0,OK.,0,0,,,,,,,,,,0
+2974.0,2977.0,Sorry.,0,0,,,,,,,,,,0
+2977.0,2979.0,"It turns out if we don't show you something that negative,",0,0,,,,,,,,,,0
+2979.0,2981.0,it's hard to get your brain pumped up.,0,0,,,,,,,,,,0
+2981.0,2983.0,"It doesn't have to be that sad, but it has",0,0,,,,,,,,,,0
+2983.0,2985.0,to be pretty intense.,0,0,,,,,,,,,,0
+2985.0,2986.0,So we show you things like this.,0,0,,,,,,,,,,0
+2986.0,2991.0,And we record your brain response for each of those.,0,0,,,,,,,,,,0
+2991.0,2992.0,And here's what we do.,0,0,,,,,,,,,,0
+2992.0,2994.0,We ask you to tell us how bad is this?,0,0,,,,,,,,,,0
+2994.0,2999.0,So the baby picture was bad for most people.,0,0,,,,,,,,,,0
+2999.0,3002.0,"We wait three weeks, pretty long time, and then we test",0,0,,,,,,,,,,0
+3002.0,3005.0,your memory for the scenes from before.,0,0,,,,,,,,,,0
+3005.0,3008.0,"We test your memory three weeks later, pretty long time.",0,0,,,,,,,,,,0
+3008.0,3009.0,And here's what we see.,0,0,,,,,,,,,,0
+3009.0,3010.0,Two things.,0,0,,,,,,,,,,0
+3010.0,3014.0,"In the left amygdala in this study, here's what you rated",0,0,,,,,,,,,,0
+3014.0,3018.0,"as terrible, pretty bad, somewhat bad, and neutral.",0,0,,,,,,,,,,0
+3018.0,3023.0,So the amygdala is responding to your subjective sense of,0,0,,,,,,,,,,0
+3023.0,3024.0,terribleness.,0,0,,,,,,,,,,0
+3024.0,3027.0,"Now, we were really looking at arousal and negativity.",0,0,,,,,,,,,,0
+3027.0,3030.0,We didn't look at positive ones.,0,0,,,,,,,,,,0
+3030.0,3031.0,I can tell you in other studies--,0,0,,,,,,,,,,0
+3031.0,3033.0,and here's a trick in research.,0,0,,,,,,,,,,0
+3033.0,3034.0,I'm going to tell you now--,0,0,,,,,,,,,,0
+3034.0,3036.0,"I only have a couple more slides, but I'm going to tell",0,0,,,,,,,,,,0
+3036.0,3038.0,"you a little bit about insider things on imaging, just so you",0,0,,,,,,,,,,0
+3038.0,3041.0,understand imaging as as human and fallible a form of,0,0,,,,,,,,,,0
+3041.0,3049.0,"research as anything, which you might suspect anyway.",1,0,0.0,,,,,,,,,0
+3049.0,3051.0,So we show these things.,1,0,0.0,,,,,,,,,0
+3051.0,3054.0,And we got these responses.,0,0,,,,,,,,,,0
+3054.0,3056.0,So that's going with your subjective sense of,0,0,,,,,,,,,,0
+3056.0,3058.0,how bad films are.,0,0,,,,,,,,,,0
+3058.0,3061.0,"And then we tested people's memory, what we also found was",2,2,100.0,0.6491681334242024,0.18026943606925278,0.0,0.0,1.0,1.0,0.0,0.0,0
+3061.0,3063.0,that memory was best when we got the,0,0,,,,,,,,,,0
+3063.0,3064.0,biggest amygdala response.,0,0,,,,,,,,,,0
+3064.0,3066.0,So that's just like you heard before.,0,0,,,,,,,,,,0
+3066.0,3071.0,So that all seemed find and lined up with a prior result.,0,0,,,,,,,,,,0
+3071.0,3073.0,But here was the slight surprise in the thing that,0,0,,,,,,,,,,0
+3073.0,3077.0,followed and that still gets cited fairly often.,0,0,,,,,,,,,,0
+3077.0,3078.0,It's the research that I've been affiliated with that,0,0,,,,,,,,,,0
+3078.0,3082.0,still gets cited most often in newspapers and magazines.,0,0,,,,,,,,,,0
+3082.0,3084.0,"Anyway, so this was a study that you saw before.",0,0,,,,,,,,,,0
+3084.0,3086.0,And the thing I didn't emphasize to you was that this,0,0,,,,,,,,,,0
+3086.0,3088.0,"was in the right amygdala, in the right hemisphere.",0,0,,,,,,,,,,0
+3088.0,3089.0,It doesn't really matter.,0,0,,,,,,,,,,0
+3089.0,3091.0,It just happened to be there.,0,0,,,,,,,,,,0
+3091.0,3094.0,Our study at Stanford was in the left hemisphere.,0,0,,,,,,,,,,0
+3094.0,3097.0,This is where we were getting the emotion memory responses.,0,0,,,,,,,,,,0
+3097.0,3101.0,And so we were very deep scientists.,0,0,,,,,,,,,,0
+3101.0,3103.0,"And we said, what could be going on?",0,0,,,,,,,,,,0
+3103.0,3106.0,Why is Larry Cahill at UC Irvine getting,0,0,,,,,,,,,,0
+3106.0,3108.0,it in the left amygdala?,0,0,,,,,,,,,,0
+3108.0,3110.0,"The more active it is, the more you would remember",0,0,,,,,,,,,,0
+3110.0,3111.0,emotional information.,0,0,,,,,,,,,,0
+3111.0,3114.0,And why is he getting it in the right amygdala and we're,0,0,,,,,,,,,,0
+3114.0,3116.0,getting it in the left?,0,0,,,,,,,,,,0
+3116.0,3119.0,So we took a piece of paper and we wrote down the,0,0,,,,,,,,,,0
+3119.0,3120.0,different things that people had found.,0,0,,,,,,,,,,0
+3120.0,3121.0,Oh.,0,0,,,,,,,,,,0
+3121.0,3122.0,The story I was going to tell you is about,0,0,,,,,,,,,,0
+3122.0,3123.0,Stephan Hamann's study.,0,0,,,,,,,,,,0
+3123.0,3126.0,"So Stephan Hamann at Emory did a study where he said, OK.",0,0,,,,,,,,,,0
+3126.0,3128.0,"All this amygdala response to negative things, does it also",0,0,,,,,,,,,,0
+3128.0,3131.0,respond to positive things?,0,0,,,,,,,,,,0
+3131.0,3132.0,That's a good question.,0,0,,,,,,,,,,0
+3132.0,3134.0,And the answer is yes.,0,0,,,,,,,,,,0
+3134.0,3137.0,But it turns out in many experiments it doesn't look,0,0,,,,,,,,,,0
+3137.0,3139.0,"that way, because you saw, for those of you who looked at",0,0,,,,,,,,,,0
+3139.0,3142.0,"that horrible-looking baby picture, what would be an",0,0,,,,,,,,,,0
+3142.0,3147.0,equal positive powerful picture?,0,0,,,,,,,,,,0
+3147.0,3147.0,Let's try this one.,0,0,,,,,,,,,,0
+3147.0,3150.0,Everybody agrees it's cute when there's little children,0,0,,,,,,,,,,0
+3150.0,3152.0,around a birthday cake.,0,0,,,,,,,,,,0
+3152.0,3155.0,"Smile, she smiles.",0,0,,,,,,,,,,0
+3155.0,3158.0,"Powerful, unless it's your kid, maybe.",14,10,71.42857142857143,0.5217575441200811,0.3530679153471461,0.0,0.9,0.1,0.8,0.0,0.2,2
+3158.0,3160.0,Powerful image.,10,8,80.0,0.537167839762881,0.2708543279988378,0.0,0.875,0.125,0.875,0.125,0.0,1
+3160.0,3162.0,Powerful as the face of the infant?,10,2,20.0,0.5403256752456725,0.2553988393006766,0.0,1.0,0.0,1.0,0.0,0.0,1
+3162.0,3162.0,No.,0,0,,,,,,,,,,0
+3162.0,3164.0,So it's a really interesting thing.,10,9,90.0,0.5174994216164273,0.28056692202835787,0.0,1.0,0.0,1.0,0.0,0.0,1
+3164.0,3169.0,It's very hard to get positive stimuli that are as potent as,25,17,68.0,0.5154390196246741,0.31316352008178355,0.0,1.0,0.0,0.7058823529411765,0.23529411764705882,0.058823529411764705,2
+3169.0,3170.0,negative stimuli.,5,3,60.0,0.5522208693603495,0.16963008920452402,0.0,1.0,0.0,1.0,0.0,0.0,2
+3170.0,3172.0,You can get a million negative stimuli from the internet and,9,4,44.44444444444444,0.5701035479426086,0.2929990223245384,0.0,0.75,0.25,0.75,0.25,0.0,2
+3172.0,3175.0,it's very hard to get very positive ones.,11,7,63.63636363636363,0.5746861929702093,0.18600513239079444,0.0,0.5714285714285714,0.42857142857142855,1.0,0.0,0.0,1
+3175.0,3177.0,"Having said that, we said, let's just think about the",0,0,,,,,,,,,,0
+3177.0,3178.0,negative ones for the moment.,0,0,,,,,,,,,,0
+3178.0,3182.0,"So our studies were fMRI, PET, PET.",0,0,,,,,,,,,,0
+3182.0,3184.0,Ours were all with women.,0,0,,,,,,,,,,0
+3184.0,3185.0,And these were all with men.,0,0,,,,,,,,,,0
+3185.0,3187.0,"And you could go, well, why did that happen?",0,0,,,,,,,,,,0
+3187.0,3189.0,"It's good that it's half women and half men, because these",0,0,,,,,,,,,,0
+3189.0,3192.0,were Positron Emission Tomography.,0,0,,,,,,,,,,0
+3192.0,3195.0,That involves injecting radioactive stuff into people,0,0,,,,,,,,,,0
+3195.0,3196.0,to do that kind of imaging.,0,0,,,,,,,,,,0
+3196.0,3200.0,"And many IRBs say, well, let's not have women do it, because",0,0,,,,,,,,,,0
+3200.0,3202.0,they could be unknowingly pregnant.,0,0,,,,,,,,,,0
+3202.0,3203.0,They could be.,0,0,,,,,,,,,,0
+3203.0,3205.0,And we shouldn't be giving radioactive stuff just for an,0,0,,,,,,,,,,0
+3205.0,3207.0,experiment.,0,0,,,,,,,,,,0
+3207.0,3209.0,"You could have debates about that, but that's the thought.",0,0,,,,,,,,,,0
+3209.0,3211.0,Why not let the men get their radioactive stuff?,0,0,,,,,,,,,,0
+3211.0,3214.0,We don't really need them.,0,0,,,,,,,,,,0
+3214.0,3216.0,"Then so when we did this study, we said, well, these",0,0,,,,,,,,,,0
+3216.0,3217.0,were all with men.,0,0,,,,,,,,,,0
+3217.0,3219.0,It seems in fairness we should do it with women too.,0,0,,,,,,,,,,0
+3219.0,3221.0,"We just thought that seemed fair, kind of.",0,0,,,,,,,,,,0
+3221.0,3224.0,We didn't have any big thought about that.,0,0,,,,,,,,,,0
+3224.0,3226.0,"And again, we were getting left amygdala and they were",0,0,,,,,,,,,,0
+3226.0,3228.0,getting right amygdala.,0,0,,,,,,,,,,0
+3228.0,3230.0,"Pictures or films, different.",0,0,,,,,,,,,,0
+3230.0,3232.0,"And this caught our eye, that we had done",0,0,,,,,,,,,,0
+3232.0,3233.0,studies with women.,0,0,,,,,,,,,,0
+3233.0,3234.0,We were getting left amygdala.,0,0,,,,,,,,,,0
+3234.0,3236.0,"They did it with men, with right amygdala.",0,0,,,,,,,,,,0
+3236.0,3238.0,"So deep scientists that we were, Larry Cahill said, I'll",0,0,,,,,,,,,,0
+3238.0,3240.0,test men and women.,0,0,,,,,,,,,,0
+3240.0,3241.0,"And we said, we'll test men and women.",0,0,,,,,,,,,,0
+3241.0,3242.0,And here's what we found.,0,0,,,,,,,,,,0
+3242.0,3245.0,"And these are averages, but one critical thing that we",0,0,,,,,,,,,,0
+3245.0,3248.0,discovered-- we didn't know this-- is that to the extent--,0,0,,,,,,,,,,0
+3248.0,3252.0,"and these are averages, of course these are averages--",0,0,,,,,,,,,,0
+3252.0,3255.0,"that you compare men and women, on average women have",0,0,,,,,,,,,,0
+3255.0,3259.0,"better memory for emotional life events, faster production",0,0,,,,,,,,,,0
+3259.0,3262.0,"of autobiographical memories to cues, more accurate in",0,0,,,,,,,,,,0
+3262.0,3262.0,dating memories.,0,0,,,,,,,,,,0
+3262.0,3265.0,"So these dating studies are pretty useful, because you",0,0,,,,,,,,,,0
+3265.0,3267.0,never know how accurate a person is when they have a,0,0,,,,,,,,,,0
+3267.0,3268.0,memory for something.,0,0,,,,,,,,,,0
+3268.0,3271.0,What they do in the dating studies is they have people,0,0,,,,,,,,,,0
+3271.0,3273.0,"who are dating keep diaries, for",0,0,,,,,,,,,,0
+3273.0,3275.0,"example, in the fall semester.",0,0,,,,,,,,,,0
+3275.0,3276.0,And presumably those are reasonably accurate.,0,0,,,,,,,,,,0
+3276.0,3279.0,They're filling them in every day.,0,0,,,,,,,,,,0
+3279.0,3282.0,And then things happen over the holidays and some people,4,2,50.0,0.48872412198830556,0.505527711650726,0.0,1.0,0.0,0.5,0.0,0.5,1
+3282.0,3283.0,remain dating and some don't.,4,4,100.0,0.4769180939455472,0.19777750011832593,0.0,1.0,0.0,1.0,0.0,0.0,1
+3283.0,3285.0,"So you go back to them in March, and you go, in your",9,5,55.55555555555556,0.5812079292781517,0.33232238451300466,0.0,0.4,0.6,0.6,0.2,0.2,2
+3285.0,3289.0,"fall, when the two of you were going out, tell us about what",19,7,36.84210526315789,0.5261125131987524,0.26308866207044507,0.0,1.0,0.0,1.0,0.0,0.0,2
+3289.0,3290.0,you did in November.,5,3,60.0,0.496901604407773,0.2549504278399986,0.0,1.0,0.0,1.0,0.0,0.0,1
+3290.0,3292.0,And they can say who's more accurate.,10,2,20.0,0.5204477552250676,0.20334959015698234,0.0,1.0,0.0,1.0,0.0,0.0,1
+3292.0,3295.0,"And they have almost a virtual record, because they have the",15,10,66.66666666666666,0.5289760760735847,0.2713935631166264,0.0,0.9,0.1,0.8,0.1,0.1,1
+3295.0,3298.0,responses that the men and women put down that day.,15,8,53.333333333333336,0.5194574467045461,0.2448626809373848,0.0,1.0,0.0,0.875,0.125,0.0,2
+3298.0,3300.0,And on average-- these are averages-- the,8,7,87.5,0.6211588166935877,0.2802574761540498,0.0,0.5714285714285714,0.42857142857142855,0.8571428571428571,0.14285714285714285,0.0,1
+3300.0,3301.0,women were more accurate.,2,1,50.0,0.09556006009888071,0.9490844614219158,1.0,0.0,0.0,0.0,0.0,1.0,0
+3301.0,3302.0,And wives scored higher than husbands on vividness of,2,0,0.0,,,,,,,,,0
+3302.0,3305.0,"memories for first date, last vacation, recent argument.",4,1,25.0,0.5425356785125375,0.056874455064468935,0.0,1.0,0.0,1.0,0.0,0.0,0
+3305.0,3306.0,So these are all averages.,4,3,75.0,0.6056373971642767,0.33110859092098177,0.0,0.0,1.0,0.6666666666666666,0.3333333333333333,0.0,0
+3306.0,3309.0,"There's lots of overlap, but an average is that way.",7,6,85.71428571428571,0.5780248930681721,0.3105287246264454,0.0,0.3333333333333333,0.6666666666666666,0.8333333333333334,0.16666666666666666,0.0,1
+3309.0,3311.0,And so Larry Cahill went and did this thing.,1,0,0.0,,,,,,,,,0
+3311.0,3314.0,"And sure enough, again, as he found before, for men, the",1,0,0.0,,,,,,,,,0
+3314.0,3316.0,"more they turned on the right amygdala, the more certain",0,0,,,,,,,,,,0
+3316.0,3319.0,they were to remember negative films.,0,0,,,,,,,,,,0
+3319.0,3321.0,"And for women, the more they turned on the left amygdala,",0,0,,,,,,,,,,0
+3321.0,3322.0,the more certain they would remember,0,0,,,,,,,,,,0
+3322.0,3327.0,negative films on average.,0,0,,,,,,,,,,0
+3327.0,3331.0,"Now, the thing to know is, on average again, when you have",0,0,,,,,,,,,,0
+3331.0,3334.0,people rate the kinds of pictures we,0,0,,,,,,,,,,0
+3334.0,3337.0,"use, how do you think--",0,0,,,,,,,,,,0
+3337.0,3338.0,here it is.,0,0,,,,,,,,,,0
+3338.0,3340.0,This is one example where your stereotype guesses probably,0,0,,,,,,,,,,0
+3340.0,3342.0,play out for the averages.,0,0,,,,,,,,,,0
+3342.0,3346.0,"Who rates this as more scary, or who says it's more scary,",0,0,,,,,,,,,,0
+3346.0,3348.0,men or women?,0,0,,,,,,,,,,0
+3348.0,3350.0,OK.,0,0,,,,,,,,,,0
+3350.0,3353.0,"So positive or negative, I should say",0,0,,,,,,,,,,0
+3353.0,3354.0,for positive or negative.,0,0,,,,,,,,,,0
+3354.0,3356.0,"Here's the women, not finding this a particularly--",0,0,,,,,,,,,,0
+3356.0,3361.0,"on average, and there's a range of responses--",0,0,,,,,,,,,,0
+3361.0,3362.0,positive picture.,0,0,,,,,,,,,,0
+3362.0,3364.0,"Here's men going, pretty cool.",0,0,,,,,,,,,,0
+3364.0,3366.0,What DVD did that come from?,0,0,,,,,,,,,,0
+3366.0,3370.0,"So people are always asking, what does this really mean?",0,0,,,,,,,,,,0
+3370.0,3374.0,Are men just knowing they have to do this or whatever?,0,0,,,,,,,,,,0
+3374.0,3375.0,Who knows?,0,0,,,,,,,,,,0
+3375.0,3377.0,There's no answer to this about whether it's social,0,0,,,,,,,,,,0
+3377.0,3378.0,things or biology.,0,0,,,,,,,,,,0
+3378.0,3382.0,Certainly social things are a big part of the story.,0,0,,,,,,,,,,0
+3382.0,3384.0,"When we have people rate the pictures in the scanner,",0,0,,,,,,,,,,0
+3384.0,3386.0,here's the women rating here's the worst pictures.,0,0,,,,,,,,,,0
+3386.0,3387.0,And look at the men.,0,0,,,,,,,,,,0
+3387.0,3389.0,They're less willing to rate these pictures as bad.,0,0,,,,,,,,,,0
+3389.0,3392.0,"Again, psychologists who see these data say, well, maybe",0,0,,,,,,,,,,0
+3392.0,3395.0,"the men think they're never supposed to rate them as bad,",0,0,,,,,,,,,,0
+3395.0,3397.0,because we're tough guys and nothing's so bad.,0,0,,,,,,,,,,0
+3397.0,3398.0,"I mean, I don't know.",0,0,,,,,,,,,,0
+3398.0,3399.0,Who knows?,0,0,,,,,,,,,,0
+3399.0,3402.0,But this is the ratings.,0,0,,,,,,,,,,0
+3402.0,3404.0,"Now, if we look at the activation of the men and",0,0,,,,,,,,,,0
+3404.0,3408.0,"women on the left as they rate them, the worse they rate it,",0,0,,,,,,,,,,0
+3408.0,3411.0,"the more intense they find it, the more they turned on their",0,0,,,,,,,,,,0
+3411.0,3411.0,left amygdala.,0,0,,,,,,,,,,0
+3411.0,3415.0,"So at the moment they're rating them, men and women",0,0,,,,,,,,,,0
+3415.0,3417.0,look very similar.,0,0,,,,,,,,,,0
+3417.0,3419.0,"But when we relate it to their memory, two things happen.",0,0,,,,,,,,,,0
+3419.0,3422.0,"First, the women did have superior memory to the men.",0,0,,,,,,,,,,0
+3422.0,3424.0,"These were Stanford undergraduates, probably not",0,0,,,,,,,,,,0
+3424.0,3427.0,that dissimilar on average to the people in this room.,0,0,,,,,,,,,,0
+3427.0,3432.0,"And quite strikingly, as you saw it, activation in the",0,0,,,,,,,,,,0
+3432.0,3434.0,"right hemisphere predicted memory in men, and the left",0,0,,,,,,,,,,0
+3434.0,3437.0,hemisphere for women.,0,0,,,,,,,,,,0
+3437.0,3439.0,So I know there's been a lot of right and left.,0,0,,,,,,,,,,0
+3439.0,3441.0,But here we think was the message.,0,0,,,,,,,,,,0
+3441.0,3444.0,And it's kind of stood the test of time a,0,0,,,,,,,,,,0
+3444.0,3447.0,"little bit, on average.",0,0,,,,,,,,,,0
+3447.0,3450.0,What you see here is the part of the left amygdala turned on,0,0,,,,,,,,,,0
+3450.0,3452.0,for women as they're rating it.,0,0,,,,,,,,,,0
+3452.0,3454.0,"The more intense, the more active.",0,0,,,,,,,,,,0
+3454.0,3456.0,"In relation to whether they form a long term memory, the",0,0,,,,,,,,,,0
+3456.0,3458.0,"more active, the more likely they'll remember it.",0,0,,,,,,,,,,0
+3458.0,3461.0,And kind of the physical overlap of the two.,0,0,,,,,,,,,,0
+3461.0,3465.0,"In men, more active in that amygdala on the left during",0,0,,,,,,,,,,0
+3465.0,3467.0,"the rating, but doesn't seem to be",0,0,,,,,,,,,,0
+3467.0,3470.0,involved in memory formation.,0,0,,,,,,,,,,0
+3470.0,3473.0,"In the hippocampus, again, overlap, overlap, overlap.",0,0,,,,,,,,,,0
+3473.0,3475.0,No apparent overlap in the men.,0,0,,,,,,,,,,0
+3475.0,3478.0,"So what happens literally in the brain, I mean, literally",0,0,,,,,,,,,,0
+3478.0,3480.0,"as far as we can measure it, in women on average there was",0,0,,,,,,,,,,0
+3480.0,3483.0,more overlap between the parts of the brain engaged as you,0,0,,,,,,,,,,0
+3483.0,3486.0,evaluate something and the parts of the brain that make,0,0,,,,,,,,,,0
+3486.0,3488.0,the memory of that.,0,0,,,,,,,,,,0
+3488.0,3491.0,"And in men, on average it was as if, here's my emotional",0,0,,,,,,,,,,0
+3491.0,3494.0,"rating on the right, and here's what I'm going to",0,0,,,,,,,,,,0
+3494.0,3496.0,remember on the left.,0,0,,,,,,,,,,0
+3496.0,3498.0,Kind of a separation of those processes in,0,0,,,,,,,,,,0
+3498.0,3500.0,the most simple sense.,0,0,,,,,,,,,,0
+3500.0,3503.0,Now here's a huge question.,0,0,,,,,,,,,,0
+3503.0,3506.0,Does this brain imaging study tell us anything about whether,0,0,,,,,,,,,,0
+3506.0,3510.0,this is in the genes of boys and girls as they're born or a,0,0,,,,,,,,,,0
+3510.0,3515.0,consequence of socialization or both?,0,0,,,,,,,,,,0
+3515.0,3518.0,It's incredibly intuitive for people to think that if you,0,0,,,,,,,,,,0
+3518.0,3522.0,see it in the brain it's hardwired and genetic or,0,0,,,,,,,,,,0
+3522.0,3525.0,hormonal or something.,12,10,83.33333333333334,0.5992266902836066,0.2540123922150657,0.0,0.4,0.6,0.9,0.1,0.0,3
+3525.0,3527.0,Brain imaging data never tells you that.,10,7,70.0,0.486619188703076,0.3417608254635144,0.0,1.0,0.0,0.7142857142857143,0.2857142857142857,0.0,1
+3527.0,3528.0,It never tells you that.,5,0,0.0,,,,,,,,,1
+3528.0,3531.0,"It just tells you by this age, this is what's going on.",15,3,20.0,0.49463047843341773,0.11556617486023728,0.0,1.0,0.0,1.0,0.0,0.0,1
+3531.0,3534.0,And you don't have to know much psychology to know that,15,4,26.666666666666668,0.5192650450766865,0.26002586823624174,0.0,1.0,0.0,0.75,0.25,0.0,1
+3534.0,3538.0,"we're all hugely influenced to varying degrees, but we're all",20,5,25.0,0.4981761985505052,0.22430885227890932,0.0,1.0,0.0,1.0,0.0,0.0,1
+3538.0,3541.0,hugely influenced by social influences on what it is to be,15,8,53.333333333333336,0.5051729075822025,0.14508711173986483,0.0,1.0,0.0,1.0,0.0,0.0,1
+3541.0,3544.0,"a male or a female in our families, in our cultures, in",15,5,33.33333333333333,0.5139730500938,0.060322737191703425,0.0,1.0,0.0,1.0,0.0,0.0,1
+3544.0,3546.0,our societies.,10,2,20.0,0.4997288697197864,0.1456389714304868,0.0,1.0,0.0,1.0,0.0,0.0,1
+3546.0,3549.0,"Whether something's in your genes or in your culture, it",15,3,20.0,0.5701605567999556,0.2455203205110472,0.0,1.0,0.0,1.0,0.0,0.0,1
+3549.0,3551.0,shows up in your brain.,10,1,10.0,0.4853452120334207,0.07868080809985062,0.0,1.0,0.0,1.0,0.0,0.0,1
+3551.0,3553.0,And we can't tell those two things apart.,10,4,40.0,0.5194535280996747,0.23201488478046045,0.0,1.0,0.0,1.0,0.0,0.0,1
+3553.0,3555.0,Is this anything to do with how we're born?,10,3,30.0,0.4924650171814129,0.1554001915958385,0.0,1.0,0.0,1.0,0.0,0.0,1
+3555.0,3560.0,Is this anything to do with how Hollywood pitches movies,25,10,40.0,0.5713828396182953,0.1808426006936614,0.0,0.5,0.5,1.0,0.0,0.0,1
+3560.0,3567.0,"that are about video game battles versus chick flicks,",33,9,27.27272727272727,0.5502170507532778,0.20029851013540714,0.0,0.6666666666666666,0.3333333333333333,0.8888888888888888,0.1111111111111111,0.0,2
+3567.0,3568.0,how they're pitching that and trying to tell us we're,2,2,100.0,0.5781133873707702,0.2705397972955034,0.0,0.5,0.5,1.0,0.0,0.0,1
+3568.0,3570.0,supposed to like something?,0,0,,,,,,,,,,0
+3570.0,3571.0,Who knows?,0,0,,,,,,,,,,0
+3571.0,3607.011476951218,We can't tell if it's social or genetic at all.,0,0,,,,,,,,,,0

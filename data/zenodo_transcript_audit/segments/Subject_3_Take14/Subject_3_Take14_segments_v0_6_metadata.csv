@@ -1,0 +1,19 @@
+﻿key,value
+script_version,v0.6
+language,de
+input_event_rows,1406
+initial_segments,16
+final_segments,15
+segments_merged_away,1
+min_words,6
+max_words,25
+max_duration_sec,8.0
+pause_break_sec,0.7
+hard_pause_break_sec,1.2
+short_segment_words,10
+weak_pair_max_words,30
+max_merged_words,40
+max_merged_duration_sec,14.0
+max_merge_boundary_pause_sec,0.9
+max_merge_passes,4
+pause_preservation_rule,all valid pauses preserved as boundary or internal intervals

@@ -1,0 +1,68 @@
+{
+
+"onset": {
+  	"Description": "Onset of the event in seconds",
+	"Units": "s",
+        "HED": "(Label/Onset, Time-value/# s)"
+    	},
+
+"duration": {
+  	"Description": "Duration of the event in seconds",
+	"Units": "s",
+        "HED": "(Label/Duration, Time-value/# s)"
+    	},
+
+"event_type": {
+	"Description": "The main category of the event.",
+        "HED": {
+            	"pause": "(Sensory-event,Auditory-presentation,Silent,{onset},{duration})",
+            	"word": "(Sensory-event,Auditory-presentation,(Word,{onset},{duration},{mas},{kan},{kas},{ort},{rftag},{lemma},{token}))",
+          	"phoneme": "(Sensory-event,Auditory-presentation,(Phoneme,{onset},{duration},{mau},{token}))"
+        	},
+        "Levels": {
+            	"pause": "Onset of silent intervall in the speech signal.",
+            	"word": "Onset of a word.",
+            	"phoneme": "Onset of a phoneme."
+        	}
+    	},
+
+"mau": {
+        "Description": "Phonetic segmentation of the event in XSampa based on MAUS.",
+        "HED": "(Label/mau, ID/#)"
+    },
+
+"mas": {
+        "Description": "Phonetic segmentation of the event in XSampa based on MAUS including syllable segmentation, the point marks a new syllable.",
+        "HED": "(Label/mas, ID/#)"
+    },
+
+"kan": {
+        "Description": "Canonical phonological transcript (standard pronunciation) of the event in XSampa.",
+        "HED": "(Label/kan, ID/#)"
+    },
+
+"kas": {
+        "Description": "Canonical phonological transcript (standard pronunciation) of the event in XSampa including syllable segmentation, the point marks a new syllable.",
+        "HED": "(Label/kas, ID/#)"
+    }, 
+
+"ort": {
+        "Description": "Orthographic representation of the event.",
+        "HED": "(Label/ort, ID/#)"
+    }, 
+  
+"rftag": {
+        "Description": "Part-of-speech Tags based on RFTagger",
+        "HED": "(Label/rftag, ID/#)"
+    },
+
+"lemma": {
+        "Description": "Base form or dictionary form of the word",
+        "HED": "(Label/lemma, ID/#)"
+    },
+
+"token": {
+        "Description": "Word index starting from 1",
+        "HED": "(Label/token, Label/#)"
+    }    
+}

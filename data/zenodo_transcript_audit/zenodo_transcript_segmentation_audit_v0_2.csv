@@ -1,0 +1,1009 @@
+﻿audit_version,recording_id,subject_id,take_id,condition,status,events_tsv,segment_csv,metadata_csv,converter_returncode,converter_stdout,converter_stderr,annotation_duration_sec,word_event_count,pause_event_count,phoneme_event_count,segment_count,segment_columns,total_segment_duration_sec,median_segment_duration_sec,min_segment_duration_sec,max_segment_duration_sec,total_segment_words,median_words_per_segment,converter_script_version,converter_language_profile,initial_segment_count_metadata,final_segment_count_metadata,merged_away_metadata
+v0.2,Subject_1_Take03,1,3,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_1_Take03\Subject_1_Take03_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_1_Take03\Subject_1_Take03_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_1_Take03\Subject_1_Take03_segments_v0_6_metadata.csv,0,"Input events: 18538
+Initial segments: 225
+Final merged segments: 207
+Merged away: 18
+Language profile: de
+
+Words per segment:
+count    207.000000
+mean      18.589372
+std        8.190717
+min        1.000000
+25%       12.000000
+50%       20.000000
+75%       25.000000
+max       39.000000
+
+Duration per segment:
+count    207.000000
+mean       5.339866
+std        2.415854
+min        0.192896
+25%        3.528417
+50%        5.525417
+75%        7.196406
+max       13.945229
+
+Merge reasons:
+Segments involving merge: 18
+
+Internal pauses preserved:
+Segments with internal pauses: 187
+Total preserved internal pauses: 554
+Maximum preserved internal pause: 1.130 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_1_Take03\Subject_1_Take03_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_1_Take03\Subject_1_Take03_segments_v0_6_metadata.csv",,1242.0992291666669,3849,692,13997,207,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,1105.352292,5.525417,0.192896,13.945229,3848,20.0,v0.6,,225,207,18
+v0.2,Subject_2_Take01,2,1,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_2_Take01\Subject_2_Take01_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take01\Subject_2_Take01_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take01\Subject_2_Take01_segments_v0_6_metadata.csv,0,"Input events: 4710
+Initial segments: 43
+Final merged segments: 43
+Merged away: 0
+Language profile: de
+
+Words per segment:
+count    43.000000
+mean     22.558140
+std       4.349616
+min       4.000000
+25%      22.000000
+50%      25.000000
+75%      25.000000
+max      25.000000
+
+Duration per segment:
+count    43.000000
+mean      6.464301
+std       1.563766
+min       0.857104
+25%       5.936354
+50%       6.625542
+75%       7.657958
+max       8.538729
+
+Merge reasons:
+Segments involving merge: 0
+
+Internal pauses preserved:
+Segments with internal pauses: 41
+Total preserved internal pauses: 137
+Maximum preserved internal pause: 0.998 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take01\Subject_2_Take01_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take01\Subject_2_Take01_segments_v0_6_metadata.csv",,290.78599999999966,970,154,3586,43,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,277.964938,6.625542,0.857104,8.538729,970,25.0,v0.6,,43,43,0
+v0.2,Subject_2_Take03,2,3,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_2_Take03\Subject_2_Take03_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take03\Subject_2_Take03_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take03\Subject_2_Take03_segments_v0_6_metadata.csv,0,"Input events: 8614
+Initial segments: 83
+Final merged segments: 80
+Merged away: 3
+Language profile: de
+
+Words per segment:
+count    80.000000
+mean     21.350000
+std       6.318748
+min       6.000000
+25%      18.750000
+50%      25.000000
+75%      25.000000
+max      40.000000
+
+Duration per segment:
+count    80.000000
+mean      6.178133
+std       2.006947
+min       1.759979
+25%       4.935516
+50%       6.354771
+75%       7.759229
+max      10.682896
+
+Merge reasons:
+Segments involving merge: 3
+
+Internal pauses preserved:
+Segments with internal pauses: 78
+Total preserved internal pauses: 269
+Maximum preserved internal pause: 0.778 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take03\Subject_2_Take03_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take03\Subject_2_Take03_segments_v0_6_metadata.csv",,527.6067291666667,1708,308,6598,80,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,494.250646,6.354771,1.759979,10.682896,1708,25.0,v0.6,,83,80,3
+v0.2,Subject_2_Take04,2,4,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_2_Take04\Subject_2_Take04_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take04\Subject_2_Take04_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take04\Subject_2_Take04_segments_v0_6_metadata.csv,0,"Input events: 5020
+Initial segments: 46
+Final merged segments: 46
+Merged away: 0
+Language profile: de
+
+Words per segment:
+count    46.000000
+mean     21.152174
+std       5.006517
+min       3.000000
+25%      19.000000
+50%      23.500000
+75%      25.000000
+max      25.000000
+
+Duration per segment:
+count    46.000000
+mean      6.694673
+std       1.715773
+min       2.049271
+25%       6.029635
+50%       7.208594
+75%       8.016922
+max       8.700500
+
+Merge reasons:
+Segments involving merge: 0
+
+Internal pauses preserved:
+Segments with internal pauses: 45
+Total preserved internal pauses: 159
+Maximum preserved internal pause: 1.110 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take04\Subject_2_Take04_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take04\Subject_2_Take04_segments_v0_6_metadata.csv",,328.2824999999997,973,184,3863,46,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,307.954979,7.208594,2.049271,8.7005,973,23.5,v0.6,,46,46,0
+v0.2,Subject_2_Take05,2,5,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_2_Take05\Subject_2_Take05_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take05\Subject_2_Take05_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take05\Subject_2_Take05_segments_v0_6_metadata.csv,0,"Input events: 4227
+Initial segments: 44
+Final merged segments: 43
+Merged away: 1
+Language profile: de
+
+Words per segment:
+count    43.000000
+mean     19.674419
+std       6.209520
+min       6.000000
+25%      14.500000
+50%      23.000000
+75%      25.000000
+max      29.000000
+
+Duration per segment:
+count    43.000000
+mean      5.926140
+std       2.239763
+min       1.087104
+25%       4.218854
+50%       6.568875
+75%       7.514771
+max      10.009979
+
+Merge reasons:
+Segments involving merge: 1
+
+Internal pauses preserved:
+Segments with internal pauses: 40
+Total preserved internal pauses: 126
+Maximum preserved internal pause: 1.090 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take05\Subject_2_Take05_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_2_Take05\Subject_2_Take05_segments_v0_6_metadata.csv",,279.7684999999997,846,155,3226,43,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,254.824,6.568875,1.087104,10.009979,846,23.0,v0.6,,44,43,1
+v0.2,Subject_3_Take04,3,4,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_3_Take04\Subject_3_Take04_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take04\Subject_3_Take04_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take04\Subject_3_Take04_segments_v0_6_metadata.csv,0,"Input events: 3444
+Initial segments: 37
+Final merged segments: 36
+Merged away: 1
+Language profile: de
+
+Words per segment:
+count    36.000000
+mean     19.833333
+std       6.478536
+min       5.000000
+25%      14.000000
+50%      22.500000
+75%      25.000000
+max      32.000000
+
+Duration per segment:
+count    36.000000
+mean      6.101960
+std       1.966893
+min       1.080312
+25%       5.144667
+50%       6.391438
+75%       7.372385
+max      11.177396
+
+Merge reasons:
+Segments involving merge: 1
+
+Internal pauses preserved:
+Segments with internal pauses: 34
+Total preserved internal pauses: 95
+Maximum preserved internal pause: 0.926 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take04\Subject_3_Take04_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take04\Subject_3_Take04_segments_v0_6_metadata.csv",,244.3145625,714,119,2611,36,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,219.670563,6.391438,1.080312,11.177396,714,22.5,v0.6,,37,36,1
+v0.2,Subject_3_Take07,3,7,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_3_Take07\Subject_3_Take07_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take07\Subject_3_Take07_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take07\Subject_3_Take07_segments_v0_6_metadata.csv,0,"Input events: 3471
+Initial segments: 38
+Final merged segments: 36
+Merged away: 2
+Language profile: de
+
+Words per segment:
+count    36.000000
+mean     19.638889
+std       7.620097
+min       6.000000
+25%      12.750000
+50%      23.000000
+75%      25.000000
+max      38.000000
+
+Duration per segment:
+count    36.000000
+mean      5.778313
+std       2.395110
+min       1.591979
+25%       3.456089
+50%       6.394479
+75%       7.762792
+max      10.724896
+
+Merge reasons:
+Segments involving merge: 2
+
+Internal pauses preserved:
+Segments with internal pauses: 30
+Total preserved internal pauses: 74
+Maximum preserved internal pause: 1.056 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take07\Subject_3_Take07_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take07\Subject_3_Take07_segments_v0_6_metadata.csv",,227.49083333333334,707,95,2669,36,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,208.019271,6.394479,1.591979,10.724896,707,23.0,v0.6,,38,36,2
+v0.2,Subject_3_Take09,3,9,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_3_Take09\Subject_3_Take09_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take09\Subject_3_Take09_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take09\Subject_3_Take09_segments_v0_6_metadata.csv,0,"Input events: 1052
+Initial segments: 10
+Final merged segments: 10
+Merged away: 0
+Language profile: de
+
+Words per segment:
+count    10.000000
+mean     22.600000
+std       4.812022
+min      13.000000
+25%      24.250000
+50%      25.000000
+75%      25.000000
+max      25.000000
+
+Duration per segment:
+count    10.000000
+mean      6.754979
+std       1.707895
+min       3.498125
+25%       6.161948
+50%       7.040958
+75%       8.086786
+max       8.697875
+
+Merge reasons:
+Segments involving merge: 0
+
+Internal pauses preserved:
+Segments with internal pauses: 10
+Total preserved internal pauses: 25
+Maximum preserved internal pause: 0.846 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take09\Subject_3_Take09_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take09\Subject_3_Take09_segments_v0_6_metadata.csv",,69.2770625,226,28,798,10,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,67.549792,7.040958,3.498125,8.697875,226,25.0,v0.6,,10,10,0
+v0.2,Subject_3_Take10,3,10,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_3_Take10\Subject_3_Take10_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take10\Subject_3_Take10_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take10\Subject_3_Take10_segments_v0_6_metadata.csv,0,"Input events: 2369
+Initial segments: 26
+Final merged segments: 24
+Merged away: 2
+Language profile: de
+
+Words per segment:
+count    24.000000
+mean     21.000000
+std       7.901568
+min       2.000000
+25%      17.250000
+50%      25.000000
+75%      25.000000
+max      32.000000
+
+Duration per segment:
+count    24.000000
+mean      5.955845
+std       2.237572
+min       0.594396
+25%       5.059870
+50%       6.534021
+75%       7.482604
+max       8.630958
+
+Merge reasons:
+Segments involving merge: 2
+
+Internal pauses preserved:
+Segments with internal pauses: 20
+Total preserved internal pauses: 51
+Maximum preserved internal pause: 0.680 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take10\Subject_3_Take10_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take10\Subject_3_Take10_segments_v0_6_metadata.csv",,154.40706250000034,504,64,1801,24,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,142.940292,6.534021,0.594396,8.630958,504,25.0,v0.6,,26,24,2
+v0.2,Subject_3_Take11,3,11,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_3_Take11\Subject_3_Take11_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take11\Subject_3_Take11_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take11\Subject_3_Take11_segments_v0_6_metadata.csv,0,"Input events: 2858
+Initial segments: 30
+Final merged segments: 29
+Merged away: 1
+Language profile: de
+
+Words per segment:
+count    29.000000
+mean     21.586207
+std       7.594722
+min       1.000000
+25%      24.000000
+50%      25.000000
+75%      25.000000
+max      33.000000
+
+Duration per segment:
+count    29.000000
+mean      5.915126
+std       2.013430
+min       0.269979
+25%       5.824458
+50%       6.617958
+75%       7.096708
+max       8.994979
+
+Merge reasons:
+Segments involving merge: 1
+
+Internal pauses preserved:
+Segments with internal pauses: 27
+Total preserved internal pauses: 79
+Maximum preserved internal pause: 0.970 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take11\Subject_3_Take11_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take11\Subject_3_Take11_segments_v0_6_metadata.csv",,187.34922916666667,626,94,2138,29,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,171.538667,6.617958,0.269979,8.994979,626,25.0,v0.6,,30,29,1
+v0.2,Subject_3_Take12,3,12,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_3_Take12\Subject_3_Take12_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take12\Subject_3_Take12_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take12\Subject_3_Take12_segments_v0_6_metadata.csv,0,"Input events: 1159
+Initial segments: 11
+Final merged segments: 11
+Merged away: 0
+Language profile: de
+
+Words per segment:
+count    11.000000
+mean     23.272727
+std       3.349355
+min      15.000000
+25%      23.500000
+50%      25.000000
+75%      25.000000
+max      25.000000
+
+Duration per segment:
+count    11.000000
+mean      6.524364
+std       1.298832
+min       3.469979
+25%       5.873187
+50%       6.988104
+75%       7.412521
+max       7.928542
+
+Merge reasons:
+Segments involving merge: 0
+
+Internal pauses preserved:
+Segments with internal pauses: 10
+Total preserved internal pauses: 33
+Maximum preserved internal pause: 1.010 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take12\Subject_3_Take12_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take12\Subject_3_Take12_segments_v0_6_metadata.csv",,75.26706249999997,256,38,865,11,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,71.768,6.988104,3.469979,7.928542,256,25.0,v0.6,,11,11,0
+v0.2,Subject_3_Take13,3,13,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_3_Take13\Subject_3_Take13_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take13\Subject_3_Take13_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take13\Subject_3_Take13_segments_v0_6_metadata.csv,0,"Input events: 1894
+Initial segments: 22
+Final merged segments: 20
+Merged away: 2
+Language profile: de
+
+Words per segment:
+count    20.000000
+mean     21.500000
+std       8.696642
+min       3.000000
+25%      18.000000
+50%      25.000000
+75%      25.000000
+max      38.000000
+
+Duration per segment:
+count    20.000000
+mean      5.743982
+std       2.621726
+min       0.914021
+25%       4.928542
+50%       5.882385
+75%       7.163745
+max      11.551208
+
+Merge reasons:
+Segments involving merge: 2
+
+Internal pauses preserved:
+Segments with internal pauses: 18
+Total preserved internal pauses: 44
+Maximum preserved internal pause: 0.730 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take13\Subject_3_Take13_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take13\Subject_3_Take13_segments_v0_6_metadata.csv",,125.45120833333334,430,54,1410,20,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,114.879646,5.882385,0.914021,11.551208,430,25.0,v0.6,,22,20,2
+v0.2,Subject_3_Take14,3,14,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_3_Take14\Subject_3_Take14_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take14\Subject_3_Take14_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take14\Subject_3_Take14_segments_v0_6_metadata.csv,0,"Input events: 1406
+Initial segments: 16
+Final merged segments: 15
+Merged away: 1
+Language profile: de
+
+Words per segment:
+count    15.000000
+mean     20.266667
+std       7.185965
+min       7.000000
+25%      14.500000
+50%      25.000000
+75%      25.000000
+max      34.000000
+
+Duration per segment:
+count    15.000000
+mean      5.554053
+std       2.107564
+min       1.742896
+25%       4.058781
+50%       5.607312
+75%       7.084146
+max       9.415208
+
+Merge reasons:
+Segments involving merge: 1
+
+Internal pauses preserved:
+Segments with internal pauses: 13
+Total preserved internal pauses: 38
+Maximum preserved internal pause: 0.730 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take14\Subject_3_Take14_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_3_Take14\Subject_3_Take14_segments_v0_6_metadata.csv",,92.57818749999997,304,49,1053,15,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,83.310792,5.607312,1.742896,9.415208,304,25.0,v0.6,,16,15,1
+v0.2,Subject_4_Take08,4,8,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_4_Take08\Subject_4_Take08_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take08\Subject_4_Take08_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take08\Subject_4_Take08_segments_v0_6_metadata.csv,0,"Input events: 4307
+Initial segments: 50
+Final merged segments: 46
+Merged away: 4
+Language profile: de
+
+Words per segment:
+count    46.000000
+mean     18.152174
+std       7.272375
+min       1.000000
+25%      13.500000
+50%      18.000000
+75%      22.750000
+max      37.000000
+
+Duration per segment:
+count    46.000000
+mean      6.917668
+std       2.583427
+min       0.682854
+25%       5.072104
+50%       7.740792
+75%       8.297854
+max      12.978354
+
+Merge reasons:
+Segments involving merge: 4
+
+Internal pauses preserved:
+Segments with internal pauses: 43
+Total preserved internal pauses: 161
+Maximum preserved internal pause: 1.173 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take08\Subject_4_Take08_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take08\Subject_4_Take08_segments_v0_6_metadata.csv",,349.38395833333334,835,196,3276,46,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,318.212729,7.740792,0.682854,12.978354,835,18.0,v0.6,,50,46,4
+v0.2,Subject_4_Take09,4,9,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_4_Take09\Subject_4_Take09_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take09\Subject_4_Take09_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take09\Subject_4_Take09_segments_v0_6_metadata.csv,0,"Input events: 5574
+Initial segments: 67
+Final merged segments: 61
+Merged away: 6
+Language profile: de
+
+Words per segment:
+count    61.000000
+mean     18.491803
+std       6.991955
+min       6.000000
+25%      12.000000
+50%      19.000000
+75%      23.000000
+max      37.000000
+
+Duration per segment:
+count    61.000000
+mean      6.601109
+std       2.451611
+min       1.679979
+25%       4.734229
+50%       6.678125
+75%       8.226896
+max      13.867104
+
+Merge reasons:
+Segments involving merge: 6
+
+Internal pauses preserved:
+Segments with internal pauses: 60
+Total preserved internal pauses: 207
+Maximum preserved internal pause: 1.147 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take09\Subject_4_Take09_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take09\Subject_4_Take09_segments_v0_6_metadata.csv",,446.72656249999966,1128,255,4191,61,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,402.667646,6.678125,1.679979,13.867104,1128,19.0,v0.6,,67,61,6
+v0.2,Subject_4_Take10,4,10,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_4_Take10\Subject_4_Take10_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take10\Subject_4_Take10_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take10\Subject_4_Take10_segments_v0_6_metadata.csv,0,"Input events: 7442
+Initial segments: 87
+Final merged segments: 80
+Merged away: 7
+Language profile: de
+
+Words per segment:
+count    80.00000
+mean     18.55000
+std       5.93829
+min       6.00000
+25%      14.00000
+50%      19.50000
+75%      23.00000
+max      33.00000
+
+Duration per segment:
+count    80.000000
+mean      6.798886
+std       2.457596
+min       1.752896
+25%       5.247292
+50%       8.007000
+75%       8.199578
+max      12.699979
+
+Merge reasons:
+Segments involving merge: 7
+
+Internal pauses preserved:
+Segments with internal pauses: 73
+Total preserved internal pauses: 283
+Maximum preserved internal pause: 1.151 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take10\Subject_4_Take10_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_4_Take10\Subject_4_Take10_segments_v0_6_metadata.csv",,584.2770624999999,1484,333,5625,80,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,543.910854,8.007,1.752896,12.699979,1484,19.5,v0.6,,87,80,7
+v0.2,Subject_5_Take01,5,1,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_5_Take01\Subject_5_Take01_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take01\Subject_5_Take01_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take01\Subject_5_Take01_segments_v0_6_metadata.csv,0,"Input events: 2663
+Initial segments: 29
+Final merged segments: 29
+Merged away: 0
+Language profile: de
+
+Words per segment:
+count    29.000000
+mean     18.275862
+std       6.728917
+min       3.000000
+25%      14.000000
+50%      19.000000
+75%      25.000000
+max      25.000000
+
+Duration per segment:
+count    29.000000
+mean      5.153683
+std       1.905309
+min       0.605250
+25%       3.682854
+50%       5.109042
+75%       6.469979
+max       8.202896
+
+Merge reasons:
+Segments involving merge: 0
+
+Internal pauses preserved:
+Segments with internal pauses: 22
+Total preserved internal pauses: 47
+Maximum preserved internal pause: 1.140 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take01\Subject_5_Take01_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take01\Subject_5_Take01_segments_v0_6_metadata.csv",,170.33589583333298,530,66,2067,29,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,149.456812,5.109042,0.60525,8.202896,530,19.0,v0.6,,29,29,0
+v0.2,Subject_5_Take02,5,2,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_5_Take02\Subject_5_Take02_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take02\Subject_5_Take02_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take02\Subject_5_Take02_segments_v0_6_metadata.csv,0,"Input events: 1237
+Initial segments: 14
+Final merged segments: 13
+Merged away: 1
+Language profile: de
+
+Words per segment:
+count    13.000000
+mean     19.461538
+std       7.078316
+min       7.000000
+25%      12.000000
+50%      22.000000
+75%      25.000000
+max      29.000000
+
+Duration per segment:
+count    13.000000
+mean      5.286179
+std       1.868613
+min       2.008229
+25%       4.288896
+50%       5.342021
+75%       6.285688
+max       8.073979
+
+Merge reasons:
+Segments involving merge: 1
+
+Internal pauses preserved:
+Segments with internal pauses: 11
+Total preserved internal pauses: 30
+Maximum preserved internal pause: 0.920 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take02\Subject_5_Take02_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take02\Subject_5_Take02_segments_v0_6_metadata.csv",,78.94243749999997,253,39,945,13,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,68.720333,5.342021,2.008229,8.073979,253,22.0,v0.6,,14,13,1
+v0.2,Subject_5_Take03,5,3,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_5_Take03\Subject_5_Take03_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take03\Subject_5_Take03_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take03\Subject_5_Take03_segments_v0_6_metadata.csv,0,"Input events: 3626
+Initial segments: 38
+Final merged segments: 38
+Merged away: 0
+Language profile: de
+
+Words per segment:
+count    38.000000
+mean     18.921053
+std       8.004666
+min       1.000000
+25%      14.000000
+50%      23.500000
+75%      25.000000
+max      25.000000
+
+Duration per segment:
+count    38.000000
+mean      5.460883
+std       2.360879
+min       0.534042
+25%       3.530854
+50%       6.219385
+75%       7.156464
+max       9.188104
+
+Merge reasons:
+Segments involving merge: 0
+
+Internal pauses preserved:
+Segments with internal pauses: 32
+Total preserved internal pauses: 88
+Maximum preserved internal pause: 0.970 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take03\Subject_5_Take03_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take03\Subject_5_Take03_segments_v0_6_metadata.csv",,225.40706249999968,719,105,2802,38,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,207.513542,6.219385,0.534042,9.188104,719,23.5,v0.6,,38,38,0
+v0.2,Subject_5_Take08,5,8,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_5_Take08\Subject_5_Take08_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take08\Subject_5_Take08_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take08\Subject_5_Take08_segments_v0_6_metadata.csv,0,"Input events: 5070
+Initial segments: 60
+Final merged segments: 55
+Merged away: 5
+Language profile: de
+
+Words per segment:
+count    55.000000
+mean     18.963636
+std       8.504821
+min       1.000000
+25%      11.000000
+50%      21.000000
+75%      25.000000
+max      40.000000
+
+Duration per segment:
+count    55.000000
+mean      5.275231
+std       2.449950
+min       0.249979
+25%       3.468531
+50%       5.299979
+75%       7.205031
+max      11.465937
+
+Merge reasons:
+Segments involving merge: 5
+
+Internal pauses preserved:
+Segments with internal pauses: 45
+Total preserved internal pauses: 120
+Maximum preserved internal pause: 1.060 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take08\Subject_5_Take08_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take08\Subject_5_Take08_segments_v0_6_metadata.csv",,329.3921041666666,1043,159,3868,55,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,290.137688,5.299979,0.249979,11.465937,1043,21.0,v0.6,,60,55,5
+v0.2,Subject_5_Take09,5,9,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_5_Take09\Subject_5_Take09_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take09\Subject_5_Take09_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take09\Subject_5_Take09_segments_v0_6_metadata.csv,0,"Input events: 1928
+Initial segments: 19
+Final merged segments: 17
+Merged away: 2
+Language profile: de
+
+Words per segment:
+count    17.000000
+mean     23.529412
+std       5.455704
+min      12.000000
+25%      22.000000
+50%      25.000000
+75%      25.000000
+max      34.000000
+
+Duration per segment:
+count    17.000000
+mean      6.345841
+std       1.743311
+min       3.482854
+25%       5.305833
+50%       6.128604
+75%       7.267979
+max       9.455521
+
+Merge reasons:
+Segments involving merge: 2
+
+Internal pauses preserved:
+Segments with internal pauses: 15
+Total preserved internal pauses: 59
+Maximum preserved internal pause: 0.981 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take09\Subject_5_Take09_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take09\Subject_5_Take09_segments_v0_6_metadata.csv",,115.48206249999967,400,65,1463,17,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,107.879292,6.128604,3.482854,9.455521,400,25.0,v0.6,,19,17,2
+v0.2,Subject_5_Take10,5,10,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_5_Take10\Subject_5_Take10_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take10\Subject_5_Take10_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take10\Subject_5_Take10_segments_v0_6_metadata.csv,0,"Input events: 5143
+Initial segments: 53
+Final merged segments: 46
+Merged away: 7
+Language profile: de
+
+Words per segment:
+count    46.000000
+mean     23.652174
+std       5.482163
+min       8.000000
+25%      23.000000
+50%      25.000000
+75%      25.000000
+max      38.000000
+
+Duration per segment:
+count    46.000000
+mean      6.191514
+std       1.655568
+min       2.342854
+25%       5.140198
+50%       6.443990
+75%       7.404219
+max       9.346042
+
+Merge reasons:
+Segments involving merge: 7
+
+Internal pauses preserved:
+Segments with internal pauses: 40
+Total preserved internal pauses: 127
+Maximum preserved internal pause: 0.838 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take10\Subject_5_Take10_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take10\Subject_5_Take10_segments_v0_6_metadata.csv",,305.3741249999997,1088,151,3904,46,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,284.809625,6.44399,2.342854,9.346042,1088,25.0,v0.6,,53,46,7
+v0.2,Subject_5_Take11,5,11,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_5_Take11\Subject_5_Take11_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take11\Subject_5_Take11_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take11\Subject_5_Take11_segments_v0_6_metadata.csv,0,"Input events: 1739
+Initial segments: 17
+Final merged segments: 17
+Merged away: 0
+Language profile: de
+
+Words per segment:
+count    17.000000
+mean     22.529412
+std       6.032388
+min       6.000000
+25%      25.000000
+50%      25.000000
+75%      25.000000
+max      25.000000
+
+Duration per segment:
+count    17.000000
+mean      5.301931
+std       1.579955
+min       1.360792
+25%       4.864167
+50%       5.363917
+75%       6.348146
+max       7.144937
+
+Merge reasons:
+Segments involving merge: 0
+
+Internal pauses preserved:
+Segments with internal pauses: 14
+Total preserved internal pauses: 28
+Maximum preserved internal pause: 0.870 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take11\Subject_5_Take11_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_5_Take11\Subject_5_Take11_segments_v0_6_metadata.csv",,93.9764375,383,34,1322,17,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,90.132833,5.363917,1.360792,7.144937,383,25.0,v0.6,,17,17,0
+v0.2,Subject_6_Take07,6,7,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_6_Take07\Subject_6_Take07_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take07\Subject_6_Take07_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take07\Subject_6_Take07_segments_v0_6_metadata.csv,0,"Input events: 4145
+Initial segments: 68
+Final merged segments: 66
+Merged away: 2
+Language profile: de
+
+Words per segment:
+count    66.000000
+mean     12.227273
+std       7.445795
+min       1.000000
+25%       7.000000
+50%      11.500000
+75%      16.750000
+max      29.000000
+
+Duration per segment:
+count    66.000000
+mean      4.555908
+std       2.806640
+min       0.110021
+25%       2.649427
+50%       3.897875
+75%       7.167109
+max      12.909979
+
+Merge reasons:
+Segments involving merge: 2
+
+Internal pauses preserved:
+Segments with internal pauses: 56
+Total preserved internal pauses: 153
+Maximum preserved internal pause: 1.187 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take07\Subject_6_Take07_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take07\Subject_6_Take07_segments_v0_6_metadata.csv",,377.402083333333,807,212,3126,66,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,300.689937,3.897875,0.110021,12.909979,807,11.5,v0.6,,68,66,2
+v0.2,Subject_6_Take08,6,8,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_6_Take08\Subject_6_Take08_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take08\Subject_6_Take08_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take08\Subject_6_Take08_segments_v0_6_metadata.csv,0,"Input events: 5063
+Initial segments: 113
+Final merged segments: 110
+Merged away: 3
+Language profile: de
+
+Words per segment:
+count    110.000000
+mean       8.654545
+std        5.931469
+min        1.000000
+25%        4.000000
+50%        8.000000
+75%       12.000000
+max       25.000000
+
+Duration per segment:
+count    110.000000
+mean       3.316912
+std        2.126895
+min        0.189188
+25%        1.662672
+50%        2.968000
+75%        4.720568
+max        9.625021
+
+Merge reasons:
+Segments involving merge: 3
+
+Internal pauses preserved:
+Segments with internal pauses: 80
+Total preserved internal pauses: 192
+Maximum preserved internal pause: 1.188 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take08\Subject_6_Take08_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take08\Subject_6_Take08_segments_v0_6_metadata.csv",,565.1763125,952,301,3810,110,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,364.860375,2.968,0.189188,9.625021,952,8.0,v0.6,,113,110,3
+v0.2,Subject_6_Take09,6,9,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_6_Take09\Subject_6_Take09_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take09\Subject_6_Take09_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take09\Subject_6_Take09_segments_v0_6_metadata.csv,0,"Input events: 3745
+Initial segments: 80
+Final merged segments: 75
+Merged away: 5
+Language profile: de
+
+Words per segment:
+count    75.000000
+mean      9.160000
+std       6.963301
+min       1.000000
+25%       3.500000
+50%       7.000000
+75%      14.000000
+max      25.000000
+
+Duration per segment:
+count    75.000000
+mean      3.609565
+std       2.720880
+min       0.491875
+25%       1.268427
+50%       2.798146
+75%       5.314937
+max      10.531146
+
+Merge reasons:
+Segments involving merge: 4
+
+Internal pauses preserved:
+Segments with internal pauses: 51
+Total preserved internal pauses: 157
+Maximum preserved internal pause: 1.140 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take09\Subject_6_Take09_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take09\Subject_6_Take09_segments_v0_6_metadata.csv",,399.34706249999965,687,228,2830,75,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,270.717375,2.798146,0.491875,10.531146,687,7.0,v0.6,,80,75,5
+v0.2,Subject_6_Take10,6,10,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_6_Take10\Subject_6_Take10_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take10\Subject_6_Take10_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take10\Subject_6_Take10_segments_v0_6_metadata.csv,0,"Input events: 6882
+Initial segments: 133
+Final merged segments: 126
+Merged away: 7
+Language profile: de
+
+Words per segment:
+count    126.000000
+mean      10.198413
+std        6.953583
+min        1.000000
+25%        6.000000
+50%        9.000000
+75%       13.750000
+max       37.000000
+
+Duration per segment:
+count    126.000000
+mean       4.036205
+std        2.624278
+min        0.319979
+25%        2.014437
+50%        3.765021
+75%        5.699307
+max       13.567958
+
+Merge reasons:
+Segments involving merge: 7
+
+Internal pauses preserved:
+Segments with internal pauses: 93
+Total preserved internal pauses: 275
+Maximum preserved internal pause: 1.194 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take10\Subject_6_Take10_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take10\Subject_6_Take10_segments_v0_6_metadata.csv",,697.4670624999998,1285,393,5204,126,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,508.561792,3.765021,0.319979,13.567958,1285,9.0,v0.6,,133,126,7
+v0.2,Subject_6_Take11,6,11,baseline,success,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo\Speech\Subject_6_Take11\Subject_6_Take11_events.tsv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take11\Subject_6_Take11_segments_v0_6.csv,C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take11\Subject_6_Take11_segments_v0_6_metadata.csv,0,"Input events: 2751
+Initial segments: 63
+Final merged segments: 62
+Merged away: 1
+Language profile: de
+
+Words per segment:
+count    62.000000
+mean      8.887097
+std       7.301706
+min       1.000000
+25%       4.000000
+50%       6.500000
+75%      11.750000
+max      30.000000
+
+Duration per segment:
+count    62.000000
+mean      3.024255
+std       2.295017
+min       0.167104
+25%       1.238339
+50%       2.389979
+75%       3.868000
+max      12.365042
+
+Merge reasons:
+Segments involving merge: 1
+
+Internal pauses preserved:
+Segments with internal pauses: 44
+Total preserved internal pauses: 103
+Maximum preserved internal pause: 1.170 sec
+
+Saved segments: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take11\Subject_6_Take11_segments_v0_6.csv
+Saved metadata: C:\Users\YS\Documents\STORAGE\Research\Eyewink\data\zenodo_transcript_audit\segments\Subject_6_Take11\Subject_6_Take11_segments_v0_6_metadata.csv",,289.72210416666667,551,161,2039,62,segment_id|base_segment_ids|n_source_segments|t_start|t_end|text|n_words|segment_duration_sec|source_token_start|source_token_end|segment_reason|preceding_pause_sec|preceding_pause_start_sec|preceding_pause_end_sec|following_pause_sec|following_pause_start_sec|following_pause_end_sec|internal_pause_count|internal_pause_total_sec|internal_pause_max_sec|internal_pause_durations_sec|internal_pause_intervals_json,187.503792,2.389979,0.167104,12.365042,551,6.5,v0.6,,63,62,1

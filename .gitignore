@@ -29,6 +29,8 @@ csv/*.xlsx
 outputs/
 plots/
 figures/
+tools/
+archive/
 
 # Keep sample/demo data if needed
 

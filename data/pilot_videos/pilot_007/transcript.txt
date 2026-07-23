@@ -1,0 +1,3006 @@
+0:00
+[SQUEAKING]
+0:02
+[RUSTLING]
+0:04
+[CLICKING]
+0:10
+FRANK SCHILBACH: Welcome, everyone.
+0:12
+This is 14.13 Psychology and Economics, also known
+0:15
+as Behavioral Economics.
+0:16
+My name is Frank Schilbach.
+0:18
+I'm a faculty member in the Economics Department,
+0:21
+teaching and doing research in Behavioral Economics
+0:24
+and Psychology and Economics and Development Economics.
+0:28
+There's a syllabi over here in case anybody needs one.
+0:32
+So let me sort of start with introducing ourselves,
+0:35
+including myself.
+0:36
+As I said, I'm Frank Schilbach.
+0:38
+I'm an Economics PhD from Harvard recently.
+0:42
+I'm from Germany in case-- as you may have noticed.
+0:45
+I do research at the intersection of development
+0:48
+behavioral economics.
+0:48
+In particular, I'm interested in integrating
+0:51
+psychological issues and helping us understand
+0:54
+better the lives of the poor.
+0:57
+And so I study all sorts of issues related to poverty,
+1:00
+how poverty itself affects people's behavior,
+1:03
+and how conditions of poverty, or things
+1:05
+that are associated with poverty might feed back
+1:07
+into people's decision-making and their productivity or labor
+1:11
+market behaviors.
+1:12
+And then perhaps, sort of lead to the persistence of poverty
+1:15
+through those kinds of effects.
+1:17
+So I have some work on financial constraints,
+1:19
+how financial constraints affect people's behavior, in terms
+1:22
+of thinking about money itself.
+1:24
+I have some work on sleep deprivation
+1:26
+among the urban poor.
+1:27
+I'm thinking about pain and substance abuse
+1:29
+and how that might affect people's choices.
+1:32
+Most recently, I'm interested in things
+1:35
+related to mental health, in particular, depression
+1:37
+and loneliness, how those might affect people's well-being,
+1:40
+and then their behaviors.
+1:44
+I have office hours where you can sign up on my websites.
+1:48
+Currently, they're on Tuesday afternoons,
+1:50
+but if you cannot find a time set work for you,
+1:52
+please email me and we'll find some time that works out.
+1:55
+My assistant is Krista Moody in case
+1:56
+you want to sort of get a hold of me
+1:58
+and I'm not available for some reason,
+2:00
+you can reach out to her.
+2:03
+So now, let me give you sort of the overview of the class.
+2:05
+I'm going to start sort of with four things.
+2:07
+One, first, I'm going to sort of tell you
+2:09
+what is this class, what is behavioral economics,
+2:11
+or what is psychology economics?
+2:12
+What do we mean by that?
+2:13
+Is it sort of just putting two fields together,
+2:15
+or is this something more specific,
+2:17
+which I'll argue it is.
+2:18
+I'm going to give you some example then
+2:20
+about how you might use behavioral economics,
+2:24
+and a specific example and a policy that
+2:27
+might affect all of you.
+2:28
+And in fact, it will because we have a specific laptop
+2:30
+policy in this class.
+2:32
+And I'll tell you a little bit how to think about this.
+2:34
+There will also be a problem set that'll
+2:35
+help you think about this a bit more.
+2:37
+Then we talk about somewhat boring, of course, logistics.
+2:40
+And at the end, we do a questionnaire, a quiz,
+2:43
+for everybody, in part, because we
+2:45
+want to know some information for you.
+2:46
+In part, we want to sort of learn
+2:48
+a little bit about some decisions that you might make.
+2:51
+OK.
+2:52
+Great.
+2:53
+Sorry, this is--
+2:56
+OK.
+2:56
+So what is psychology economics?
+2:58
+So you may have heard of this.
+2:59
+The class used to be called economics and psychology,
+3:02
+or behavioral economics.
+3:04
+For our purposes, that's kind of like all the same.
+3:07
+Some economists sort of argue that all economics
+3:10
+is about behavior.
+3:11
+So like behavioral economics is sort of a bit of a weird word.
+3:15
+So that's why partially I'm using sort of the word
+3:17
+psychology and economics.
+3:19
+In some sense, it's sort of broader than that.
+3:21
+One definition is, "it's a field of academic research
+3:25
+that studies the joint influences
+3:26
+of psychological and economic factors on behaviors."
+3:30
+You could be sort of broader and say
+3:31
+we're trying to integrate insights from not just
+3:33
+psychology, but also anthropology, sociology,
+3:36
+medicine, psychiatry, et cetera, and so on, into economics.
+3:39
+And trying with an attempt to make economic models more
+3:43
+realistic, and therefore, more predictive and help us
+3:46
+understand people's behavior better.
+3:48
+And then help us make better policies, perhaps,
+3:51
+in trying to influence people's behavior.
+3:54
+Now, as I said, that's medicine, sociology, et cetera.
+3:58
+Broadly, we're trying to use insight from those fields
+4:00
+and try and understand how we missed something
+4:02
+by making the fairly stark assumptions
+4:04
+that economic models usually make.
+4:07
+That leads me to what are then the standard economics models?
+4:10
+In some sense, what we're going to try and study to some degree
+4:13
+is deviations from the classical,
+4:15
+or sort of the standard economic model.
+4:17
+So then, of course, we need to understand what
+4:19
+is the standard economic model?
+4:20
+To start with, which leads me to impart some prerequisites
+4:23
+of the class, or you should have taken
+4:25
+at least some economics or--
+4:27
+some economics to start with because I'm
+4:29
+going to talk a lot about sort of deviations from those models
+4:32
+and sort of--
+4:32
+if you haven't taken any class before,
+4:35
+don't really know that very well,
+4:37
+then understanding the deviations
+4:39
+will be a little bit tricky.
+4:41
+So for those of you who have taken economic classes,
+4:44
+what do you usually assume about people's behavior?
+4:46
+What are some of the assumptions that you
+4:48
+make about economic behavior?
+4:52
+Yes.
+4:53
+AUDIENCE: Stable preferences.
+4:55
+FRANK SCHILBACH: Stable preferences, yes.
+4:58
+So first, well-defined preferences
+5:00
+in the sense of like people know what their preferences are.
+5:03
+They can state them.
+5:04
+And then they're also stable in the sense of when
+5:06
+I ask you today would you rather have apples or bananas,
+5:11
+that will not change unless there's
+5:13
+sort of new information or your circumstances change.
+5:16
+Of course, if I ask you tomorrow and you already
+5:18
+have a bunch of apples, and then you'd say you want bananas,
+5:21
+that doesn't mean your preferences of changed.
+5:23
+But if I ask you about tomorrow, what would you like for lunch,
+5:25
+you tell me a choice, you want apples rather than bananas.
+5:28
+And then tomorrow, you show up and nothing else has changed
+5:31
+and you say, now, I want bananas.
+5:32
+Well then, your preferences are not stable.
+5:35
+That's one assumption, yes.
+5:36
+What else do you have?
+5:37
+Yeah.
+5:38
+AUDIENCE: More broadly, they're rational.
+5:40
+FRANK SCHILBACH: Yes.
+5:41
+And what does that mean?
+5:43
+AUDIENCE: They behaved deterministically
+5:45
+to optimize some utility function.
+5:47
+FRANK SCHILBACH: Right, exactly.
+5:48
+So people essentially optimize some utility function.
+5:51
+So we say here, people have the utility function
+5:53
+and know what that is.
+5:55
+And you're sort of saying they maximize it
+5:56
+to optimize in a certain way.
+5:58
+They don't make mistakes in that maximization process.
+6:01
+So that's to say if you tell me you like apples over bananas,
+6:06
+and then you choose bananas, well then, something
+6:09
+is sort of going wrong in some ways
+6:10
+that we haven't fully understood.
+6:11
+It might be that you sort of like just
+6:13
+making mistakes that could be construed as irrational.
+6:16
+It's hard to rationalize with a model.
+6:19
+What else?
+6:20
+AUDIENCE: Self-interest.
+6:21
+FRANK SCHILBACH: Self-interest, yes.
+6:23
+So like usually in a lot of models all like this sort of--
+6:26
+the easiest model is a very narrowly defined self-interest
+6:29
+is what people care about themselves.
+6:31
+They care about what they consume
+6:34
+and not about what others consume,
+6:35
+or what others think of them.
+6:38
+So sort of narrowly defined self-interest.
+6:42
+Yes?
+6:42
+AUDIENCE: People have the self-control
+6:44
+to [? smooth their ?] consumption over time.
+6:46
+FRANK SCHILBACH: Yes.
+6:47
+So essentially, perfect self-control
+6:49
+usually is sort of one version of putting that.
+6:52
+One version of putting that is in some sense sort of going
+6:54
+back to what you saying earlier is sort of
+6:56
+to say stable preferences.
+6:57
+If I'm telling you I'd like to exercise tomorrow,
+7:00
+and that's my preference, tomorrow I'm
+7:02
+not going to be like, oh, yeah, actually, I changed my mind
+7:05
+and now I'm just watching movies, or the like, right?
+7:08
+So that's the version of sort of preferences being stable.
+7:10
+But the inherent underlying issue there
+7:13
+is like self-control problems in the sense of like,
+7:15
+if I like certain things, or make
+7:17
+certain plans for the future, I have the self-control
+7:20
+to follow through on those plans.
+7:21
+That's usually an assumption.
+7:22
+And that then shows up as preferences being stable.
+7:27
+What else?
+7:27
+Yeah.
+7:28
+AUDIENCE: They prefer consumption today
+7:30
+than consumption tomorrow.
+7:31
+[INAUDIBLE]
+7:33
+FRANK SCHILBACH: Yeah.
+7:34
+So usually, there is like a discount factor
+7:36
+in terms of how much you like consumption today
+7:39
+versus consumption tomorrow.
+7:41
+That is usually in any economic model.
+7:43
+Usually, we think of like the discount factor being constant,
+7:47
+as like how you think about today versus tomorrow
+7:49
+is the same as you think about today versus in two
+7:52
+days from now, or like a year from now and a year and a day
+7:54
+from now.
+7:55
+So usually, there's a constant discount factor for the future.
+7:58
+Usually, we sort of employ economic-- sorry--
+8:02
+constant discounting or exponential discounting.
+8:06
+What else do we have?
+8:07
+Yeah.
+8:08
+AUDIENCE: Risk aversion.
+8:10
+FRANK SCHILBACH: Yes, risk aversion
+8:11
+in the sense of, I guess, people are risk averse,
+8:16
+and people often sort of define their preferences over outcome.
+8:19
+So they have a utility function that we tend to concave,
+8:22
+and the utility function is-- and we'll
+8:23
+get to this in a few lectures.
+8:26
+But the utility function is concave
+8:28
+and it's defined over outcome as opposed to over changes
+8:31
+of outcomes.
+8:32
+And that shows up usually as sort of like essentially
+8:34
+like a strictly concave utility function,
+8:38
+and that's risk aversion.
+8:42
+What about information, how do people think about information?
+8:45
+How do they use information?
+8:46
+AUDIENCE: Bayesian.
+8:47
+FRANK SCHILBACH: Bayesian.
+8:48
+And what does that mean?
+8:49
+AUDIENCE: They update [? their prior. ?]
+8:51
+FRANK SCHILBACH: Exactly.
+8:52
+So people essentially are perfect information processors.
+8:56
+You can call them Bayesians.
+8:57
+But essentially, it's sort of-- for those of you
+8:59
+know that-- it's sort of did they use Bayes' rule,
+9:01
+essentially, which is to say if you gave
+9:03
+a statistician a problem how to update information,
+9:06
+people are able to do that in their heads.
+9:09
+And that's a pretty stark assumption.
+9:10
+But essentially, it's like when you people have
+9:12
+certain information, standard economics does not necessarily
+9:16
+assume that everybody has full information in a sense
+9:19
+that everybody knows everything.
+9:20
+But if you give them some information,
+9:23
+then they update their beliefs accordingly, right?
+9:26
+So they-- essentially, they optimally use new information
+9:28
+and then form their beliefs, their posterior beliefs based
+9:30
+on having new information and what they believe previously,
+9:34
+their priors.
+9:35
+There's another assumption, usually,
+9:37
+and I sort of can actually sort of
+9:38
+put these out for you, which is, there's another assumption.
+9:42
+That is, people have no taste for beliefs or information.
+9:46
+What do we mean by that?
+9:47
+We mean by that is, essentially, people
+9:49
+use information only to make decisions.
+9:51
+So if you tell me something about
+9:53
+like what's going to happen tomorrow,
+9:54
+or if you tell me something about my health status,
+9:57
+or the like, I use that to make better decisions.
+10:00
+So if you tell me I'm sick, I'm going to use that information
+10:03
+to go to the doctor.
+10:05
+But people usually don't assume that people
+10:07
+have certain beliefs about whether they're
+10:09
+sick or healthy, or whether they're smart or not,
+10:11
+or they are good looking or not.
+10:13
+Usually, the assumption that beliefs are only
+10:16
+used-- information is only used to make better decision.
+10:19
+Not that people get utility from beliefs.
+10:21
+But instead, you might say, well,
+10:23
+I'm really good looking and smart,
+10:25
+and maybe smarter than you actually are.
+10:28
+And the reason why people might believe that
+10:29
+is because it makes them feel good about themselves.
+10:32
+That's usually an assumption that standard economic models
+10:38
+make.
+10:39
+I think we mentioned almost everything.
+10:40
+We sort of said Bayesian information processor--
+10:42
+essentially processing information
+10:44
+optimally-- well-defined and stable preferences,
+10:47
+maximize expected utility, which is sort of like, in some sense,
+10:50
+rationality if you want, apply exponential discount weighting
+10:54
+current and future well-being.
+10:56
+People are narrowly defined in terms of their self-interest.
+11:00
+And people have preferences for final outcomes, not changes.
+11:04
+So what you care about is how the weather is today, not
+11:06
+kind of how the weather changed between yesterday and today
+11:10
+or tomorrow.
+11:12
+And we'll talk about all of these.
+11:13
+By the way, these are all sort of some terms that
+11:15
+seem maybe unfamiliar to you.
+11:17
+We'll talk about all of these kinds of assumptions
+11:19
+and perhaps how to deviate from them specifically.
+11:23
+OK.
+11:23
+So now, that we have those assumptions, now
+11:26
+what kinds of deviations when you look into the world--
+11:29
+and sort of one part how you think
+11:31
+about behavioral economics is, in some sense,
+11:33
+think about the world, and try to sort of observe
+11:35
+what's going on in the world.
+11:36
+And try to see which assumptions might be
+11:38
+violated in an important way.
+11:41
+And try to sort of improve our models.
+11:43
+So when you think about the world
+11:45
+and look at these assumptions, can you
+11:46
+come up with real world examples that might sort of violate
+11:50
+these assumptions?
+11:54
+Yes.
+11:56
+AUDIENCE: The last assumption that you
+11:58
+listed, the one of taste and beliefs or information
+12:03
+is violated on a constant basis, people
+12:05
+tend to believe what they want to believe.
+12:08
+FRANK SCHILBACH: And do you have an example, a specific?
+12:12
+AUDIENCE: This is very common as it regards political matters.
+12:15
+I'm not going to name a particular topic
+12:17
+because obvious reasons.
+12:20
+But people often choose to discount information that
+12:27
+goes against their beliefs.
+12:28
+FRANK SCHILBACH: Right.
+12:31
+So one reason could be-- and there's quite a bit of work
+12:33
+recently.
+12:34
+We'll talk a little bit about in this class about sort
+12:36
+of how political beliefs or other reasons
+12:38
+why people might be motivated to believe certain things.
+12:41
+One clear example would be climate change, not just
+12:45
+because of political reasons.
+12:46
+There's some interesting work about,
+12:48
+when people live in flood areas, for example,
+12:50
+what do they think about climate change?
+12:51
+And you might sort of say, well, if you really
+12:54
+live in an area that's potentially affected by floods,
+12:57
+you might really want to know about climate change
+12:58
+and know what's going on and really try to inform yourself.
+13:01
+But what people tend to do is sort of try to ignore the issue
+13:03
+and try to sort of be happy as long as sort of nothing
+13:07
+happens.
+13:08
+Now, that's one example, yes.
+13:11
+Yes.
+13:13
+AUDIENCE: Some purposes might not be well-defined.
+13:15
+So say, I have a decision on what I want to eat.
+13:19
+I want to eat steak over chicken if I'm
+13:22
+presented with the opportunity.
+13:24
+But I prefer chicken over pork, but I might else
+13:28
+prefer pork over steak.
+13:30
+FRANK SCHILBACH: Right.
+13:31
+AUDIENCE: So it's not always well-defined.
+13:33
+FRANK SCHILBACH: Right.
+13:33
+So one part that you're telling is essentially--
+13:35
+so one part might be it might not just be well-defined.
+13:38
+There's other issues, like, for example,
+13:40
+that irrelevant other-- there's an assumption economics.
+13:42
+Usually, as they say, if you choose between A and B,
+13:45
+the availability of C should not matter
+13:47
+for your choice between A and B. But often, that's not the case.
+13:51
+So if I offer you apples and bananas
+13:52
+and you also can get cherries, now
+13:54
+suddenly your choice between apples and bananas
+13:56
+might change even if you can't get the cherries--
+13:59
+sorry, even if you don't choose the cherries eventually.
+14:03
+Exactly.
+14:03
+There might be sort of peoples' preferences
+14:05
+might not be well-defined.
+14:07
+They might also not be stable.
+14:09
+Any other example?
+14:10
+Yes.
+14:11
+AUDIENCE: Also, for the well-defined preferences,
+14:14
+we have information processing constraints.
+14:16
+If I'm given a menu of 100 choices,
+14:19
+it's going to be difficult for me to know which one.
+14:23
+FRANK SCHILBACH: Right, exactly.
+14:25
+So people have lots of information around themselves.
+14:29
+And if you think about to process that information,
+14:33
+if you go to a supermarket, it's impossible to know
+14:36
+all the prices, all the goods, and make all these choices.
+14:39
+So in some sense, there's an abundance of information
+14:41
+everywhere.
+14:42
+And we have to sort of figure out how to deal with that.
+14:47
+Any other example?
+14:47
+Yes.
+14:49
+AUDIENCE: Some people who might have preferences [INAUDIBLE]
+14:55
+equal an outcome of getting $1,500
+14:57
+would be different if you were initially
+15:00
+promised $1,000 versus if you [INAUDIBLE]..
+15:03
+FRANK SCHILBACH: Right, exactly.
+15:04
+So one part is to say people have preferences
+15:09
+of a final outcome, not changes, which
+15:11
+is to say you might feel about the weather in certain ways,
+15:16
+you know, depending on how the weather was yesterday.
+15:19
+Another version of that would be you evaluate the outcomes
+15:23
+that you get based on your expectations.
+15:24
+And sort of if you thought, you know,
+15:26
+today is going to be really nice or your day is going to be
+15:30
+really good, but then it happened to be not as good
+15:32
+for whatever reason-- the weather is bad or something bad
+15:35
+happen to you today--
+15:37
+the typical assumption would be just say, well,
+15:39
+you should just evaluate the final outcome.
+15:41
+It shouldn't matter what you thought about previously what
+15:44
+might happen.
+15:45
+You're going to look at what happens at the end.
+15:47
+And that's how you evaluate your well-being.
+15:52
+Yes.
+15:53
+AUDIENCE: You might need a commitment device,
+15:56
+so that you--
+15:59
+you might avoid buying potato chips
+16:01
+because you think you'll eat them.
+16:03
+That didn't really make sense.
+16:04
+[INAUDIBLE]
+16:05
+FRANK SCHILBACH: Right.
+16:06
+So people might on purpose restrict their choices
+16:08
+in certain ways, right?
+16:11
+And this is what gets me eventually
+16:12
+to the laptop policy.
+16:14
+But people might sort of essentially
+16:16
+know that in the future they make certain choices.
+16:21
+For example, in the laptop case, you might say,
+16:23
+I'm going to use a laptop in class
+16:26
+with all the best intentions to taking notes and paying
+16:29
+attention.
+16:29
+But you know, at the end of the day,
+16:31
+you know, you're going to watch the football review
+16:33
+from yesterday or whatever.
+16:34
+Other stuff comes up.
+16:36
+You're going to chat with your friends and so on and so forth.
+16:38
+So now, in some sense, if you're as sophisticated,
+16:40
+as in if you know what you're going to do in case
+16:43
+you sort of make certain choices, you might say,
+16:45
+I choose not to even allow myself to use a laptop at all.
+16:51
+The reason being because I know that essentially I'm going
+16:54
+to misbehave in the future.
+16:55
+And that's we'll talk about this soon,
+16:57
+I think in lecture three or four, which is essentially
+17:00
+people's demand for commitment, as we
+17:01
+call it, which is to say people have demand
+17:03
+for restricting their choice.
+17:05
+And in any neoclassical model, this doesn't make any sense.
+17:07
+Because you're going to choose optimally anyway.
+17:10
+And you're going to make the best choice for yourself
+17:12
+in any case.
+17:12
+That's an assumption.
+17:13
+So why would you ever sort of shut down certain choices?
+17:16
+Because, for example, in an emergency,
+17:18
+or there might be something really important
+17:19
+coming up in class where you might
+17:21
+want to use your laptop regardless of what's happening.
+17:23
+Why would you shut that down?
+17:25
+Exactly.
+17:26
+So demand for commitment is another example.
+17:30
+Yes.
+17:31
+AUDIENCE: People are also not anywhere near perfect Bayesian
+17:35
+information processors either.
+17:39
+Or as a general rule, people are pretty
+17:43
+bad at updating their beliefs based on new information.
+17:50
+And we frequently traffic in 100% and 0%
+17:53
+certainties very often, which far more often than what
+17:59
+you would expect from a Bayesian information processor.
+18:03
+FRANK SCHILBACH: Right.
+18:04
+AUDIENCE: Practically not [INAUDIBLE]..
+18:05
+FRANK SCHILBACH: Exactly.
+18:06
+So one summary of that is to say Bayes'
+18:09
+rule, a lot of this sort of updating behavior,
+18:11
+is really hard.
+18:12
+It's actually tough to do.
+18:13
+And for those of you who do statistics, math, et cetera,
+18:16
+you might be able to do that very well.
+18:18
+But in a way you're a very small share
+18:19
+of the population who actually does that well.
+18:23
+But even among those, there's a bunch of stuff
+18:27
+that's really hard to compute in your head.
+18:28
+You might be able to write it down and figure it out
+18:30
+eventually, but usually the assumption
+18:32
+is that people just do all of this stuff in their heads
+18:35
+and really complicated problems.
+18:36
+And that's sort of clearly not the case in many situations.
+18:40
+And then, of course, that's sort of one part of that sort
+18:44
+of among MIT students.
+18:46
+But then, you know, there's other populations
+18:48
+that are less educated.
+18:50
+They might not even know what Bayes' rule is.
+18:52
+They might be illiterate and so on and so forth.
+18:54
+So the assumption of people perfectly processing
+18:57
+information is even perhaps more tenuous.
+19:02
+Yeah.
+19:03
+AUDIENCE: A lot of models are usually hedonic,
+19:05
+but people usually care about what
+19:07
+other people are doing as well.
+19:08
+So for example, I may not be willing to take a class.
+19:12
+But if my friend takes a class or gets into the class,
+19:14
+then my utility would go up.
+19:16
+FRANK SCHILBACH: Right.
+19:17
+So there's two parts to that.
+19:20
+This is essentially the assumption
+19:21
+of narrowly defined self-interest and people
+19:23
+caring only about themselves or their own consumption.
+19:25
+So there's two parts of that.
+19:27
+One is you might care about your friends.
+19:28
+You might give money to your friends.
+19:29
+You might sort of help them out.
+19:30
+You might help them with homework.
+19:32
+You might help them in other situations.
+19:35
+You might send money to charity and so on and so forth.
+19:38
+So this is kind of like you care about other people.
+19:40
+And the well-being of other people
+19:42
+is in your utility function one way or the other.
+19:45
+The second part is what you already
+19:48
+discussed as well, which is kind of social influences,
+19:50
+call it, which is essentially peer effects.
+19:52
+You care a lot about what other people think about you.
+19:55
+You care a lot about what other people do.
+19:58
+People get jealous.
+19:59
+People get angry.
+20:00
+People get envious.
+20:01
+And sort of their behavior about what
+20:03
+they want at the end of the day is very volatile and malleable,
+20:07
+essentially, based on influences from others, right?
+20:10
+And that might sort of show up in all sorts of ways,
+20:14
+including in terms of peer effects.
+20:16
+People do all sorts of things because other people
+20:18
+think that's cool.
+20:20
+But it's not necessarily what's best for them
+20:23
+if they had to choose on their own.
+20:25
+OK, great.
+20:25
+So let me stop here.
+20:26
+There's a lot of other examples that we can come up with.
+20:29
+I have a few here.
+20:29
+So one is sort of limited self-control.
+20:31
+That's one of my favorite pictures about gym attendance
+20:34
+where you say, well, they seem to be
+20:36
+people who have preferences for going to the gym.
+20:39
+But then there's an escalator, and people
+20:42
+not working out so much.
+20:43
+So in some sense, something is perhaps amiss here.
+20:46
+When you look at sort of-- and this is one of my favorite
+20:49
+things to do is--
+20:50
+or not quite as-- it's a fun thing to do, but maybe not one
+20:53
+of my favorite things.
+20:56
+When you sort of Google terms, this
+20:59
+is calories or Weight Watchers or the like,
+21:02
+where you say, well, what is people's interest in googling
+21:05
+those kinds of terms over the course of a year?
+21:07
+And as you can imagine, what you see
+21:09
+are these spikes that are essentially January 1st.
+21:12
+People start sort of googling calories.
+21:15
+They start googling Weight Watchers
+21:17
+and so on and so forth.
+21:18
+And now, of course, you can sort think about some models that
+21:21
+sort of can rationalize this in some sense in saying,
+21:23
+well, January is just a good way to start a diet and so on.
+21:27
+But really the right thing to do is sort of a people,
+21:29
+on January 1st, have all the best of intentions to lose
+21:32
+weight, eat healthier, exercise more, and so on and so forth.
+21:37
+And then the year starts, the semester
+21:40
+happens and so on and so forth.
+21:41
+And the good intentions sort of fade away,
+21:45
+which is essentially limited self-control.
+21:49
+There's some interesting things about demand
+21:51
+for information, especially when it comes to health.
+21:55
+You know, every time I ask this--
+21:57
+and I've taught this class a few years so far.
+22:00
+Every time I ask this, I sort of realize how old I am.
+22:02
+Who knows Dr. House?
+22:04
+Oh, not bad.
+22:05
+So can anybody explain to me Thirteen and Dr. House
+22:08
+and what is sort of their deal?
+22:09
+And what does this have to do with demand for information?
+22:18
+So who's Thirteen?
+22:18
+Or what is her health issues?
+22:22
+AUDIENCE: She's got a genetic disease, I think.
+22:23
+FRANK SCHILBACH: Yes, she has--
+22:24
+AUDIENCE: She has, like--
+22:26
+I'm not--
+22:27
+FRANK SCHILBACH: Huntington's, yes.
+22:28
+AUDIENCE: Yeah, Huntington's.
+22:29
+FRANK SCHILBACH: Right.
+22:30
+AUDIENCE: He finds out later on.
+22:31
+FRANK SCHILBACH: Right.
+22:31
+So she has a disease, which is called Huntington's disease,
+22:34
+which we'll also talk about more in the class, which essentially
+22:38
+is a brain disease where over time
+22:41
+your brain more or less degenerates.
+22:43
+And it's a really bad condition where at age 40, 50
+22:49
+that manifests.
+22:49
+And it's a very serious condition.
+22:54
+It's a genetic disease in the sense
+22:56
+of, if your parents have that disease,
+22:58
+the chance of you having it is way,
+22:59
+way higher than in the general population.
+23:03
+There's a test for it, but there's no cure.
+23:06
+So now, the dilemma and the show then
+23:09
+comes where she essentially is thinking about getting tested.
+23:13
+And Dr. House, who in some ways very rational
+23:16
+and others not so much, essentially
+23:18
+encourages her to get that test.
+23:21
+And any rational model would say, well,
+23:24
+you should really get that.
+23:25
+Any sort of neoclassical model would say,
+23:28
+you should get that test.
+23:29
+Why should you get the test?
+23:30
+Why is that helpful?
+23:32
+AUDIENCE: More information.
+23:33
+FRANK SCHILBACH: And what's the information helpful for?
+23:35
+AUDIENCE: [? It ?] [? would update ?] [? price ?]
+23:38
+[? of action. ?]
+23:38
+FRANK SCHILBACH: Right, exactly.
+23:39
+You would say information is good.
+23:40
+Why is information good?
+23:41
+Because there's lots of important choices
+23:43
+that you might make that depend on that information.
+23:46
+You might think about how much money you want to save.
+23:49
+You think about your choices about taking
+23:52
+a vacation, about career choices, about partner choices,
+23:57
+about having children, all sorts of issues
+24:00
+about health behaviors.
+24:01
+You might sort of take better care of yourself.
+24:03
+There's all sorts of really important decisions
+24:05
+that might hinge on the fact your life will be dramatically
+24:08
+different whether you have Huntington's disease or not.
+24:12
+Now, Thirteen does not want to--
+24:14
+I think she actually does the test,
+24:15
+and then doesn't want to see the result. And why is that?
+24:20
+Yes.
+24:20
+AUDIENCE: Even if you have the condition,
+24:22
+there's no cure for the disease.
+24:23
+So it might help your quality of life if you [INAUDIBLE]..
+24:28
+FRANK SCHILBACH: So that's one view.
+24:29
+Just to view that, I think, in some sense, as I said,
+24:31
+you could make other decisions, like economic choices.
+24:33
+You could save more.
+24:34
+You could see the doctor more.
+24:35
+You could go more on vacations or whatever,
+24:37
+do fun things in life.
+24:38
+But you could say, well, maybe that's not that important.
+24:42
+But the neoclassical or the classical economics model
+24:46
+would still argue that you should get that information.
+24:48
+It wouldn't hurt you.
+24:49
+You wouldn't want to refuse it.
+24:51
+But why is she refusing it?
+24:52
+Yes.
+24:53
+AUDIENCE: I think maybe she doesn't
+24:54
+want to live the rest of her life
+24:55
+knowing she has the disease.
+24:56
+FRANK SCHILBACH: Exactly.
+24:57
+So she essentially derives utility from information,
+25:00
+if you want, from her beliefs.
+25:02
+She likes to sort of pretend to herself that she's healthy
+25:05
+or the chance of her being healthy is very high.
+25:08
+Now, under some assumptions, you might
+25:11
+want to not get tested and sort of see the result of that test.
+25:14
+Because once you have the test, if it's positive,
+25:17
+it's very hard to pretend to yourself
+25:20
+that you're healthy because there's
+25:22
+a hard test saying that.
+25:24
+Before the test, she can still sort of think,
+25:26
+try to forget about it, and try to sort of live
+25:28
+a happy life sort of until the symptoms set in.
+25:31
+But that's a clearer violation of the classical model
+25:35
+of the assumptions that I was showing you above.
+25:40
+The next part is default effects.
+25:43
+So what I'm showing over here is the fraction
+25:45
+of organ donors by country and type of default.
+25:49
+There's two types of defaults, often, for organ donations.
+25:54
+This is from a few years ago, but I think, overall, things
+25:57
+have not changed that much.
+25:59
+There's opt-in versus opt-out.
+26:01
+So in the countries on the left, essentially
+26:04
+you have an opt-in policy.
+26:05
+In a sense, if you don't do anything,
+26:07
+you're not an organ donor.
+26:08
+So you have to actively say in some form
+26:11
+or some form of declaration that you want to be an organ donor.
+26:15
+On the right, there's opt-out policies,
+26:18
+which means essentially, if you don't do anything,
+26:20
+you'll be automatically registered or viewed
+26:23
+as an organ donor.
+26:24
+You can opt out, but only if you do so,
+26:29
+you'll actually be opted out.
+26:30
+Otherwise, if there's an accident or the like,
+26:32
+you'll be viewed as an organ donor.
+26:34
+Now, what's weird about this graph?
+26:36
+Or why is this sort of potentially a violation
+26:39
+of the neoclassical or the typical economics assumptions?
+26:45
+Yes.
+26:46
+AUDIENCE: Because assuming that the people have
+26:49
+the same preference of whether they want to opt-in or opt-out,
+26:52
+then there should be the same proportion across.
+26:56
+But the difference is that the effort required
+26:59
+to make that change or the lack of indifference
+27:02
+causes there to be the imbalance between the opt-out
+27:04
+and the opt-in.
+27:04
+FRANK SCHILBACH: Right, exactly.
+27:06
+So some people in--
+27:09
+I don't want to get in trouble, but some people
+27:11
+would argue Germany and Austria is actually not that different.
+27:14
+So I'm German.
+27:14
+So some Austrians might disagree.
+27:16
+But you would say, you know, overall, Germans and Austrians
+27:19
+are not that different overall.
+27:20
+And you think, you know, their preferences in particular,
+27:21
+they might be different.
+27:22
+But their preferences for organ donations
+27:24
+are probably pretty similar across those two countries,
+27:27
+which is a reasonable assumption.
+27:28
+Second, lots of people care a lot
+27:30
+about what happens to them after they die, right?
+27:33
+So they, for whatever reasons, religious or other,
+27:35
+they might actually care a lot about,
+27:36
+at the end of the day, what happens to their body
+27:40
+and so on.
+27:40
+And that's obviously their choice to make.
+27:43
+Now, if you assume those two things,
+27:45
+then it's very hard to reconcile this picture.
+27:48
+Because, essentially, the opt-in and opt-out
+27:51
+is a very small change to make.
+27:52
+It's very simple and easy to do.
+27:55
+You just have to fill out some form.
+27:56
+Maybe it takes you an hour, maybe two.
+27:58
+You have to maybe go to some office or the like.
+28:00
+But if you really care, you could easily do it.
+28:03
+Yet you see huge differences in outcome
+28:05
+based on this very simple small change, which
+28:09
+is very hard to model or write down a model that sort
+28:12
+of rationalizes this behavior.
+28:13
+So somehow the default, sort of the way in which the decision
+28:17
+is presented, seems to really affect people's behavior
+28:20
+in a fundamental way.
+28:24
+OK, next one is GlowCaps.
+28:26
+This is help for people to take their medication, in particular
+28:30
+for the elderly, which essentially
+28:32
+is a reminder for people.
+28:35
+You can sort of program this in certain ways, like every day
+28:37
+or every few hours, GlowCaps.
+28:40
+So it's either sort of making sounds
+28:41
+or such blinking and the like and gets
+28:44
+you to take your medication.
+28:46
+And it's a very sort of simple proof of concept
+28:49
+that reminders are important and can save people's lives.
+28:51
+And people have done studies on that and so on.
+28:54
+But essentially, it's a very simple proof of concept
+28:56
+that memory is limited, right?
+28:57
+If your memory was perfect, if you could remember everything,
+29:00
+if you were a perfect information processor,
+29:03
+you would not forget about your medication,
+29:05
+especially if it's important, especially
+29:07
+if it's medication that potentially saves your life.
+29:10
+Yet we see that people's medication usage is strongly
+29:17
+affected by sort of types of policies or products
+29:20
+that can help people remember.
+29:22
+So that's essentially a rejection of perfect memory.
+29:26
+Next one is charity.
+29:28
+So if you think about people in all sorts of ways
+29:32
+seem to care about others in the sense of just giving money,
+29:36
+here's one charity that's called GiveDirectly, which
+29:39
+is a very nice charity in a sense that what it does,
+29:41
+essentially, is a very simple way of helping the poor by just
+29:46
+directly transferring money to poor countries.
+29:48
+So on the right, you see an actual recipient
+29:50
+from GiveDirectly.
+29:52
+That person has a phone.
+29:53
+They're sort of a mobile phone based transfers
+29:56
+where, essentially, you can send money
+29:57
+to people with mobile phones.
+30:00
+So if you decided now to give $100 to that person--
+30:04
+it could be that person or a similar person--
+30:06
+95 of those or 90 of those dollars would then, in fact,
+30:09
+arrive at the cell phone of that person.
+30:12
+Now, why are people doing this?
+30:14
+Presumably, because they care about others
+30:16
+one way or the other.
+30:18
+It could be either that, in some sense, that's
+30:20
+part of the utility function.
+30:21
+Just donating money to others makes you happier.
+30:23
+And that's essentially a way in which you improve your being.
+30:26
+You just have others well-being in your utility function.
+30:29
+Or it could be things like what we said previously.
+30:31
+It could you sort of think it's appropriate thing to do.
+30:34
+Maybe other people do.
+30:35
+It's an important thing to do.
+30:36
+Maybe you can tell your friends about it
+30:37
+and so on and so forth.
+30:39
+But one way or the other, people give lots of money
+30:40
+to charity, which in some sense says, one way or the other,
+30:43
+you must care about others overall.
+30:45
+So others are in your utility function.
+30:50
+So now, attention, if you have seen this before,
+30:53
+don't tell your friends about it.
+30:55
+Here's a simple attention test that I want you to do.
+31:00
+What's interesting about this is, in some ways,
+31:03
+you might have seen this before.
+31:04
+Some of you may have seen the gorilla before.
+31:07
+Who didn't see the gorilla?
+31:10
+That's OK.
+31:10
+I didn't see it either.
+31:11
+But some people have seen it before.
+31:13
+There's a bunch of experiments that people
+31:15
+have done that essentially show that, often, a large fraction
+31:18
+of people don't see this gorilla.
+31:20
+And there's various ways in which people
+31:22
+do other types of experiments.
+31:24
+There's types of experiments where essentially people,
+31:27
+they go to some bank teller.
+31:28
+The bank teller says, I'm going to go away and then comes back.
+31:31
+And then there's a different person who comes back,
+31:33
+and people don't notice.
+31:34
+There's various versions of that.
+31:36
+And so what's interesting about this in some sense is--
+31:39
+so A, it proves, in some ways, that attention is limited.
+31:42
+You just focus your attention on some things and not others.
+31:46
+And you might miss important things.
+31:48
+Now, that's OK in some ways.
+31:50
+There's sort of a version of that that says, well,
+31:52
+it might be sort of rational inattention.
+31:54
+In some sense, you focus on the important things in life.
+31:57
+And you might miss some things, and that's OK.
+31:59
+In some sense, I asked you, or the video asked you,
+32:01
+to count the number of passes.
+32:03
+So in some sense, the gorilla is irrelevant.
+32:05
+And that's true in this case.
+32:07
+But in many other cases, people might sort of not
+32:09
+rationally pay attention.
+32:10
+They might sort of miss some really important things
+32:12
+in their lives in part because they're
+32:15
+distracted, in part because they don't want
+32:17
+to pay attention and so on.
+32:19
+And some strand of behavioral economics
+32:22
+which we'll talk about is sort of when
+32:25
+people do not pay attention and then make
+32:28
+mistakes because of that.
+32:32
+OK.
+32:33
+So I could go on and on with lots of different examples.
+32:36
+But the bottom line here is that most researchers in psychology
+32:39
+economics believe that the classical model of behavior,
+32:43
+sort of the homo economicus, is too extreme in various ways.
+32:47
+That person is too selfish, too rational, and too willful.
+32:51
+And in some ways, we want to kind of understand
+32:54
+how relaxing some of these assumptions
+32:56
+might make economic models more realistic.
+32:59
+Now, in some sense, no economist would, in fact,
+33:02
+argue that the assumptions of the standard models
+33:04
+are exactly correct.
+33:05
+The questions are, are these deviations important?
+33:08
+Do they actually matter for something
+33:09
+important in explaining people's behavior?
+33:11
+And which of those assumptions or deviations actually matter?
+33:15
+And that's kind of the name of the game here.
+33:18
+In fact, when you talk to cognitive scientist,
+33:22
+psychologist, et cetera, they will tell you the world
+33:26
+is full of cognitive biases.
+33:28
+And you might not be able to read this.
+33:30
+And that's kind of the point.
+33:31
+There's so many different things in which we are biased.
+33:34
+In some sense, every choice that we make
+33:35
+or any things that we do, there's
+33:36
+lots of biases that interfere with people's choices.
+33:39
+And almost any choice you can think of
+33:40
+or any behavior they can think about,
+33:42
+there will be psychology or other experiments
+33:44
+showing that people do not behave perfectly.
+33:48
+Now, the key question then is, which of those assumptions
+33:54
+are important?
+33:55
+And which of those violations of assumptions should we focus on?
+33:59
+And for that, I want to step back a little bit
+34:01
+and say, OK, what is actually a model?
+34:02
+What are economic models trying to do?
+34:04
+And so what is a model?
+34:05
+A model is a simplified representation of the world.
+34:09
+And we know, in some sense, that the assumptions of the models
+34:12
+are not true.
+34:13
+They're sort of supposed to be approximately true and exactly
+34:16
+false.
+34:18
+So when you think about used models of the Earth,
+34:20
+in some sense, they're flat, spherical, ellipsoid,
+34:22
+and so on and so forth, models.
+34:24
+Now, good models do not account for bumps and grooves
+34:28
+and so on.
+34:28
+A perfect replica of the Earth is not a useful model to use.
+34:32
+You kind of want to simplify and capture
+34:34
+the essence of what's important.
+34:37
+So now, then what's a good model?
+34:38
+Well, a good model-- and you can read a bit about this in Gabaix
+34:41
+and Laibson's paper.
+34:42
+A good model is supposed to be simple.
+34:44
+It's supposed to be easy to work with and tractable.
+34:46
+So in some sense, you have only a few variables,
+34:48
+a few things that matter.
+34:51
+It's conceptually insightful in the sense
+34:54
+that it focuses on important things.
+34:56
+It tells you about behavior that we really
+34:57
+care about and important ideas.
+34:59
+It's generalizable in a sense that, ideally, we
+35:02
+are trying to look for some behaviors that are generally
+35:06
+in some sense.
+35:06
+So if I can just explain you one simple choice in one domain
+35:10
+and write a model about it, but that model
+35:12
+doesn't apply for anything else, that's
+35:14
+not a good model to work with.
+35:16
+The model is supposed to be falsifiable in a sense
+35:19
+that we can actually test them.
+35:20
+And that's kind of what we do in experimental and behavioral
+35:22
+economics.
+35:23
+We try to test people's theories and then empirical work
+35:26
+and then sort of falsify or reject models that are wrong
+35:30
+and sort of accept or do not reject
+35:33
+models we think are better.
+35:36
+There's supposed to be empirical consistency in a sense of,
+35:38
+if I explain one behavior, I should also
+35:40
+explain this over time or in different domains.
+35:42
+And we should be able to make good predictions
+35:44
+for people's behavior.
+35:47
+Now, are the assumptions of the standard models
+35:50
+true for most people?
+35:51
+The answer is no.
+35:53
+But the key insight here, the key properties of good models,
+35:57
+is simplicity.
+35:58
+So in some sense, assuming perfect rationality,
+36:01
+selfishness and willpower is actually a simple thing
+36:04
+to do in some sense.
+36:05
+The reason why economists have made those assumptions
+36:08
+to start with is not necessarily because they thought
+36:10
+people are perfectly rational or that there
+36:13
+are not these psychological issues going on.
+36:16
+The reason is actually simplicity.
+36:18
+It's an easy thing to do.
+36:19
+You model how you think people should behave
+36:21
+and how they behave perfectly.
+36:24
+And making some of these models sort of richer
+36:27
+in their psychology is actually complicated
+36:29
+and makes the models more complex and harder to analyze.
+36:32
+So that is just to say, well, then the question is,
+36:35
+can we find some assumptions of economics?
+36:37
+Can we make them more realistic in a tractable way?
+36:39
+In a sense, can we find key things
+36:41
+that we change that keep the models tractable
+36:45
+while then also explaining important things better
+36:47
+than we can before?
+36:48
+So it's not about just taking all sorts
+36:50
+of psychological issues that might be going on
+36:52
+and say, well, economic assumptions are wrong
+36:54
+or models of economics are wrong or the assumptions of those
+36:58
+are wrong.
+36:59
+We know that these assumptions are wrong.
+37:01
+The question is, can we make somewhat simple assumptions
+37:04
+or improvements of those assumptions
+37:06
+based on insights from psychology
+37:07
+and other fields that help us improve those models
+37:10
+and then make better predictions and all
+37:13
+of that in a tractable way?
+37:15
+So now, this is very important here.
+37:17
+A good behavior economist or a good student in this class
+37:20
+is also a good economist.
+37:22
+Behavioral economics is not sort of trying
+37:24
+to replace standard economics.
+37:26
+So I don't want you to go to my colleagues
+37:28
+and say, you know, 1401, 1402, and so on, this is all garbage.
+37:31
+Frank is telling you we do things differently.
+37:34
+In fact, you very much need to know those kinds of things
+37:36
+from standard economics to understand
+37:38
+what the assumptions are and how to best to deviate from that.
+37:42
+And so such then, key principles of mainstream economics
+37:47
+continue to apply.
+37:49
+Decision makers are still highly sophisticated.
+37:51
+Markets and incentives matter.
+37:53
+They, in fact, play a key role in shaping behavior.
+37:57
+And markets allocate resources well most of the time.
+38:00
+The question is, can we sort of focus on important deviations
+38:03
+and try to fix those?
+38:06
+And then, again, sort of methodological principles
+38:08
+still apply.
+38:09
+Use observational experimental data.
+38:11
+Mathematical models are good and so on and so forth.
+38:14
+And ideally, models would sort of
+38:16
+finesse the special case of perfect
+38:18
+rationality or perfectly sort of standard economic models.
+38:21
+And they try to build in some parameters that
+38:23
+deviate from that and try to understand
+38:25
+can we make better predictions.
+38:27
+And then so, often, prices are actually
+38:30
+the most important aspects of choice.
+38:31
+Here's one experiment by Ito et al.
+38:33
+that try to essentially sort of change people's energy usage
+38:36
+and so on.
+38:37
+And they have two treatments.
+38:38
+One is called moral suasion, which
+38:40
+essentially is telling people--
+38:42
+sort of appealing to their morals in some ways.
+38:44
+And the other one is essentially just financial incentive,
+38:47
+straight up changing the price of people's choices.
+38:49
+And what you see in this experiment essentially
+38:51
+is there's, in red, you have the impact.
+38:55
+These are all treatment effects over time comparing a treatment
+38:57
+group and a control group.
+38:59
+And you see, in red, the treatment effects
+39:01
+of the incentives.
+39:02
+And you see these are relatively large and persist over time.
+39:05
+And you see the treatment effects of the moral suasion
+39:07
+treatment, which happens to be reasonably large to start with,
+39:11
+but essentially just goes away.
+39:13
+What did we learn from that?
+39:14
+We've learned from that prices matter.
+39:16
+And maybe in this case, moral suasion
+39:18
+is just not that important.
+39:19
+And that's perfectly fine.
+39:20
+We're trying to identify situations or cases
+39:23
+where some of the underlying psychological issues
+39:26
+are important.
+39:27
+And we've learned from an experiment that, in some cases,
+39:30
+it doesn't apply.
+39:31
+Well, so be it.
+39:32
+Then we should focus on other cases
+39:33
+where the psychological issues are more important.
+39:38
+OK.
+39:38
+So then what's sort of our broad approach to each topic?
+39:44
+We're trying to sort of start with an intuitive, empirical,
+39:46
+and experimental examples how people
+39:49
+behave in some situations.
+39:51
+We try to think about their motivations,
+39:52
+try to see about how they make choices and behaviors
+39:55
+and how they behave in certain situations.
+39:57
+And then we're going to try and sort of model this
+39:59
+in a more precise way and try to consider
+40:01
+how the modeling of that perhaps deviates
+40:03
+from the neoclassical or the classical model of economics.
+40:07
+Some other times, you also just start
+40:09
+from the classical model of economics,
+40:10
+look at the predictions, and say, well, can we reject that?
+40:13
+Or do we make certain predictions
+40:14
+that are just not true?
+40:15
+And then say, can we sort of improve
+40:17
+those types of assumptions?
+40:18
+And then, overall, we're trying to think about then
+40:20
+how these hypotheses or deviations might
+40:23
+be able to explain how people behave in markets
+40:25
+and what choices they make and how, perhaps, we
+40:27
+can think about policies that might affect the people's
+40:30
+well-being, their welfare, or any other consequences.
+40:35
+Any questions so far?
+40:42
+OK.
+40:43
+So now, I want to give you one very simple, in some sense,
+40:47
+stylized example which sort of demonstrates a little bit what
+40:50
+sort of the neoclassical economic standard
+40:54
+economic assumptions are and how sort of enriching
+40:57
+a model with psychological considerations
+41:00
+might be more powerful.
+41:02
+So when you think about laptops in class,
+41:05
+what are sort of standard economic considerations?
+41:09
+Should you allow laptops?
+41:10
+Should there be laptops in class?
+41:11
+Is that a good thing or a bad thing?
+41:12
+Or what do you think about that?
+41:19
+And now, I'm asking for standard, non-psychological
+41:22
+issues, just saying, if you went to a classical economist
+41:25
+and say, should we allow laptops in class,
+41:27
+what would be considerations for that?
+41:30
+Yeah.
+41:31
+AUDIENCE: Externalities-- if you're distracting
+41:33
+people who are around you?
+41:34
+FRANK SCHILBACH: Yes.
+41:35
+So you could call that psychological or not.
+41:40
+But essentially, it could distract people essentially.
+41:42
+And externalities tend to be sort of, very
+41:46
+much in classical economics-- essentially, if you smoke,
+41:49
+it affects others.
+41:49
+Similarly, if you had a laptop, it might affect others.
+41:52
+It's a little bit sort of in the middle
+41:53
+between psychological and economic considerations.
+41:56
+Because in some sense, if somebody next to you
+41:59
+would use a laptop, then I would just say, well,
+42:01
+why don't you just focus on class anyway?
+42:03
+You should be able to just ignore that.
+42:05
+But setting that aside that exactly externalities
+42:07
+are surely one considerations that we have.
+42:10
+What's the pro-side?
+42:11
+Or why would we allow laptops?
+42:13
+What's good about laptops in class?
+42:15
+Yeah.
+42:16
+AUDIENCE: It could just be efficient for taking notes.
+42:18
+Some people might need to use them.
+42:20
+Some people may are dyslexic, stuff like that.
+42:24
+So it's just good.
+42:25
+FRANK SCHILBACH: Exactly.
+42:26
+It's a useful technology to take notes.
+42:28
+And you might just be better at that
+42:30
+or might be more comfortable.
+42:31
+It's easier for you to do.
+42:32
+Maybe it also saves some paper or whatever.
+42:35
+What else are laptops good for?
+42:37
+Yeah.
+42:38
+AUDIENCE: More choice is just always better.
+42:39
+So if each person has their laptop,
+42:41
+they can choose what's better for them to pay attention--
+42:43
+FRANK SCHILBACH: Yes, exactly.
+42:44
+If you are so inclined and want to watch football
+42:46
+from yesterday, the replay and so on, if you prefer that
+42:49
+and that's good for you, you know,
+42:51
+who should be stopping you, right?
+42:52
+And so in some sense, laptops are useful for note taking.
+42:59
+They're also useful for non-class activities.
+43:02
+And as you say, each student should
+43:03
+be able to choose for themselves what's good.
+43:06
+And that may involve paying attention or not.
+43:12
+Now, what are sort of some psychological considerations?
+43:15
+We had one of them, which essentially
+43:16
+distracting others, which essentially is the externality.
+43:19
+What else?
+43:20
+Yeah.
+43:21
+AUDIENCE: Temptation and not valuing your future learning?
+43:24
+FRANK SCHILBACH: Right, exactly.
+43:26
+You might sort of have all the best
+43:28
+intentions of taking notes, what I said previously.
+43:31
+But then, you know, it gets a little dull
+43:32
+and boring at minute 40.
+43:34
+And you might sort of be inclined to sort think
+43:36
+about other stuff and sort of start
+43:38
+surfing an internet or the like or start chatting or whatever.
+43:42
+That's sort of essentially limited self-control one
+43:44
+way or the other.
+43:45
+Yeah.
+43:45
+AUDIENCE: Yeah.
+43:47
+So I think even if you don't fall into the temptation,
+43:50
+you kind of have to spend energy resisting the temptation
+43:52
+and that might kind of distract you.
+43:54
+FRANK SCHILBACH: Right.
+43:55
+So there's some cognitive resources
+43:56
+potentially from that.
+43:59
+That's a very nice observation.
+44:00
+Exactly.
+44:01
+That also might be true.
+44:02
+There's another part to that, which
+44:04
+is people tend to overestimate how much they can multitask.
+44:07
+And there's a large number of experiments
+44:10
+that say, well, I'm actually paying attention.
+44:12
+I'm just sort of reading some other stuff.
+44:14
+I'm chatting with my friend.
+44:16
+And people actually think they pay attention, and they learn.
+44:19
+Trust me, they do not.
+44:20
+So essentially, there's a large, large literature on people
+44:24
+thinking that they can multitask when, in fact, they cannot.
+44:26
+And this is a very human thing to do.
+44:28
+You might think you can study for an exam by watching TV.
+44:31
+Chances are you're not studying very well.
+44:34
+So that's essentially some form of overconfidence.
+44:39
+Right.
+44:40
+And then there's another part, which
+44:41
+is a sort of somewhat different psychological consideration,
+44:45
+which is people tend to not like hard paternalism, as in,
+44:48
+if you sort of--
+44:49
+we talk about this at the very end when we talk about policy.
+44:52
+People don't like certain hard rules
+44:54
+about you're allowed to do this, or you
+44:55
+don't allow to do x or y.
+44:57
+You have to come to class or whatever.
+44:58
+People tend to not like that.
+45:00
+That's more another sort of consideration
+45:02
+if you think about what is the right policy to do.
+45:07
+Now, what policy solutions could we do?
+45:09
+What laptop policies have you seen?
+45:10
+Or how do you think about them?
+45:17
+Maybe somebody else?
+45:19
+Yes.
+45:20
+AUDIENCE: I haven't seen it, but let the people with laptops
+45:22
+sit in the back.
+45:23
+FRANK SCHILBACH: Yes.
+45:24
+You could do that.
+45:26
+Yeah.
+45:27
+And sort of that's kind of minimizing the externality
+45:30
+potentially.
+45:32
+It's not really helping with self-control, I guess, right?
+45:35
+Because particularly, if you sit in the back,
+45:37
+nobody sees what you're doing.
+45:40
+And you might be so inclined to do all sorts of things.
+45:43
+Yes.
+45:44
+AUDIENCE: I've had professors say a hard no on laptops,
+45:47
+but if you have special needs or if you
+45:49
+think you're a special case, you can
+45:50
+tell the professor [INAUDIBLE].
+45:52
+FRANK SCHILBACH: Right.
+45:53
+So that's sort of like hard paternalism
+45:55
+with some exceptions potentially.
+45:59
+Yeah.
+46:00
+AUDIENCE: I've seen only devices that
+46:03
+are flat on the table allowed for [INAUDIBLE]..
+46:06
+FRANK SCHILBACH: For note-taking, yeah.
+46:09
+AUDIENCE: I've seen TAs sitting in the back
+46:12
+and keeping track of class participation.
+46:15
+So if they see you doing something not academic,
+46:18
+they could technically ding you for it.
+46:20
+FRANK SCHILBACH: Yeah.
+46:21
+That's what they're for.
+46:22
+No.
+46:23
+No.
+46:26
+Anything else?
+46:28
+AUDIENCE: I've seen classes where you're just
+46:30
+allowed to use your laptop because, I guess,
+46:31
+you're an adult. And you're responsible for letting
+46:33
+you learn.
+46:34
+FRANK SCHILBACH: Right, exactly.
+46:35
+That's sort of laissez-faire and saying
+46:36
+you know what's best for you.
+46:37
+In some sense, since this is sort
+46:39
+of a psychology and behavioral class,
+46:42
+I tend to disagree with some of those assumptions.
+46:47
+But, yes, exactly.
+46:47
+That's laissez-faire.
+46:51
+Any other thoughts?
+46:57
+OK.
+46:57
+So then here they are.
+46:58
+So there's laissez-faire.
+47:00
+There's educational intervention which essentially is providing
+47:02
+people information about laptops or what
+47:06
+laptops do for learning.
+47:08
+There's some experiments I'll show you in a second.
+47:10
+Educational interventions tend to actually
+47:12
+not work particularly well.
+47:13
+So essentially, just giving people information
+47:15
+tends to not change behavior often
+47:17
+in the way we'd like to do that.
+47:19
+You could tax laptop use.
+47:20
+You say, it's costly to, but that
+47:22
+would be the typical sort of public economic sort
+47:24
+of solution.
+47:24
+I think I'm not allowed to take money from you guys.
+47:27
+So I might not do that.
+47:29
+You could ban laptops.
+47:32
+That was a previous suggestion to say except for students
+47:34
+with medical need.
+47:36
+You could make a non-laptop section the default
+47:38
+and let students opt out or opt in depending on that.
+47:42
+It's essentially saying, the default choice
+47:44
+is one, essentially no laptops.
+47:46
+But you can opt into that by emailing to a TA
+47:50
+and then use it in a certain section.
+47:51
+We'll talk about, in the problem set, a little bit why
+47:54
+that might be a good idea.
+47:55
+You could also set up an active choice between the laptop
+47:58
+and the no laptop sections.
+48:00
+So here's the educational interventions.
+48:03
+The evidence-- and there's very clear evidence
+48:05
+from various settings that shows that laptops in class
+48:07
+are not good for learning on average.
+48:10
+There's a very nice article by Susan Dynarski in The New York
+48:13
+Times.
+48:13
+We'll put this online as well that you could read.
+48:15
+But essentially, one of these studies
+48:17
+is a randomized controlled trial that,
+48:19
+actually, an MIT grad student, a former MIT grad student had
+48:21
+done, in an intro econ class.
+48:24
+This is Carter et al.
+48:25
+And essentially what they find is
+48:26
+that allowing computers in class reduced test scores
+48:29
+by 0.18 standard deviations.
+48:31
+That's quite a large number.
+48:33
+That's essentially saying they did randomize across classes,
+48:36
+like at the classroom level, whether they allowed laptops
+48:39
+in class or not.
+48:40
+Interestingly, they found negative effects
+48:42
+both of unconstrained laptops, like on any laptop use,
+48:46
+but also the flat tablet solution.
+48:48
+So even the flat tablet solution was worse
+48:51
+than sort of the note-taking with pen and paper.
+48:54
+You know, and there's a bunch of evidence
+48:55
+that sort of shows that.
+48:57
+So in this class, what we're going
+48:58
+to have a sort of a version of an opt-in policy, which is
+49:01
+there's going to be a laptop section starting
+49:03
+next class, which is going to be in the front on one
+49:04
+side of the class.
+49:05
+The reason being we're trying to sort of minimize externalities.
+49:09
+It's in the front, not in the back.
+49:11
+The reason being that, if you're in the very back,
+49:14
+then there's no supervision.
+49:16
+I'll, I guess, ask some TAs to sit sort of in the back.
+49:19
+If there's too much other activities going on,
+49:22
+maybe there won't be a laptop section anymore.
+49:24
+Anyway, there will be sort of considerations
+49:26
+about that in the problem set.
+49:28
+But the point of all of that is to say,
+49:29
+if you just had the standard economic considerations,
+49:33
+you would make certain policies on very sort
+49:35
+of simple considerations by missing important facts.
+49:38
+And that might be sort of the psychological externality.
+49:40
+It might be the self-control problems, the overestimation
+49:44
+of people's ability to multitask and so on and so forth.
+49:46
+And all of those things might sort of
+49:48
+interfere with people's optimal choices.
+49:50
+And that makes certain more paternalistic policies
+49:54
+potentially more promising.
+49:56
+But again, in the problem set, you'll think about some
+49:58
+of these solutions.
+50:01
+Any questions on the laptops?
+50:02
+Yes.
+50:03
+AUDIENCE: I might be thinking of a different study,
+50:05
+but if this is the same one, I got
+50:08
+that, in their other classes, they previously were not
+50:11
+allowed to use laptops.
+50:12
+So it might be that they had not optimized themselves
+50:17
+for laptop usage during class.
+50:20
+FRANK SCHILBACH: That's interesting.
+50:21
+So I think there are several studies that show that.
+50:24
+I don't know the details on that.
+50:27
+But if you can send that to me, I'm happy to look at that
+50:31
+and reconsider.
+50:32
+I think my view overall is that sort of the existing evidence
+50:34
+essentially shows laptops are bad.
+50:37
+Since I'm interested in your learning,
+50:40
+that's what I go with.
+50:41
+But I'm happy to be educated.
+50:44
+I'll try and put the slides online always the night
+50:48
+before in case you want to print them out or look at them
+50:50
+or whatever during class.
+50:53
+You're welcome to do that.
+50:56
+OK.
+50:56
+So then let me tell you very briefly
+50:58
+about different topics of the class
+51:01
+and what we're going to cover.
+51:03
+So first, we're going to have an introduction
+51:05
+and overview of today's introduction lecture.
+51:07
+The overview will be on Wednesday,
+51:10
+which will providing you an overview of what
+51:12
+the different topics are and how to think about them
+51:15
+and what evidence do we actually have.
+51:17
+So I was kind of a little bit handwavy
+51:18
+in a sense of showing you lots of flashy pictures of people
+51:21
+misbehaving.
+51:22
+But in fact, I'm going to show you some more
+51:25
+sort of rigorous evidence that we have that, in fact,
+51:27
+some of the assumptions of the classical model
+51:30
+are violated and sort of how we think about them
+51:33
+and how we might sort incorporate them
+51:35
+into economics.
+51:36
+So that's going to be an overview on Wednesday.
+51:38
+Then we're going to talk a lot about preferences.
+51:40
+You can think about essentially, when people make choices,
+51:44
+there's a utility function.
+51:46
+And sort of one set of behavioral economics issues
+51:49
+are changes to the utility function.
+51:51
+This might be time preferences and people's self-control,
+51:55
+which we already discussed.
+51:56
+It might be risk preferences, how people think about risk,
+51:58
+how they think about gains and losses
+52:00
+and how their preferences are reference-dependent.
+52:03
+This is what a student was saying earlier about how
+52:07
+you evaluate something might depend
+52:09
+a lot on your expectation of that outcome as opposed
+52:12
+to just the outcome itself.
+52:15
+Then we're going to talk quite a bit about social preferences.
+52:17
+This is sort of like how much we weigh
+52:21
+others' utility and our utility function
+52:25
+or their consumption and our utility function.
+52:28
+We'll do some experiments in class
+52:30
+on that, which should be a lot of fun,
+52:32
+and then discuss various issues about,
+52:34
+A, how much people care about others
+52:35
+and how they're affected by others'
+52:37
+behavior and social influences.
+52:39
+So that's kind of the first half of the class broadly
+52:42
+about changes in people's preferences.
+52:45
+Then we're going to talk more about beliefs broadly
+52:48
+speaking and sort of how people view information in the world.
+52:53
+We talk a little about emotions, what's
+52:55
+called projection and attribution bias.
+52:57
+These are issues about, for example,
+52:59
+when people are hungry or tired, they
+53:00
+might make quite different choices.
+53:03
+And so that might affect their preferences.
+53:06
+But it might also affect their beliefs in some sense.
+53:09
+If you think about how you're going to behave,
+53:10
+if you're hungry right now, it's very hard for you
+53:12
+to believe or think about that you might not
+53:15
+be hungry in the future.
+53:17
+This is sort of the classical example is
+53:19
+shopping on an empty stomach.
+53:21
+There's lots of different applications of that.
+53:23
+There's people buy convertibles when it's sunny
+53:25
+and then return them when it rains.
+53:29
+But there's also much more serious issues,
+53:30
+in particular things like depression.
+53:32
+For example, when people are depressed,
+53:33
+it's very hard for them to think about how
+53:36
+it might feel when they're not depressed anymore
+53:38
+in the future.
+53:39
+So we'll talk about sort of projection and attribution
+53:41
+bias, which is kind of these biases
+53:42
+and how to think about people states of the world.
+53:45
+How about limited attention, that people
+53:47
+sort of don't pay attention to certain things
+53:49
+in the world and sort of how that might affect people's
+53:51
+behavior, how we might sort of exploit that potentially
+53:53
+if we're taxing them or how we might sort of direct
+53:55
+their attention to certain things
+53:56
+and might improve their behavior?
+53:58
+Similarly, then we talk about beliefs and learning.
+54:01
+This is kind of like what information
+54:03
+do they have available--
+54:04
+A, how they update their beliefs when they get information.
+54:08
+And are they able to process information well?
+54:10
+B, is there demand for information?
+54:12
+Do people get utility from beliefs?
+54:14
+This is what I was talking about like health
+54:16
+behaviors or the health information where people might
+54:18
+have motivated beliefs in the sense
+54:20
+that they like to believe certain things when,
+54:24
+in fact, they're not true in part
+54:26
+because it makes them happy or in part because they
+54:28
+want to be right about something or their party or whatever.
+54:32
+We'll talk a little about augmental accounting,
+54:34
+which is people tend to sort of narrowly bracket their choices.
+54:37
+They might sort of have certain accounts in their behavior
+54:40
+and decide sort of separately as opposed to aggregating
+54:43
+their behavior as a whole.
+54:45
+And that's sort of an issue that's
+54:47
+less researched, but quite interesting overall.
+54:50
+Then we're going to move towards sort
+54:52
+of more radical deviations, if you want,
+54:54
+from the standard model, which is things malleability
+54:57
+and accessibility of preferences,
+54:58
+which is to say people might not actually know what they want.
+55:01
+They might not even understand what their preferences are
+55:03
+or their preferences are easily manipulable.
+55:06
+I can sort make you choose A or B or A versus B or B versus A,
+55:10
+depending on what kind of situation I put you in.
+55:13
+And you might not even notice that I'm doing that.
+55:17
+And that makes things a lot trickier.
+55:18
+Because then, in some sense, it's
+55:20
+much harder to sort of say should
+55:22
+the government or any sort of other policy maker
+55:24
+choose A or B if we don't even know
+55:25
+what people's preferences are, when people don't even know
+55:28
+what their own preferences are?
+55:29
+We're going to talk about happiness and mental health.
+55:31
+Just kind of broadly speaking, what makes people happy?
+55:33
+And can we think about that, in particular, sort
+55:35
+of financial choices and others?
+55:37
+I'll tell you a little bit about some
+55:39
+of the work on mental health that I
+55:40
+have been doing, thinking about kind of how mental health might
+55:43
+affect economic behaviors and choices
+55:46
+and, in part, how people's demand for mental health
+55:48
+interventions might be shaped by influences of others.
+55:52
+We're going to talk about gender and racial discrimination,
+55:56
+which sometimes there's sort of classical and neoclassical
+55:59
+models of discrimination.
+56:00
+But we, in particular, think about sort
+56:02
+of issues of discrimination that are sort of not
+56:04
+rational in the sense of think about unfair, in some sense,
+56:08
+discrimination.
+56:10
+Finally, we're going to talk about sort
+56:11
+of policy and paternalism.
+56:14
+One broad issue is about-- and this goes back
+56:16
+to malleability and inaccessibility of preferences,
+56:19
+which is essentially ways in which choices
+56:22
+can be affected through frames, defaults, and nudges.
+56:26
+And sometimes I say, I can manipulate your choice
+56:28
+architecture in certain ways that
+56:30
+make you choose certain things.
+56:32
+You know, I might sort of send you letters to do your taxes.
+56:35
+I can sort of frame or set certain defaults
+56:39
+for organ donations or for savings choices and the like.
+56:43
+And that might have profound effects on people's behavior.
+56:47
+Once we go through that in a sense of showing
+56:49
+you some evidence that it's possible to do that, we're
+56:52
+going to talk a little bit about policy and paternalism
+56:54
+in a sense of say, OK, now, if I know I can change
+56:57
+your behavior in certain ways, what kinds of policies
+57:00
+should we do?
+57:01
+And should we, in fact, do that?
+57:02
+Or should we tax people?
+57:04
+Should we set certain frames and defaults?
+57:07
+And you know, are we potentially making
+57:09
+some people worse off while making some people better
+57:11
+off by doing these kinds of policies?
+57:14
+There's often also some ethical issues associated with that.
+57:17
+And then, finally, I'm going to talk about poverty.
+57:19
+This is sort of mostly the research that I do
+57:23
+and thinking about poverty issues
+57:25
+through the lens of psychology.
+57:27
+Again, I'll tell you a little bit about the work I do myself.
+57:30
+Partially, we get to talk a little bit
+57:32
+about so how financial constraints or just thinking
+57:35
+about money affects people's behavior and then, second, how
+57:38
+others' issues related to poverty
+57:40
+might shape people's choices, decision making,
+57:45
+and their labor market outcomes, earnings, and so on
+57:48
+and where there's potentially something
+57:50
+that you might want to call a psychological or behavioral
+57:53
+poverty trap.
+57:55
+Any questions on these topics?
+58:03
+OK.
+58:03
+So then readings for next time, this is Wednesday.
+58:06
+Please read-- there's a paper on the course website by Matthew
+58:10
+Rabin, who is one of sort of the all-stars
+58:14
+in behavioral economics.
+58:16
+20 years ago, he wrote a very useful perspective
+58:19
+on psychology and economics that sort of discusses
+58:21
+a lot of the issues of behavioral economics,
+58:23
+how to think about that.
+58:25
+Again, read sections one and two.
+58:28
+We're not going to test you specifically
+58:29
+on very specific things, but you should sort of
+58:31
+be able to sort of remember, at least roughly, what's
+58:35
+in that paper.

@@ -1,0 +1,56 @@
+﻿segment_id,merged_segment_id,t_start,t_end,merged_duration_sec,text,merged_word_count,source_segment_ids,n_source_segments,frames,valid_gaze_frames,blink_count,valid_gaze_pct,gaze_nx_mean,gaze_ny_mean,video_id,merge_reason
+1,1,500.0,505.0,5.0,"heart starts to pump. Your sweat glands start to sweat, because you go, this is dangerous.",16,0|1|2,3,0,0,0,,,,pilot_006,sentence_end
+2,2,505.0,508.0,3.0,This is scary. Here comes my body. That would be the intuitive one.,13,3|4|5,3,0,0,0,,,,pilot_006,sentence_end
+3,3,508.0,511.0,3.0,My heart is pounding because I feel afraid.,8,6,1,0,0,0,,,,pilot_006,sentence_end
+4,4,511.0,518.0,7.0,"Interestingly, you can reverse the order and find some things that are better explained that way.",16,7|8,2,0,0,0,,,,pilot_006,sentence_end
+5,5,518.0,521.0,3.0,"It's sometimes nice, sometimes people will say, oh my gosh.",10,9,1,0,0,0,,,,pilot_006,sentence_end
+6,6,521.0,525.0,4.0,"Everything in psychology is so obvious. For some reason, they always say, my grandmother would have known it.",18,10|11|12,3,0,0,0,,,,pilot_006,sentence_end
+7,7,525.0,527.0,2.0,I don't know why they pick that example.,8,13,1,0,0,0,,,,pilot_006,sentence_end
+8,8,527.0,530.0,3.0,Show us something that science only can tell you.,9,14,1,0,0,0,,,,pilot_006,sentence_end
+9,9,530.0,535.0,5.0,So here's a very clever reversal from William James and also Lange.,12,15|16,2,0,0,0,,,,pilot_006,sentence_end
+10,10,535.0,545.0,10.0,They reversed it. They said that first comes the bodily response to the situation and second comes your mind interpreting your,21,17|18|19,3,0,0,0,,,,pilot_006,max_duration_sec
+11,11,545.0,551.0,6.0,body's primary response. The exact opposite order of why we feel as we do.,14,20|21,2,0,0,0,,,,pilot_006,sentence_end
+12,12,551.0,559.0,8.0,"""We feel sorry because we cry, angry because we strike, afraid because we tremble, and not that we strike, cry, or tremble because we are sorry, angry, or fearful. "" He sees",31,22|23|24,3,0,0,0,,,,pilot_006,max_duration_sec
+13,13,559.0,568.0,9.0,"the exact opposite. Here it says first comes an emotion that's shaking your body in some way, and then comes to your mind saying, aha, I'm afraid--",27,25|26|27|28,4,0,0,0,,,,pilot_006,max_duration_sec
+14,14,568.0,575.0,7.0,"pretty fast-- or I'm happy or whatever. Here's some examples, because you could think, OK, yes, you can cleverly reverse them.",21,29|30|31|32,4,0,0,0,,,,pilot_006,max_source_segments
+15,15,575.0,579.0,4.0,But is there any science to suggest that in some cases that relationship does reverse?,15,33|34,2,0,0,0,,,,pilot_006,sentence_end
+16,16,579.0,581.0,2.0,So here's what people did. And I'll show you a picture for this.,13,35|36,2,0,0,0,,,,pilot_006,sentence_end
+17,17,581.0,588.0,7.0,"They said, how can peripheral bodily events, things on sort of the edge of our bodies, influence the emotions we feel inside?",22,37|38|39,3,0,0,0,,,,pilot_006,sentence_end
+18,18,588.0,595.0,7.0,So they would have people do things like hold a pencil tightly between their teeth and-- look at that pencil.,20,40|41|42,3,10,10,0,100.0,0.4917464359602672,0.46443394775263885,pilot_006,sentence_end
+19,19,595.0,598.0,3.0,They're not told to smile. They're just told to keep that pencil there.,13,43|44,2,15,15,0,100.0,0.4893470379230017,0.46171841461625424,pilot_006,sentence_end
+20,20,598.0,601.0,3.0,"And what does that look like? A smile, right?",9,45|46,2,14,14,0,100.0,0.48905335959545254,0.4607725384422198,pilot_006,sentence_end
+21,21,601.0,604.0,3.0,OK. You've tricked the person's face into smiling.,8,47|48,2,15,15,0,100.0,0.4890408139999824,0.4604631763107,pilot_006,sentence_end
+22,22,604.0,613.0,9.0,"And they don't even know that, necessarily. They're thinking, this is a weird psychology experiment about how long can you hold a pencil in your mouth, although they're going to know something more in a moment.",36,49|50|51|52,4,36,36,0,100.0,0.4890014470561355,0.460372526061418,pilot_006,max_duration_sec
+23,23,613.0,618.0,5.0,"Or between the lips, hold that pencil. Now, does this person look happy?",13,53|54,2,17,17,0,100.0,0.48650009646562753,0.46102370405780335,pilot_006,sentence_end
+24,24,618.0,622.0,4.0,"No. A little bit not happy, right? OK.",8,55|56|57,3,20,20,0,100.0,0.48890755446847534,0.46042936020967973,pilot_006,sentence_end
+25,25,622.0,629.0,7.0,And then you have them watch a funny movie that most people find funny.,14,58|59,2,1,1,0,100.0,0.4889643620476503,0.4604873451145873,pilot_006,sentence_end
+26,26,629.0,631.0,2.0,And they rate how much they like it.,8,60,1,0,0,0,,,,pilot_006,sentence_end
+27,27,631.0,639.0,8.0,"And the person who had this one rates it as more enjoyable than the person holding a pencil this way, as if already",23,61|62,2,0,0,0,,,,pilot_006,max_duration_sec
+28,28,639.0,647.0,8.0,having the muscles in your face moved into a position that typically signals happiness or laughter makes,17,63|64,2,38,38,0,100.0,0.4869104034539954,0.46017575014055584,pilot_006,max_duration_sec
+29,29,647.0,651.0,4.0,you feel happy inside and the funny movie is even funnier.,11,65,1,20,20,0,100.0,0.4888333000622792,0.4604743224935012,pilot_006,sentence_end
+30,30,651.0,658.0,7.0,Being in a somewhat neutral to negative position makes that same funny movie seem less funny.,16,66|67,2,35,35,0,100.0,0.4889948801825518,0.46048430558470255,pilot_006,sentence_end
+31,31,658.0,668.0,10.0,"You're interpreting where your muscles are that normally go with one emotion or another, and that's driving your internal final emotion about how you feel about the movie.",28,68|69|70,3,50,50,0,100.0,0.4889283667134552,0.4604194927576618,pilot_006,max_duration_sec
+32,32,668.0,673.0,5.0,"Was there a question? AUDIENCE: Could it require more concentration, or patience?",12,71|72|73,3,25,25,0,100.0,0.4889811678991631,0.4604975450990397,pilot_006,sentence_end
+33,33,673.0,678.0,5.0,"PROFESSOR: Does one require more concentration? That's an excellent question, because we always like to say, oh, it's this thing.",20,74|75|76,3,21,21,0,100.0,0.4889686115190943,0.4604696642533269,pilot_006,sentence_end
+34,34,678.0,680.0,2.0,What if this is a harder thing like that?,9,77,1,0,0,0,,,,pilot_006,sentence_end
+35,35,680.0,686.0,6.0,And so when one have to hope-- and I have to admit I don't know-- that they've controlled for things like that in some way.,25,78|79|80,3,0,0,0,,,,pilot_006,sentence_end
+36,36,686.0,688.0,2.0,"If you read the research paper, you'd want to be concerned.",11,81|82,2,0,0,0,,,,pilot_006,sentence_end
+37,37,688.0,694.0,6.0,That's an excellent question. If this is just harder work than maybe you're paying less attention to the movie and just hanging onto that pencil.,25,83|84|85,3,0,0,0,,,,pilot_006,sentence_end
+38,38,694.0,697.0,3.0,I don't know. And I have to hope they did a good job on this.,15,86|87,2,0,0,0,,,,pilot_006,sentence_end
+39,39,697.0,706.0,9.0,"That's an excellent question. And here's other ones, again, where they're trying to get the face to go smiley or go frowny.",22,88|89|90,3,1,1,1,100.0,0.4792335987864232,0.3822583179068175,pilot_006,max_duration_sec
+40,40,706.0,709.0,3.0,"And then they just ask them, how do you feel?",10,91,1,15,14,1,93.33333333333333,0.5129863850766351,0.2644891624096263,pilot_006,sentence_end
+41,41,709.0,715.0,6.0,And this person will rate themselves as feeling happier than this person as they answer on a piece of paper in front of them.,24,92|93|94,3,30,30,3,100.0,0.49725106042958866,0.3736912086206321,pilot_006,sentence_end
+42,42,715.0,724.0,9.0,"Again, they're trying to say, if I can move your peripheral facial expressions into-- your muscles into expressions, the feelings will follow from",23,95|96|97,3,45,45,3,100.0,0.4930417968345812,0.3784173333138139,pilot_006,max_duration_sec
+43,43,724.0,731.0,7.0,"the expressions. You can also do something else, which is you can tell people-- so Paul Ekman, his name will come up a lot today.",25,98|99|100,3,34,34,2,100.0,0.4901671041769474,0.42389268886230436,pilot_006,sentence_end
+44,44,731.0,737.0,6.0,"He's done a fantastic amount of the key research on this, making emotions into a research topic in many ways.",20,101|102,2,30,30,0,100.0,0.4969274764314932,0.42067666615524785,pilot_006,sentence_end
+45,45,737.0,745.0,8.0,"What he developed is a way that he said, I'm going to describe objectively which muscles are in which position",20,103|104,2,40,40,0,100.0,0.4970021533222915,0.4206447582299465,pilot_006,max_duration_sec
+46,46,745.0,750.0,5.0,for each of six fundamental emotional expressions. We'll come back to those.,12,105|106,2,25,25,0,100.0,0.49712024039698116,0.4208396831422219,pilot_006,sentence_end
+47,47,750.0,754.0,4.0,"So he would tell a person, raise your eyebrows and pull them together.",13,107|108,2,20,20,0,100.0,0.49706337039113074,0.42070799570634987,pilot_006,sentence_end
+48,48,754.0,758.0,4.0,Raise your upper eyelids. Now stretch your lips horizontally back towards your ears.,13,109|110|111,3,20,20,0,100.0,0.4971103196702513,0.42064881661262543,pilot_006,sentence_end
+49,49,758.0,768.0,10.0,"So what he's giving this person, step by step, is directions that move the muscles into an expression of fear, by the time you end up there.",27,112|113|114,3,50,50,0,100.0,0.4971694113714672,0.42057320591181535,pilot_006,max_duration_sec
+50,50,768.0,771.0,3.0,"The participant usually doesn't know that, because it's so weird.",10,115|116,2,15,15,0,100.0,0.4970134701943812,0.42071359134853015,pilot_006,sentence_end
+51,51,771.0,774.0,3.0,You're moving your mouth. You're moving-- it's just so weird.,10,117|118|119,3,15,15,0,100.0,0.4970207439188054,0.4205254203075585,pilot_006,sentence_end
+52,52,774.0,776.0,2.0,But then they can do these kinds of experiments.,9,120,1,10,10,0,100.0,0.497039241952156,0.42083589890178896,pilot_006,sentence_end
+53,53,776.0,785.0,9.0,And these people will report a fearful movie as being more fearful than somebody who just gets to sit there or whose muscles are moved into a happy position.,29,121|122|123,3,41,41,0,100.0,0.49694042862416304,0.420868384696945,pilot_006,max_duration_sec
+54,54,785.0,793.0,8.0,"So all of a sudden you've got all these peripheral things being interpreted by our mind as a signal for what emotion you have, or enhancing it anyway.",28,124|125|126,3,0,0,0,,,,pilot_006,max_duration_sec
+55,55,793.0,799.0,6.0,"And then because any strong theory usually turns out to be not nearly complicated enough, you get the wishy-washy middle",21,127|128,2,0,0,0,,,,pilot_006,end_of_file

@@ -1,0 +1,147 @@
+{
+  "created": "2025-11-25T09:47:29.531986+00:00",
+  "modified": "2025-11-25T09:47:30.480675+00:00",
+  "id": 17578693,
+  "conceptrecid": "17578692",
+  "doi": "10.5281/zenodo.17578693",
+  "conceptdoi": "10.5281/zenodo.17578692",
+  "doi_url": "https://doi.org/10.5281/zenodo.17578693",
+  "metadata": {
+    "title": "Speech annotations of unscripted monologues",
+    "doi": "10.5281/zenodo.17578693",
+    "publication_date": "2025-11-25",
+    "description": "<h2><strong>Contact information:</strong></h2>\n<p>manuela.jaeger@uni-oldenburg.de, martin.bleichner@uni-oldenburg.de</p>\n<h2><strong>Context:</strong></h2>\n<p>This repository contains precisely time-resolved linguistic speech annotations derived from a published audiovisual dataset of unscripted monologues (Daeglau et al., 2023; https://doi.org/10.5281/zenodo.8082844). The annotations capture linguistic features on a word and phoneme level aligned at fine temporal resolution, enabling accurate mapping between speech content and its temporal structure. This speech annotation dataset provides a robust foundation for investigating the dynamics of natural speech in neurolinguistic research.</p>\n<h2><strong>File naming convention:</strong></h2>\n<p dir=\"ltr\">Each folder contains files with a common overall structure to allow a direct link between the audiovisual recordings dataset and the corresponding linguistic speech annotations. For each subject and take the data are stored in separate files. The file naming convention is as follows:</p>\n<p dir=\"ltr\"><strong>Subject_&lt;subject_ID&gt;_Take&lt;take_num&gt;_&lt;add_feature&gt;.&lt;extension&gt;</strong></p>\n<ul>\n<li>\n<p dir=\"ltr\"><strong>subject_ID</strong>: unique integer number for each subject ranging from 1 to 6.</p>\n</li>\n<li>\n<p dir=\"ltr\"><strong>take_num</strong>: running integer index with leading zeros (01, 02, &hellip;) indicating the take number.</p>\n</li>\n<li>\n<p dir=\"ltr\"><strong>add_feature</strong>: in some takes an additional feature was introduced.</p>\n<ul>\n<li>\n<p dir=\"ltr\">&ldquo;MG&rdquo; indicating when babble noise was played over in-ear phones</p>\n</li>\n<li>\n<p dir=\"ltr\">&ldquo;LS&rdquo; indicating that the subject wore lipstick during the take</p>\n</li>\n<li>\n<p dir=\"ltr\">&ldquo;BR&rdquo; indicating that the subject wore glasses during the take</p>\n</li>\n</ul>\n</li>\n<li><strong>extension</strong>: taking the value of .json or .tsv</li>\n</ul>\n<h2><strong>Data description:</strong></h2>\n<p>Each folder contains an <strong>_event.tsv</strong> file, a spreadsheet that describes the time-resolved linguistic annotation at the word and phoneme level. The structure of this event table is as follows:</p>\n<table style=\"border-collapse: collapse; width: 100%;\"><colgroup><col style=\"width: 20.7467%;\"><col style=\"width: 79.3479%;\"></colgroup>\n<tbody>\n<tr>\n<td><strong>Column name (Variable)</strong></td>\n<td><strong>Description</strong></td>\n</tr>\n<tr>\n<td>onset</td>\n<td>Onset of the event in seconds.</td>\n</tr>\n<tr>\n<td>duration</td>\n<td>Duration of the event in seconds.</td>\n</tr>\n<tr>\n<td>event_type</td>\n<td>\n<p>The main category of the event.<br>\"pause\" - onset of a silent interval<br>\"word\" - onset of a word<br>\"phoneme\" - onset of a phoneme</p>\n</td>\n</tr>\n<tr>\n<td>mau</td>\n<td>Phonetic segmentation of the event in XSampa.</td>\n</tr>\n<tr>\n<td>mas</td>\n<td>Phonetic segmentation of the event in XSampa including syllable segmentation, the point &ldquo;.&rdquo; marks a new syllable.</td>\n</tr>\n<tr>\n<td>kan</td>\n<td>Canonical phonological transcript (standard pronunciation) of the event in XSampa.</td>\n</tr>\n<tr>\n<td>kas</td>\n<td>Canonical phonological transcript (standard pronunciation) of the event in XSampa including syllable segmentation, the point &ldquo;.&rdquo; marks a new syllable.</td>\n</tr>\n<tr>\n<td>ort</td>\n<td>Orthographic representation of the event.</td>\n</tr>\n<tr>\n<td>rftag</td>\n<td>Part-of-speech Tags based on RFTagger.</td>\n</tr>\n<tr>\n<td>lemma</td>\n<td>Base form or dictionary form of the word.</td>\n</tr>\n<tr>\n<td>token</td>\n<td>Word index starting from 1.</td>\n</tr>\n</tbody>\n</table>\n<p><strong>It's important to note that the onset information of the event is given relative to the start of the audiovisual recording, while the duration information is given relative to the onset of the event.&nbsp;</strong></p>\n<p>The<strong> _event.json</strong> file is a sidecar that describes the categorical and value columns of the event spreadsheet in json-format. Additionally, we included in each folder a <strong>_HED.tsv</strong> event file. It contains the same event information represented in the _event.tsv file but in machine-actionable HED format. HED (Hierarchical Event Descriptors) is a framework for annotating events in time-series data using a structured standardised vocabulary.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Jaeger, Manuela",
+        "affiliation": "Carl von Ossietzky Universität Oldenburg",
+        "orcid": "0000-0003-1272-1633"
+      },
+      {
+        "name": "Bleichner, Martin",
+        "affiliation": "Carl von Ossietzky Universität Oldenburg",
+        "orcid": "0000-0001-6933-9238"
+      }
+    ],
+    "keywords": [
+      "Spontaneous Speech",
+      "Speech Transcription",
+      "Computational Linguistics"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.8082844",
+        "relation": "isDerivedFrom",
+        "resource_type": "dataset",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1162/nol.a.12",
+        "relation": "isReferencedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      }
+    ],
+    "version": "1.0.0",
+    "language": "deu",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "490839860",
+        "internal_id": "018mejw64::490839860",
+        "funder": {
+          "name": "Deutsche Forschungsgemeinschaft"
+        },
+        "title": "'Um… so, today we'll, um.., learn about': Neural Tracking of Real-Life Spoken Language",
+        "url": "https://gepris.dfg.de/gepris/projekt/490839860?language=en"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "17578692"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Speech annotations of unscripted monologues",
+  "links": {
+    "self": "https://zenodo.org/api/records/17578693",
+    "self_html": "https://zenodo.org/records/17578693",
+    "preview_html": "https://zenodo.org/records/17578693?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.17578693",
+    "self_doi": "https://doi.org/10.5281/zenodo.17578693",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17578693",
+    "reserve_doi": "https://zenodo.org/api/records/17578693/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/17578692",
+    "parent_html": "https://zenodo.org/records/17578692",
+    "parent_doi": "https://doi.org/10.5281/zenodo.17578692",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17578692",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17578693/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17578693/sequence/default",
+    "files": "https://zenodo.org/api/records/17578693/files",
+    "media_files": "https://zenodo.org/api/records/17578693/media-files",
+    "archive": "https://zenodo.org/api/records/17578693/files-archive",
+    "archive_media": "https://zenodo.org/api/records/17578693/media-files-archive",
+    "latest": "https://zenodo.org/api/records/17578693/versions/latest",
+    "latest_html": "https://zenodo.org/records/17578693/latest",
+    "versions": "https://zenodo.org/api/records/17578693/versions",
+    "draft": "https://zenodo.org/api/records/17578693/draft",
+    "access_links": "https://zenodo.org/api/records/17578693/access/links",
+    "access_grants": "https://zenodo.org/api/records/17578693/access/grants",
+    "access_users": "https://zenodo.org/api/records/17578693/access/users",
+    "access_request": "https://zenodo.org/api/records/17578693/access/request",
+    "access": "https://zenodo.org/api/records/17578693/access",
+    "communities": "https://zenodo.org/api/records/17578693/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/17578693/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/17578693/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/17578693/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/17578693/quota-increase",
+    "requests": "https://zenodo.org/api/records/17578693/requests"
+  },
+  "updated": "2025-11-25T09:47:30.480675+00:00",
+  "recid": "17578693",
+  "revision": 4,
+  "files": [
+    {
+      "id": "3f5673d5-a139-4f52-bbc3-20b16d7ed2ec",
+      "key": "Speech_annotations_of_unscripted_monologues.zip",
+      "size": 6244526,
+      "checksum": "md5:c4202756dc7973bb325cbc19c1596e92",
+      "links": {
+        "self": "https://zenodo.org/api/records/17578693/files/Speech_annotations_of_unscripted_monologues.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1328594"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 15,
+    "unique_downloads": 15,
+    "views": 50,
+    "unique_views": 43,
+    "version_downloads": 15,
+    "version_unique_downloads": 15,
+    "version_unique_views": 43,
+    "version_views": 50
+  },
+  "state": "done",
+  "submitted": true
+}

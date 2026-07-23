@@ -1,0 +1,7 @@
+﻿scenario,selected_distribution,result_rows,replicates,mean_poisson_dispersion,mean_estimated_nb_alpha,scenario_total_rows,selection_rate
+consistent_effect,negative_binomial,300,100,2.057904929298776,0.652891742796964,300,1.0
+null_negative_binomial,negative_binomial,300,100,1.94657637770944,0.6463528677292175,300,1.0
+null_poisson,poisson,300,100,0.9972964495605467,0.0,300,1.0
+one_speaker_driven,negative_binomial,299,100,2.054617738737375,0.6604504496252614,300,0.9966666666666667
+one_speaker_driven,poisson,1,1,1.3977956203690014,0.0,300,0.0033333333333333335
+rare_future_effect,negative_binomial,300,100,2.0522060266081166,0.6686080711674713,300,1.0

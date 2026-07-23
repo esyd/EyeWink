@@ -1,0 +1,670 @@
+{
+  "created": "2023-06-27T19:40:36.459385+00:00",
+  "modified": "2024-08-06T12:40:01.813389+00:00",
+  "id": 8082844,
+  "conceptrecid": "8082843",
+  "doi": "10.5281/zenodo.8082844",
+  "conceptdoi": "10.5281/zenodo.8082843",
+  "doi_url": "https://doi.org/10.5281/zenodo.8082844",
+  "metadata": {
+    "title": "Audiovisual recordings of unscripted monologues",
+    "doi": "10.5281/zenodo.8082844",
+    "publication_date": "2023-06-27",
+    "description": "<p><strong>Contact info:</strong></p>\n\n<p>stefan.debener@uni-oldenburg.de, g.grimm@uni-oldenburg.de,volker.hohmann@uni-oldenburg.de, mareike.daeglau@uni-oldenburg.de, juergen.otten@uni-oldenburg.de,bojana.mirkovic@uni-oldenburg.de</p>\n\n<p>&nbsp;</p>\n\n<p><strong>Context:</strong></p>\n\n<p>This data set was recorded to investigate the influence of visual cues in audiovisual virtual environments on auditory attention decoding and cortical tracking of speech</p>\n\n<p>&nbsp;</p>\n\n<p><strong>Data collection:</strong></p>\n\n<ul>\n\t<li>Subjects (3f/2m/1d) were instructed to tell non-scripted stories.</li>\n\t<li>Subjects were equipped with in-ear headphones &quot;BatAndCat Sound Labs binaural 4-microphone BTE-RIC headset&quot; to play babble noise with a level of 65 dB SPL in the noise conditions (see naming convention below)</li>\n\t<li>Recordings were done using a Canon &quot;EOS 700D&quot; (Firmware cersion 1.1.4)</li>\n\t<li>Videos have a framerate of 25 fps</li>\n\t<li>Camera set up such that subjects face the camera. Face and shoulders visible, face at the center of the video</li>\n\t<li>Audio has a sampling rate of 48kHz. Recorded using microphone&nbsp; &quot;Neumann KM-184&quot; close to the speaker</li>\n</ul>\n\n<p>&nbsp;</p>\n\n<p><strong>Date of data collection:</strong></p>\n\n<p>June 2021</p>\n\n<p>&nbsp;</p>\n\n<p><strong>Location:</strong></p>\n\n<p>Carl-von-Ossietzky university of Oldenburg. building W30, Gesture Lab</p>\n\n<p>&nbsp;</p>\n\n<p><strong>Naming conventions:</strong></p>\n\n<p>The file names are structured as follows:</p>\n\n<ul>\n\t<li>Subject ID</li>\n\t<li>Take number</li>\n\t<li>MG, if babble noise was played over in-ear headphones</li>\n\t<li>LS, only for subject 5 Take 12. In this recording, the subject had lipstick applied beforehand</li>\n\t<li>BR, only for subject 4 Takes 11 and 12. Subject wore glasses during these takes</li>\n\t<li>.mp4 indicating file type</li>\n</ul>\n\n<p>&nbsp;</p>\n\n<p><strong>Data manipulations:</strong></p>\n\n<p>Videos were cut to length using DaVinci Resolve</p>\n\n<p>&nbsp;</p>\n\n<p><strong>Link to publication:</strong></p>\n\n<p>https://doi.org/10.18154/RWTH-2023-05549</p>\n\n<p>&nbsp;</p>\n\n<p><strong>Funding:</strong></p>\n\n<p>This research is funded by a research grant from the German Research Foundation (Deutsche Forschungsgemeinschaft; SPP 2236 project 444761144)</p>\n\n<p>&nbsp;</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Daeglau, Mareike",
+        "affiliation": "University of Oldenburg and Cluster of Excellence Hearing4all, Oldenburg, Germany"
+      },
+      {
+        "name": "Otten, Jürgen",
+        "affiliation": "University of Oldenburg and Cluster of Excellence Hearing4all, Oldenburg, Germany"
+      },
+      {
+        "name": "Mirkovic, Bojana",
+        "affiliation": "University of Oldenburg and Cluster of Excellence Hearing4all, Oldenburg, Germany",
+        "orcid": "0000-0001-5912-3740"
+      },
+      {
+        "name": "Grimm, Giso",
+        "affiliation": "University of Oldenburg and Cluster of Excellence Hearing4all, Oldenburg, Germany",
+        "orcid": "0000-0002-9685-4507"
+      },
+      {
+        "name": "Debener, Stefan",
+        "affiliation": "University of Oldenburg and Cluster of Excellence Hearing4all, Oldenburg, Germany",
+        "orcid": "0000-0003-4265-5542"
+      },
+      {
+        "name": "Hohmann, Volker",
+        "affiliation": "University of Oldenburg and Cluster of Excellence Hearing4all, Oldenburg, Germany",
+        "orcid": "0000-0001-7056-1880"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.18154/RWTH-2023-05549",
+        "relation": "isSupplementTo",
+        "scheme": "doi"
+      }
+    ],
+    "language": "deu",
+    "resource_type": {
+      "title": "Video/Audio",
+      "type": "video"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "8082843"
+          }
+        }
+      ]
+    },
+    "notes": "This research is funded by a research grant from the German Research Foundation (Deutsche Forschungsgemeinschaft; SPP 2236 project 444761144)"
+  },
+  "title": "Audiovisual recordings of unscripted monologues",
+  "links": {
+    "self": "https://zenodo.org/api/records/8082844",
+    "self_html": "https://zenodo.org/records/8082844",
+    "preview_html": "https://zenodo.org/records/8082844?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.8082844",
+    "self_doi": "https://doi.org/10.5281/zenodo.8082844",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8082844",
+    "reserve_doi": "https://zenodo.org/api/records/8082844/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/8082843",
+    "parent_html": "https://zenodo.org/records/8082843",
+    "parent_doi": "https://doi.org/10.5281/zenodo.8082843",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8082843",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8082844/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8082844/sequence/default",
+    "files": "https://zenodo.org/api/records/8082844/files",
+    "media_files": "https://zenodo.org/api/records/8082844/media-files",
+    "archive": "https://zenodo.org/api/records/8082844/files-archive",
+    "archive_media": "https://zenodo.org/api/records/8082844/media-files-archive",
+    "latest": "https://zenodo.org/api/records/8082844/versions/latest",
+    "latest_html": "https://zenodo.org/records/8082844/latest",
+    "versions": "https://zenodo.org/api/records/8082844/versions",
+    "draft": "https://zenodo.org/api/records/8082844/draft",
+    "access_links": "https://zenodo.org/api/records/8082844/access/links",
+    "access_grants": "https://zenodo.org/api/records/8082844/access/grants",
+    "access_users": "https://zenodo.org/api/records/8082844/access/users",
+    "access_request": "https://zenodo.org/api/records/8082844/access/request",
+    "access": "https://zenodo.org/api/records/8082844/access",
+    "communities": "https://zenodo.org/api/records/8082844/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/8082844/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/8082844/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/8082844/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/8082844/quota-increase",
+    "requests": "https://zenodo.org/api/records/8082844/requests"
+  },
+  "updated": "2024-08-06T12:40:01.813389+00:00",
+  "recid": "8082844",
+  "revision": 4,
+  "files": [
+    {
+      "id": "9c724913-9d43-47f5-b950-a3ae95d6a02e",
+      "key": "Subject_3_Take05_MG.mp4",
+      "size": 347380614,
+      "checksum": "md5:359fe681bac0f6e0a86e4700d9ba9bce",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take05_MG.mp4/content"
+      }
+    },
+    {
+      "id": "d2f2b912-928e-40f6-8e43-cbcc2cd4b9af",
+      "key": "Subject_3_Take04.mp4",
+      "size": 350692315,
+      "checksum": "md5:f8ff0fb71e19cf08d14eb11fc8f1f33f",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take04.mp4/content"
+      }
+    },
+    {
+      "id": "ef967791-6b02-41dd-ac4c-6a0286fe2014",
+      "key": "Subject_3_Take11.mp4",
+      "size": 268635049,
+      "checksum": "md5:7ed30c52ff27f87f3da7cd081ca53335",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take11.mp4/content"
+      }
+    },
+    {
+      "id": "7a2bfe7c-2f2a-4306-8068-30e20ede00c2",
+      "key": "Subject_3_Take03_MG.mp4",
+      "size": 328399064,
+      "checksum": "md5:79614f94349de5882aa840790c87ee77",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take03_MG.mp4/content"
+      }
+    },
+    {
+      "id": "5d4c3900-cc51-49be-9263-807062b9b050",
+      "key": "Subject_3_Take02_MG.mp4",
+      "size": 292106013,
+      "checksum": "md5:ea5277315bd5ea2259cc37e5dd4c92a2",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take02_MG.mp4/content"
+      }
+    },
+    {
+      "id": "c64d78e9-605d-4b57-9c24-e4a4a8ca3b7a",
+      "key": "Subject_3_Take01_MG.mp4",
+      "size": 523844649,
+      "checksum": "md5:498a290b7d5e7f11d40dde0c02211c75",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take01_MG.mp4/content"
+      }
+    },
+    {
+      "id": "7f55a4e2-81e8-41e7-81cb-62ea665098a6",
+      "key": "Subject_2_Take07_MG.mp4",
+      "size": 1388584125,
+      "checksum": "md5:9c2a4abe320387ab1f2fbbecb0fd47ae",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_2_Take07_MG.mp4/content"
+      }
+    },
+    {
+      "id": "28165eef-3fa7-4f7a-a9e1-22720f673f4b",
+      "key": "Subject_2_Take06_MG.mp4",
+      "size": 805914771,
+      "checksum": "md5:3aa980e4ea31f7f3268acd6f8f04fe53",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_2_Take06_MG.mp4/content"
+      }
+    },
+    {
+      "id": "79f1346e-cad8-4f85-809f-533a533068e7",
+      "key": "Subject_2_Take05.mp4",
+      "size": 475514413,
+      "checksum": "md5:5f7c4b06bb36494c6f4fffd80356f605",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_2_Take05.mp4/content"
+      }
+    },
+    {
+      "id": "925caa22-bc75-4009-aabf-68db7aca732e",
+      "key": "Subject_2_Take04.mp4",
+      "size": 558628355,
+      "checksum": "md5:3742a37181222bf18087c2f451f71cf4",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_2_Take04.mp4/content"
+      }
+    },
+    {
+      "id": "c57a52e1-449f-4bd6-9038-a29d498d9e65",
+      "key": "Subject_2_Take03.mp4",
+      "size": 975457607,
+      "checksum": "md5:2818192b6cbd9a46b5c36181af849c4c",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_2_Take03.mp4/content"
+      }
+    },
+    {
+      "id": "b17fea53-6a3e-40d8-8ca9-a574cda0b28a",
+      "key": "Subject_2_Take01.mp4",
+      "size": 541976744,
+      "checksum": "md5:52a895ae8f66297eb7d963e9b098f193",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_2_Take01.mp4/content"
+      }
+    },
+    {
+      "id": "37d3a424-ecb8-4bc8-93d7-e656499ecd71",
+      "key": "Subject_3_Take12.mp4",
+      "size": 107914757,
+      "checksum": "md5:a48d62af9afc30b021d76e65f9406fdc",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take12.mp4/content"
+      }
+    },
+    {
+      "id": "0480ff74-a7ba-4838-9bcc-18fc0e3beac7",
+      "key": "Subject_1_Take05.mp4",
+      "size": 1063981941,
+      "checksum": "md5:4cc935f4da28009104c178fd5b8dbf51",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_1_Take05.mp4/content"
+      }
+    },
+    {
+      "id": "1bacdd9b-8992-47dc-8896-87c9d72f8040",
+      "key": "Subject_1_Take04.mp4",
+      "size": 677998609,
+      "checksum": "md5:00bafd8165c9d19d608e8e630db87421",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_1_Take04.mp4/content"
+      }
+    },
+    {
+      "id": "50aa0451-16e7-42eb-a58a-1a9d4b95bec3",
+      "key": "Subject_1_Take03.mp4",
+      "size": 2182154452,
+      "checksum": "md5:0c16a72537349cd43fd25b7d4a57fc1c",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_1_Take03.mp4/content"
+      }
+    },
+    {
+      "id": "63338f8c-b49a-4780-988e-c786841bf5ed",
+      "key": "Subject_1_Take02_MG.mp4",
+      "size": 1954127663,
+      "checksum": "md5:67d5fb0dd06ce1dbba1686e746ce75f2",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_1_Take02_MG.mp4/content"
+      }
+    },
+    {
+      "id": "c5989750-5c25-451a-a467-cfab07948b8d",
+      "key": "Subject_1_Take01_MG.mp4",
+      "size": 1796687208,
+      "checksum": "md5:12020423c07d0f45426eec7b676bf9a1",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_1_Take01_MG.mp4/content"
+      }
+    },
+    {
+      "id": "bfecdfb1-8ed0-49d2-bf61-363f5c88aecd",
+      "key": "Subject_3_Take13.mp4",
+      "size": 180797421,
+      "checksum": "md5:829518f58aa97e26cedbc883089568f0",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take13.mp4/content"
+      }
+    },
+    {
+      "id": "a5482708-9f0e-433c-8036-3eb3c060fae5",
+      "key": "Subject_3_Take14.mp4",
+      "size": 134263420,
+      "checksum": "md5:b1e89687dc084ea36a36604c519f16a3",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take14.mp4/content"
+      }
+    },
+    {
+      "id": "caa9a0ee-e84b-4469-ad61-57daa689c548",
+      "key": "Subject_4_Take01_MG.mp4",
+      "size": 390606429,
+      "checksum": "md5:0ef6c607c9f0a1157d98591f7c84dcb1",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take01_MG.mp4/content"
+      }
+    },
+    {
+      "id": "b47ca10d-e726-4c7c-a4c8-dd1b4a0bd51b",
+      "key": "Subject_4_Take02_MG.mp4",
+      "size": 365835163,
+      "checksum": "md5:d927bde41555deb301e2b03402a1cbc7",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take02_MG.mp4/content"
+      }
+    },
+    {
+      "id": "c38c9496-d4b3-44b4-88f2-bb541b70bac7",
+      "key": "Subject_4_Take03_MG.mp4",
+      "size": 470982776,
+      "checksum": "md5:4db408661ccb15c46d04e55f8cf6172e",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take03_MG.mp4/content"
+      }
+    },
+    {
+      "id": "e79c5e96-6775-4211-9ea9-fadebe8f451e",
+      "key": "Subject_6_Take11.mp4",
+      "size": 530537480,
+      "checksum": "md5:6685672b1acc2be804b0c7959ef030b2",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take11.mp4/content"
+      }
+    },
+    {
+      "id": "30616d1a-e243-4c1d-8d74-468abf2aee3a",
+      "key": "Subject_6_Take10.mp4",
+      "size": 1218284082,
+      "checksum": "md5:efc5ad4099c7b69fc67de11f6e5c8f9d",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take10.mp4/content"
+      }
+    },
+    {
+      "id": "079cb6dc-aa58-40ee-b2fc-78e5f9e7dfc7",
+      "key": "Subject_6_Take09.mp4",
+      "size": 714780535,
+      "checksum": "md5:159a81e5d00b248f96fef951e63b9fc3",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take09.mp4/content"
+      }
+    },
+    {
+      "id": "11142c48-82e2-4590-8c69-d18890b31135",
+      "key": "Subject_6_Take08.mp4",
+      "size": 1017482989,
+      "checksum": "md5:1c9ed74e8342abcfc10f552af8a39d77",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take08.mp4/content"
+      }
+    },
+    {
+      "id": "f87b8619-7fe7-4047-9f07-8545fa4333bb",
+      "key": "Subject_6_Take07.mp4",
+      "size": 720392910,
+      "checksum": "md5:e3d75a680bfe898210de11eb2eb1bd69",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take07.mp4/content"
+      }
+    },
+    {
+      "id": "2f730ae0-c144-47a3-9498-57745203b594",
+      "key": "Subject_6_Take06_MG.mp4",
+      "size": 377956720,
+      "checksum": "md5:beb5c69ad5452e4431209dec4616a713",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take06_MG.mp4/content"
+      }
+    },
+    {
+      "id": "317129b6-a58f-4f9e-8d4b-de35f15b04b2",
+      "key": "Subject_6_Take05_MG.mp4",
+      "size": 879853789,
+      "checksum": "md5:09f742fa678fe59a087fbe45ae6aadae",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take05_MG.mp4/content"
+      }
+    },
+    {
+      "id": "856fff8e-6338-4d9e-8976-037af57f8280",
+      "key": "Subject_6_Take04_MG.mp4",
+      "size": 417804505,
+      "checksum": "md5:aeb859a064a2c9516a1a8bf0ec85c539",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take04_MG.mp4/content"
+      }
+    },
+    {
+      "id": "bfdd6e2a-c7e8-4178-92e9-22f5258b7c2c",
+      "key": "Subject_6_Take03_MG.mp4",
+      "size": 685901774,
+      "checksum": "md5:eaab3e9971d0cef847a12d9b2d6c5988",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take03_MG.mp4/content"
+      }
+    },
+    {
+      "id": "56e2a4f0-de09-49b4-a1fe-55d79b506148",
+      "key": "Subject_6_Take02_MG.mp4",
+      "size": 395847207,
+      "checksum": "md5:1089e79ee6527cd594ed712eb74d4ff1",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take02_MG.mp4/content"
+      }
+    },
+    {
+      "id": "49ac78f4-5ab0-4b4b-8ac9-3efea312f32b",
+      "key": "Subject_6_Take01_MG.mp4",
+      "size": 756212178,
+      "checksum": "md5:6b528754eb58ca0a955f382d18c2885e",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_6_Take01_MG.mp4/content"
+      }
+    },
+    {
+      "id": "eafa339a-c021-432e-a535-766d2a0ae224",
+      "key": "Subject_5_Take12_LS.mp4",
+      "size": 624430653,
+      "checksum": "md5:3e68be3cf8c6b8d95179931f137c024d",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take12_LS.mp4/content"
+      }
+    },
+    {
+      "id": "79000c72-ad40-423f-97a4-93b9c2a61ca1",
+      "key": "Subject_5_Take11.mp4",
+      "size": 213439517,
+      "checksum": "md5:e13ba528ce0931839dca387b0c66dd42",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take11.mp4/content"
+      }
+    },
+    {
+      "id": "58013206-6e0e-4142-a5ac-d320fd27bb94",
+      "key": "Subject_5_Take10.mp4",
+      "size": 666601233,
+      "checksum": "md5:a8483c20e8f9baf8416c6c195f7c65db",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take10.mp4/content"
+      }
+    },
+    {
+      "id": "5b35370c-5ad7-442a-a436-bb86286b9df0",
+      "key": "Subject_5_Take09.mp4",
+      "size": 253628443,
+      "checksum": "md5:c483243b1808e4bc0f6d8c5cd6eb3ee6",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take09.mp4/content"
+      }
+    },
+    {
+      "id": "a803a027-330a-48a5-b792-97661fc5abf3",
+      "key": "Subject_5_Take08.mp4",
+      "size": 664631265,
+      "checksum": "md5:ae5ef93fcc20121b2ddddcc88677c71b",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take08.mp4/content"
+      }
+    },
+    {
+      "id": "b694d273-eeb2-486f-a657-20179b91568e",
+      "key": "Subject_5_Take07_MG.mp4",
+      "size": 458928714,
+      "checksum": "md5:0119907a4a7a2045c1c0d60eddf81b63",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take07_MG.mp4/content"
+      }
+    },
+    {
+      "id": "62113434-e90e-4b3e-871d-049e70d4c8c1",
+      "key": "Subject_5_Take06_MG.mp4",
+      "size": 312653063,
+      "checksum": "md5:e78265cb291dfcefe514b17deaaf547b",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take06_MG.mp4/content"
+      }
+    },
+    {
+      "id": "02e0cb8e-a7f7-4b70-9300-f0fe220dae7a",
+      "key": "Subject_5_Take05_MG.mp4",
+      "size": 544741647,
+      "checksum": "md5:72d9bc10089b9e0c22d140a879f3dc40",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take05_MG.mp4/content"
+      }
+    },
+    {
+      "id": "6b0b664b-8dd5-4b1a-a08e-3bddeed61c54",
+      "key": "Subject_5_Take04.mp4",
+      "size": 630431852,
+      "checksum": "md5:7819ab937f8c4f8997af56036aff7d9d",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take04.mp4/content"
+      }
+    },
+    {
+      "id": "f381e9f4-3d10-4e80-93aa-5b5901d2c64b",
+      "key": "Subject_5_Take03.mp4",
+      "size": 449294211,
+      "checksum": "md5:6cd44b2af315ee751d8466a3868bb169",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take03.mp4/content"
+      }
+    },
+    {
+      "id": "d21f1562-5a59-493a-ae6f-dd7701809fed",
+      "key": "Subject_5_Take02.mp4",
+      "size": 153424254,
+      "checksum": "md5:440eee5d2d7cd031e3a64d5553af9441",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take02.mp4/content"
+      }
+    },
+    {
+      "id": "749d127e-07da-4e79-a3f7-4e64900c9ea7",
+      "key": "Subject_5_Take01.mp4",
+      "size": 344508941,
+      "checksum": "md5:80083953067d079c461cfaa63ffa3444",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_5_Take01.mp4/content"
+      }
+    },
+    {
+      "id": "11ea0c5d-096f-4c83-9457-712e99c8552e",
+      "key": "Subject_4_Take12_BR.mp4",
+      "size": 678580452,
+      "checksum": "md5:e6cf6c3570a42a4ac551074117f398a1",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take12_BR.mp4/content"
+      }
+    },
+    {
+      "id": "3bb207dd-8ac1-401b-b15d-a1ed39b581a1",
+      "key": "Subject_4_Take11_BR.mp4",
+      "size": 273759198,
+      "checksum": "md5:3beec7327ed590c7f7f51b8c16640a90",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take11_BR.mp4/content"
+      }
+    },
+    {
+      "id": "339734ef-af9e-40d2-bb14-48c44ef2d971",
+      "key": "Subject_4_Take10.mp4",
+      "size": 928156080,
+      "checksum": "md5:a2c2ffd0a46f11bf99ec7fa6e5ece7df",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take10.mp4/content"
+      }
+    },
+    {
+      "id": "fa24515f-dba9-431a-bf85-78f6a934d7ac",
+      "key": "Subject_4_Take09.mp4",
+      "size": 712516090,
+      "checksum": "md5:546755c0be61c2115e608ea2ae84956a",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take09.mp4/content"
+      }
+    },
+    {
+      "id": "89bfa8e0-6f44-4831-bd8b-aa61d6763323",
+      "key": "Subject_4_Take08.mp4",
+      "size": 482427992,
+      "checksum": "md5:818a611aa550e7f31a144993924e1ef2",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take08.mp4/content"
+      }
+    },
+    {
+      "id": "eafa51be-5eed-4713-a2a0-58dc23c2a62e",
+      "key": "Subject_4_Take07_MG.mp4",
+      "size": 668934375,
+      "checksum": "md5:5ef4540c59393e0242ad93e9b3f04438",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take07_MG.mp4/content"
+      }
+    },
+    {
+      "id": "a41a90fb-025a-4e0c-a285-cf48bd3c8b69",
+      "key": "Subject_4_Take06_MG.mp4",
+      "size": 399484938,
+      "checksum": "md5:cee3508cb284661a4f60042f543bf35e",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take06_MG.mp4/content"
+      }
+    },
+    {
+      "id": "cd97da2f-23d5-4e2d-b315-4ab972d6625d",
+      "key": "Subject_4_Take05_MG.mp4",
+      "size": 567264442,
+      "checksum": "md5:f1b09eeec98be3a0da6fbfac623ebcd4",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take05_MG.mp4/content"
+      }
+    },
+    {
+      "id": "609e7640-cfcf-4b71-9c85-6597b4787bab",
+      "key": "Subject_4_Take04_MG.mp4",
+      "size": 469900160,
+      "checksum": "md5:e7cf65c7ad4f0d989bd4501d09cc956a",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_4_Take04_MG.mp4/content"
+      }
+    },
+    {
+      "id": "ff0fcaa4-8e7c-43a4-8439-da171afc44cd",
+      "key": "Subject_3_Take10.mp4",
+      "size": 221887475,
+      "checksum": "md5:3ee4755d00e244c4c0c5713eb8cb4de2",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take10.mp4/content"
+      }
+    },
+    {
+      "id": "db0104ae-805b-496c-ac9f-ad82a434c45d",
+      "key": "Subject_3_Take09.mp4",
+      "size": 101190047,
+      "checksum": "md5:d3cd3170492f360744f6c63a5819217f",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take09.mp4/content"
+      }
+    },
+    {
+      "id": "7158feb5-a6ee-4872-8fe7-43c6679ebb9a",
+      "key": "Subject_3_Take08.mp4",
+      "size": 224257947,
+      "checksum": "md5:7ca5fafd368ff0a0ff1464b783c0ddfc",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take08.mp4/content"
+      }
+    },
+    {
+      "id": "806ff6ab-eff6-4246-a6ef-e2334999b1aa",
+      "key": "Subject_3_Take07.mp4",
+      "size": 327122838,
+      "checksum": "md5:cf44747992bbe0883f39dc48fafcf84c",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take07.mp4/content"
+      }
+    },
+    {
+      "id": "50d25be6-02cb-43e4-9ef6-85f888eb1709",
+      "key": "Subject_3_Take06_MG.mp4",
+      "size": 281866359,
+      "checksum": "md5:a0da6f5b9979597e13a2ad9858125315",
+      "links": {
+        "self": "https://zenodo.org/api/records/8082844/files/Subject_3_Take06_MG.mp4/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "52810"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 4730,
+    "unique_downloads": 4240,
+    "views": 731,
+    "unique_views": 669,
+    "version_downloads": 4730,
+    "version_unique_downloads": 4240,
+    "version_unique_views": 665,
+    "version_views": 727
+  },
+  "state": "done",
+  "submitted": true
+}

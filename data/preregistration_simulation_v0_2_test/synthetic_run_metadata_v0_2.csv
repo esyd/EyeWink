@@ -1,0 +1,16 @@
+﻿key,value
+script_version,v0.2
+seed,20260722
+replicates_per_scenario,10
+permutations_per_test,49
+dispersion_threshold,1.5
+alpha,0.05
+speakers,6
+recordings,28
+segments,1441
+python_version,"3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+platform,Windows-11-10.0.26200-SP0
+numpy_version,2.4.2
+pandas_version,3.0.1
+scipy_version,1.17.1
+statsmodels_version,0.14.6

@@ -1,0 +1,1504 @@
+t_start,t_end,text,frames,valid_gaze_frames,valid_gaze_pct,gaze_nx_mean,gaze_ny_mean,gaze_x_left_pct,gaze_x_center_pct,gaze_x_right_pct,gaze_y_up_pct,gaze_y_center_pct,gaze_y_down_pct,blink_count
+0.0,2.0,[SQUEAKING],0,0,,,,,,,,,,0
+2.0,4.0,[RUSTLING],0,0,,,,,,,,,,0
+4.0,10.0,[CLICKING],0,0,,,,,,,,,,0
+10.0,12.0,"FRANK SCHILBACH: Welcome, everyone.",0,0,,,,,,,,,,0
+12.0,15.0,"This is 14.13 Psychology and Economics, also known",0,0,,,,,,,,,,0
+15.0,16.0,as Behavioral Economics.,0,0,,,,,,,,,,0
+16.0,18.0,My name is Frank Schilbach.,0,0,,,,,,,,,,0
+18.0,21.0,"I'm a faculty member in the Economics Department,",0,0,,,,,,,,,,0
+21.0,24.0,teaching and doing research in Behavioral Economics,0,0,,,,,,,,,,0
+24.0,28.0,and Psychology and Economics and Development Economics.,0,0,,,,,,,,,,0
+28.0,32.0,There's a syllabi over here in case anybody needs one.,0,0,,,,,,,,,,0
+32.0,35.0,"So let me sort of start with introducing ourselves,",0,0,,,,,,,,,,0
+35.0,36.0,including myself.,0,0,,,,,,,,,,0
+36.0,38.0,"As I said, I'm Frank Schilbach.",0,0,,,,,,,,,,0
+38.0,42.0,I'm an Economics PhD from Harvard recently.,0,0,,,,,,,,,,0
+42.0,45.0,I'm from Germany in case-- as you may have noticed.,0,0,,,,,,,,,,0
+45.0,48.0,I do research at the intersection of development,0,0,,,,,,,,,,0
+48.0,48.0,behavioral economics.,0,0,,,,,,,,,,0
+48.0,51.0,"In particular, I'm interested in integrating",0,0,,,,,,,,,,0
+51.0,54.0,psychological issues and helping us understand,0,0,,,,,,,,,,0
+54.0,57.0,better the lives of the poor.,0,0,,,,,,,,,,0
+57.0,60.0,"And so I study all sorts of issues related to poverty,",0,0,,,,,,,,,,0
+60.0,63.0,"how poverty itself affects people's behavior,",0,0,,,,,,,,,,0
+63.0,65.0,"and how conditions of poverty, or things",0,0,,,,,,,,,,0
+65.0,67.0,that are associated with poverty might feed back,0,0,,,,,,,,,,0
+67.0,71.0,into people's decision-making and their productivity or labor,0,0,,,,,,,,,,0
+71.0,72.0,market behaviors.,0,0,,,,,,,,,,0
+72.0,75.0,"And then perhaps, sort of lead to the persistence of poverty",0,0,,,,,,,,,,0
+75.0,77.0,through those kinds of effects.,1,1,100.0,0.3737938972124059,0.041850755167679804,1.0,0.0,0.0,1.0,0.0,0.0,0
+77.0,79.0,"So I have some work on financial constraints,",0,0,,,,,,,,,,0
+79.0,82.0,"how financial constraints affect people's behavior, in terms",0,0,,,,,,,,,,0
+82.0,84.0,of thinking about money itself.,0,0,,,,,,,,,,0
+84.0,86.0,I have some work on sleep deprivation,0,0,,,,,,,,,,0
+86.0,87.0,among the urban poor.,0,0,,,,,,,,,,0
+87.0,89.0,I'm thinking about pain and substance abuse,0,0,,,,,,,,,,0
+89.0,92.0,and how that might affect people's choices.,0,0,,,,,,,,,,0
+92.0,95.0,"Most recently, I'm interested in things",0,0,,,,,,,,,,0
+95.0,97.0,"related to mental health, in particular, depression",0,0,,,,,,,,,,0
+97.0,100.0,"and loneliness, how those might affect people's well-being,",0,0,,,,,,,,,,0
+100.0,104.0,and then their behaviors.,0,0,,,,,,,,,,0
+104.0,108.0,I have office hours where you can sign up on my websites.,0,0,,,,,,,,,,0
+108.0,110.0,"Currently, they're on Tuesday afternoons,",0,0,,,,,,,,,,0
+110.0,112.0,"but if you cannot find a time set work for you,",0,0,,,,,,,,,,0
+112.0,115.0,please email me and we'll find some time that works out.,0,0,,,,,,,,,,0
+115.0,116.0,My assistant is Krista Moody in case,0,0,,,,,,,,,,0
+116.0,118.0,you want to sort of get a hold of me,0,0,,,,,,,,,,0
+118.0,120.0,"and I'm not available for some reason,",0,0,,,,,,,,,,0
+120.0,123.0,you can reach out to her.,0,0,,,,,,,,,,0
+123.0,125.0,"So now, let me give you sort of the overview of the class.",0,0,,,,,,,,,,0
+125.0,127.0,I'm going to start sort of with four things.,0,0,,,,,,,,,,0
+127.0,129.0,"One, first, I'm going to sort of tell you",0,0,,,,,,,,,,0
+129.0,131.0,"what is this class, what is behavioral economics,",0,0,,,,,,,,,,0
+131.0,132.0,or what is psychology economics?,0,0,,,,,,,,,,0
+132.0,133.0,What do we mean by that?,0,0,,,,,,,,,,0
+133.0,135.0,"Is it sort of just putting two fields together,",0,0,,,,,,,,,,0
+135.0,137.0,"or is this something more specific,",0,0,,,,,,,,,,0
+137.0,138.0,which I'll argue it is.,0,0,,,,,,,,,,0
+138.0,140.0,I'm going to give you some example then,0,0,,,,,,,,,,0
+140.0,144.0,"about how you might use behavioral economics,",0,0,,,,,,,,,,0
+144.0,147.0,and a specific example and a policy that,0,0,,,,,,,,,,0
+147.0,148.0,might affect all of you.,1,1,100.0,0.4979065238036225,0.607285791093589,0.0,1.0,0.0,0.0,0.0,1.0,0
+148.0,150.0,"And in fact, it will because we have a specific laptop",1,1,100.0,0.4991355981315996,0.8478039006871865,0.0,1.0,0.0,0.0,0.0,1.0,0
+150.0,152.0,policy in this class.,0,0,,,,,,,,,,0
+152.0,154.0,And I'll tell you a little bit how to think about this.,0,0,,,,,,,,,,0
+154.0,155.0,There will also be a problem set that'll,0,0,,,,,,,,,,0
+155.0,157.0,help you think about this a bit more.,0,0,,,,,,,,,,0
+157.0,160.0,"Then we talk about somewhat boring, of course, logistics.",0,0,,,,,,,,,,0
+160.0,163.0,"And at the end, we do a questionnaire, a quiz,",0,0,,,,,,,,,,0
+163.0,165.0,"for everybody, in part, because we",0,0,,,,,,,,,,0
+165.0,166.0,want to know some information for you.,0,0,,,,,,,,,,0
+166.0,168.0,"In part, we want to sort of learn",0,0,,,,,,,,,,0
+168.0,171.0,a little bit about some decisions that you might make.,0,0,,,,,,,,,,0
+171.0,172.0,OK.,0,0,,,,,,,,,,0
+172.0,173.0,Great.,0,0,,,,,,,,,,0
+173.0,176.0,"Sorry, this is--",0,0,,,,,,,,,,0
+176.0,176.0,OK.,0,0,,,,,,,,,,0
+176.0,178.0,So what is psychology economics?,0,0,,,,,,,,,,0
+178.0,179.0,So you may have heard of this.,0,0,,,,,,,,,,0
+179.0,182.0,"The class used to be called economics and psychology,",0,0,,,,,,,,,,0
+182.0,184.0,or behavioral economics.,0,0,,,,,,,,,,0
+184.0,187.0,"For our purposes, that's kind of like all the same.",0,0,,,,,,,,,,0
+187.0,190.0,Some economists sort of argue that all economics,0,0,,,,,,,,,,0
+190.0,191.0,is about behavior.,0,0,,,,,,,,,,0
+191.0,195.0,So like behavioral economics is sort of a bit of a weird word.,0,0,,,,,,,,,,0
+195.0,197.0,So that's why partially I'm using sort of the word,0,0,,,,,,,,,,0
+197.0,199.0,psychology and economics.,0,0,,,,,,,,,,0
+199.0,201.0,"In some sense, it's sort of broader than that.",0,0,,,,,,,,,,0
+201.0,205.0,"One definition is, ""it's a field of academic research",0,0,,,,,,,,,,0
+205.0,206.0,that studies the joint influences,0,0,,,,,,,,,,0
+206.0,210.0,"of psychological and economic factors on behaviors.""",0,0,,,,,,,,,,0
+210.0,211.0,You could be sort of broader and say,0,0,,,,,,,,,,0
+211.0,213.0,we're trying to integrate insights from not just,0,0,,,,,,,,,,0
+213.0,216.0,"psychology, but also anthropology, sociology,",0,0,,,,,,,,,,0
+216.0,219.0,"medicine, psychiatry, et cetera, and so on, into economics.",0,0,,,,,,,,,,0
+219.0,223.0,And trying with an attempt to make economic models more,0,0,,,,,,,,,,0
+223.0,226.0,"realistic, and therefore, more predictive and help us",0,0,,,,,,,,,,0
+226.0,228.0,understand people's behavior better.,0,0,,,,,,,,,,0
+228.0,231.0,"And then help us make better policies, perhaps,",0,0,,,,,,,,,,0
+231.0,234.0,in trying to influence people's behavior.,0,0,,,,,,,,,,0
+234.0,238.0,"Now, as I said, that's medicine, sociology, et cetera.",0,0,,,,,,,,,,0
+238.0,240.0,"Broadly, we're trying to use insight from those fields",0,0,,,,,,,,,,0
+240.0,242.0,and try and understand how we missed something,0,0,,,,,,,,,,0
+242.0,244.0,by making the fairly stark assumptions,0,0,,,,,,,,,,0
+244.0,247.0,that economic models usually make.,0,0,,,,,,,,,,0
+247.0,250.0,That leads me to what are then the standard economics models?,0,0,,,,,,,,,,0
+250.0,253.0,"In some sense, what we're going to try and study to some degree",0,0,,,,,,,,,,0
+253.0,255.0,"is deviations from the classical,",0,0,,,,,,,,,,0
+255.0,257.0,or sort of the standard economic model.,0,0,,,,,,,,,,0
+257.0,259.0,"So then, of course, we need to understand what",0,0,,,,,,,,,,0
+259.0,260.0,is the standard economic model?,0,0,,,,,,,,,,0
+260.0,263.0,"To start with, which leads me to impart some prerequisites",0,0,,,,,,,,,,0
+263.0,265.0,"of the class, or you should have taken",1,1,100.0,0.5442835442688536,0.32905213820521617,0.0,1.0,0.0,1.0,0.0,0.0,0
+265.0,267.0,at least some economics or--,0,0,,,,,,,,,,0
+267.0,269.0,some economics to start with because I'm,0,0,,,,,,,,,,0
+269.0,272.0,going to talk a lot about sort of deviations from those models,0,0,,,,,,,,,,0
+272.0,272.0,and sort of--,0,0,,,,,,,,,,0
+272.0,275.0,"if you haven't taken any class before,",0,0,,,,,,,,,,0
+275.0,277.0,"don't really know that very well,",4,4,100.0,0.4749664206400199,0.28598636206976946,0.25,0.75,0.0,1.0,0.0,0.0,0
+277.0,279.0,then understanding the deviations,0,0,,,,,,,,,,0
+279.0,281.0,will be a little bit tricky.,0,0,,,,,,,,,,0
+281.0,284.0,"So for those of you who have taken economic classes,",0,0,,,,,,,,,,0
+284.0,286.0,what do you usually assume about people's behavior?,1,1,100.0,0.4758982828740984,0.24394615795133898,0.0,1.0,0.0,1.0,0.0,0.0,0
+286.0,288.0,What are some of the assumptions that you,0,0,,,,,,,,,,0
+288.0,292.0,make about economic behavior?,0,0,,,,,,,,,,0
+292.0,293.0,Yes.,0,0,,,,,,,,,,0
+293.0,295.0,AUDIENCE: Stable preferences.,0,0,,,,,,,,,,0
+295.0,298.0,"FRANK SCHILBACH: Stable preferences, yes.",0,0,,,,,,,,,,0
+298.0,300.0,"So first, well-defined preferences",0,0,,,,,,,,,,0
+300.0,303.0,in the sense of like people know what their preferences are.,0,0,,,,,,,,,,0
+303.0,304.0,They can state them.,0,0,,,,,,,,,,0
+304.0,306.0,And then they're also stable in the sense of when,0,0,,,,,,,,,,0
+306.0,311.0,"I ask you today would you rather have apples or bananas,",0,0,,,,,,,,,,0
+311.0,313.0,that will not change unless there's,0,0,,,,,,,,,,0
+313.0,316.0,sort of new information or your circumstances change.,0,0,,,,,,,,,,0
+316.0,318.0,"Of course, if I ask you tomorrow and you already",0,0,,,,,,,,,,0
+318.0,321.0,"have a bunch of apples, and then you'd say you want bananas,",0,0,,,,,,,,,,0
+321.0,323.0,that doesn't mean your preferences of changed.,0,0,,,,,,,,,,0
+323.0,325.0,"But if I ask you about tomorrow, what would you like for lunch,",1,1,100.0,0.47366850096188723,0.39053576939532997,0.0,1.0,0.0,1.0,0.0,0.0,0
+325.0,328.0,"you tell me a choice, you want apples rather than bananas.",0,0,,,,,,,,,,0
+328.0,331.0,"And then tomorrow, you show up and nothing else has changed",0,0,,,,,,,,,,0
+331.0,332.0,"and you say, now, I want bananas.",0,0,,,,,,,,,,0
+332.0,335.0,"Well then, your preferences are not stable.",0,0,,,,,,,,,,0
+335.0,336.0,"That's one assumption, yes.",0,0,,,,,,,,,,0
+336.0,337.0,What else do you have?,0,0,,,,,,,,,,0
+337.0,338.0,Yeah.,0,0,,,,,,,,,,0
+338.0,340.0,"AUDIENCE: More broadly, they're rational.",2,2,100.0,0.5480556182425467,0.17929575680977264,0.0,1.0,0.0,1.0,0.0,0.0,0
+340.0,341.0,FRANK SCHILBACH: Yes.,0,0,,,,,,,,,,0
+341.0,343.0,And what does that mean?,0,0,,,,,,,,,,0
+343.0,345.0,AUDIENCE: They behaved deterministically,1,1,100.0,0.5090055400090441,0.534141670824665,0.0,1.0,0.0,0.0,1.0,0.0,0
+345.0,347.0,to optimize some utility function.,0,0,,,,,,,,,,0
+347.0,348.0,"FRANK SCHILBACH: Right, exactly.",0,0,,,,,,,,,,0
+348.0,351.0,So people essentially optimize some utility function.,0,0,,,,,,,,,,0
+351.0,353.0,"So we say here, people have the utility function",0,0,,,,,,,,,,0
+353.0,355.0,and know what that is.,0,0,,,,,,,,,,0
+355.0,356.0,And you're sort of saying they maximize it,0,0,,,,,,,,,,0
+356.0,358.0,to optimize in a certain way.,0,0,,,,,,,,,,0
+358.0,361.0,They don't make mistakes in that maximization process.,0,0,,,,,,,,,,0
+361.0,366.0,"So that's to say if you tell me you like apples over bananas,",2,0,0.0,,,,,,,,,0
+366.0,369.0,"and then you choose bananas, well then, something",0,0,,,,,,,,,,0
+369.0,370.0,is sort of going wrong in some ways,0,0,,,,,,,,,,0
+370.0,371.0,that we haven't fully understood.,0,0,,,,,,,,,,0
+371.0,373.0,It might be that you sort of like just,0,0,,,,,,,,,,0
+373.0,376.0,making mistakes that could be construed as irrational.,1,1,100.0,0.4731445811767499,0.4622741925438669,0.0,1.0,0.0,0.0,1.0,0.0,0
+376.0,379.0,It's hard to rationalize with a model.,0,0,,,,,,,,,,0
+379.0,380.0,What else?,0,0,,,,,,,,,,0
+380.0,381.0,AUDIENCE: Self-interest.,0,0,,,,,,,,,,0
+381.0,383.0,"FRANK SCHILBACH: Self-interest, yes.",0,0,,,,,,,,,,0
+383.0,386.0,So like usually in a lot of models all like this sort of--,0,0,,,,,,,,,,0
+386.0,389.0,the easiest model is a very narrowly defined self-interest,4,3,75.0,0.5017276450478935,0.38888990734228573,0.0,1.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0
+389.0,391.0,is what people care about themselves.,0,0,,,,,,,,,,0
+391.0,394.0,They care about what they consume,0,0,,,,,,,,,,0
+394.0,395.0,"and not about what others consume,",0,0,,,,,,,,,,0
+395.0,398.0,or what others think of them.,0,0,,,,,,,,,,0
+398.0,402.0,So sort of narrowly defined self-interest.,0,0,,,,,,,,,,0
+402.0,402.0,Yes?,0,0,,,,,,,,,,0
+402.0,404.0,AUDIENCE: People have the self-control,0,0,,,,,,,,,,0
+404.0,406.0,to [? smooth their ?] consumption over time.,0,0,,,,,,,,,,0
+406.0,407.0,FRANK SCHILBACH: Yes.,0,0,,,,,,,,,,0
+407.0,409.0,"So essentially, perfect self-control",0,0,,,,,,,,,,0
+409.0,412.0,usually is sort of one version of putting that.,0,0,,,,,,,,,,0
+412.0,414.0,One version of putting that is in some sense sort of going,0,0,,,,,,,,,,0
+414.0,416.0,back to what you saying earlier is sort of,0,0,,,,,,,,,,0
+416.0,417.0,to say stable preferences.,0,0,,,,,,,,,,0
+417.0,420.0,"If I'm telling you I'd like to exercise tomorrow,",3,2,66.66666666666666,0.4922517255143968,0.524756687560512,0.0,1.0,0.0,0.5,0.0,0.5,0
+420.0,422.0,"and that's my preference, tomorrow I'm",0,0,,,,,,,,,,0
+422.0,425.0,"not going to be like, oh, yeah, actually, I changed my mind",0,0,,,,,,,,,,0
+425.0,428.0,"and now I'm just watching movies, or the like, right?",0,0,,,,,,,,,,0
+428.0,430.0,So that's the version of sort of preferences being stable.,0,0,,,,,,,,,,0
+430.0,433.0,But the inherent underlying issue there,0,0,,,,,,,,,,0
+433.0,435.0,"is like self-control problems in the sense of like,",0,0,,,,,,,,,,0
+435.0,437.0,"if I like certain things, or make",0,0,,,,,,,,,,0
+437.0,440.0,"certain plans for the future, I have the self-control",0,0,,,,,,,,,,0
+440.0,441.0,to follow through on those plans.,0,0,,,,,,,,,,0
+441.0,442.0,That's usually an assumption.,0,0,,,,,,,,,,0
+442.0,447.0,And that then shows up as preferences being stable.,0,0,,,,,,,,,,0
+447.0,447.0,What else?,0,0,,,,,,,,,,0
+447.0,448.0,Yeah.,0,0,,,,,,,,,,0
+448.0,450.0,AUDIENCE: They prefer consumption today,0,0,,,,,,,,,,0
+450.0,451.0,than consumption tomorrow.,0,0,,,,,,,,,,0
+451.0,453.0,[INAUDIBLE],0,0,,,,,,,,,,0
+453.0,454.0,FRANK SCHILBACH: Yeah.,0,0,,,,,,,,,,0
+454.0,456.0,"So usually, there is like a discount factor",0,0,,,,,,,,,,0
+456.0,459.0,in terms of how much you like consumption today,0,0,,,,,,,,,,0
+459.0,461.0,versus consumption tomorrow.,0,0,,,,,,,,,,0
+461.0,463.0,That is usually in any economic model.,1,1,100.0,0.5797932555369767,0.47365463154688003,0.0,1.0,0.0,0.0,1.0,0.0,0
+463.0,467.0,"Usually, we think of like the discount factor being constant,",0,0,,,,,,,,,,0
+467.0,469.0,as like how you think about today versus tomorrow,0,0,,,,,,,,,,0
+469.0,472.0,is the same as you think about today versus in two,0,0,,,,,,,,,,0
+472.0,474.0,"days from now, or like a year from now and a year and a day",0,0,,,,,,,,,,0
+474.0,475.0,from now.,0,0,,,,,,,,,,0
+475.0,478.0,"So usually, there's a constant discount factor for the future.",0,0,,,,,,,,,,0
+478.0,482.0,"Usually, we sort of employ economic-- sorry--",0,0,,,,,,,,,,0
+482.0,486.0,constant discounting or exponential discounting.,0,0,,,,,,,,,,0
+486.0,487.0,What else do we have?,0,0,,,,,,,,,,0
+487.0,488.0,Yeah.,0,0,,,,,,,,,,0
+488.0,490.0,AUDIENCE: Risk aversion.,1,0,0.0,,,,,,,,,0
+490.0,491.0,"FRANK SCHILBACH: Yes, risk aversion",0,0,,,,,,,,,,0
+491.0,496.0,"in the sense of, I guess, people are risk averse,",0,0,,,,,,,,,,0
+496.0,499.0,and people often sort of define their preferences over outcome.,0,0,,,,,,,,,,0
+499.0,502.0,"So they have a utility function that we tend to concave,",0,0,,,,,,,,,,0
+502.0,503.0,and the utility function is-- and we'll,0,0,,,,,,,,,,0
+503.0,506.0,get to this in a few lectures.,0,0,,,,,,,,,,0
+506.0,508.0,But the utility function is concave,0,0,,,,,,,,,,0
+508.0,511.0,and it's defined over outcome as opposed to over changes,0,0,,,,,,,,,,0
+511.0,512.0,of outcomes.,0,0,,,,,,,,,,0
+512.0,514.0,And that shows up usually as sort of like essentially,0,0,,,,,,,,,,0
+514.0,518.0,"like a strictly concave utility function,",2,2,100.0,0.5204287425927483,0.41661395646390253,0.0,1.0,0.0,0.5,0.5,0.0,0
+518.0,522.0,and that's risk aversion.,4,3,75.0,0.5237852220122221,0.2462561903497836,0.0,1.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0
+522.0,525.0,"What about information, how do people think about information?",4,4,100.0,0.5269905977045926,0.32242926553267026,0.0,1.0,0.0,0.75,0.25,0.0,0
+525.0,526.0,How do they use information?,0,0,,,,,,,,,,0
+526.0,527.0,AUDIENCE: Bayesian.,0,0,,,,,,,,,,0
+527.0,528.0,FRANK SCHILBACH: Bayesian.,0,0,,,,,,,,,,0
+528.0,529.0,And what does that mean?,0,0,,,,,,,,,,0
+529.0,531.0,AUDIENCE: They update [? their prior. ?],0,0,,,,,,,,,,0
+531.0,532.0,FRANK SCHILBACH: Exactly.,0,0,,,,,,,,,,0
+532.0,536.0,So people essentially are perfect information processors.,0,0,,,,,,,,,,0
+536.0,537.0,You can call them Bayesians.,0,0,,,,,,,,,,0
+537.0,539.0,"But essentially, it's sort of-- for those of you",0,0,,,,,,,,,,0
+539.0,541.0,"know that-- it's sort of did they use Bayes' rule,",0,0,,,,,,,,,,0
+541.0,543.0,"essentially, which is to say if you gave",0,0,,,,,,,,,,0
+543.0,546.0,"a statistician a problem how to update information,",0,0,,,,,,,,,,0
+546.0,549.0,people are able to do that in their heads.,0,0,,,,,,,,,,0
+549.0,550.0,And that's a pretty stark assumption.,0,0,,,,,,,,,,0
+550.0,552.0,"But essentially, it's like when you people have",0,0,,,,,,,,,,0
+552.0,556.0,"certain information, standard economics does not necessarily",0,0,,,,,,,,,,0
+556.0,559.0,assume that everybody has full information in a sense,0,0,,,,,,,,,,0
+559.0,560.0,that everybody knows everything.,0,0,,,,,,,,,,0
+560.0,563.0,"But if you give them some information,",0,0,,,,,,,,,,0
+563.0,566.0,"then they update their beliefs accordingly, right?",0,0,,,,,,,,,,0
+566.0,568.0,"So they-- essentially, they optimally use new information",0,0,,,,,,,,,,0
+568.0,570.0,"and then form their beliefs, their posterior beliefs based",0,0,,,,,,,,,,0
+570.0,574.0,"on having new information and what they believe previously,",0,0,,,,,,,,,,0
+574.0,575.0,their priors.,0,0,,,,,,,,,,0
+575.0,577.0,"There's another assumption, usually,",0,0,,,,,,,,,,0
+577.0,578.0,and I sort of can actually sort of,0,0,,,,,,,,,,0
+578.0,582.0,"put these out for you, which is, there's another assumption.",0,0,,,,,,,,,,0
+582.0,586.0,"That is, people have no taste for beliefs or information.",0,0,,,,,,,,,,0
+586.0,587.0,What do we mean by that?,0,0,,,,,,,,,,0
+587.0,589.0,"We mean by that is, essentially, people",0,0,,,,,,,,,,0
+589.0,591.0,use information only to make decisions.,0,0,,,,,,,,,,0
+591.0,593.0,So if you tell me something about,0,0,,,,,,,,,,0
+593.0,594.0,"like what's going to happen tomorrow,",0,0,,,,,,,,,,0
+594.0,597.0,"or if you tell me something about my health status,",0,0,,,,,,,,,,0
+597.0,600.0,"or the like, I use that to make better decisions.",0,0,,,,,,,,,,0
+600.0,603.0,"So if you tell me I'm sick, I'm going to use that information",0,0,,,,,,,,,,0
+603.0,605.0,to go to the doctor.,0,0,,,,,,,,,,0
+605.0,607.0,But people usually don't assume that people,1,1,100.0,0.8909563965118376,0.2658464737196217,0.0,0.0,1.0,1.0,0.0,0.0,0
+607.0,609.0,have certain beliefs about whether they're,0,0,,,,,,,,,,0
+609.0,611.0,"sick or healthy, or whether they're smart or not,",0,0,,,,,,,,,,0
+611.0,613.0,or they are good looking or not.,0,0,,,,,,,,,,0
+613.0,616.0,"Usually, the assumption that beliefs are only",0,0,,,,,,,,,,0
+616.0,619.0,used-- information is only used to make better decision.,0,0,,,,,,,,,,0
+619.0,621.0,Not that people get utility from beliefs.,0,0,,,,,,,,,,0
+621.0,623.0,"But instead, you might say, well,",0,0,,,,,,,,,,0
+623.0,625.0,"I'm really good looking and smart,",0,0,,,,,,,,,,0
+625.0,628.0,and maybe smarter than you actually are.,0,0,,,,,,,,,,0
+628.0,629.0,And the reason why people might believe that,1,1,100.0,0.5979944869863925,0.5670212282182062,0.0,0.0,1.0,0.0,1.0,0.0,0
+629.0,632.0,is because it makes them feel good about themselves.,1,0,0.0,,,,,,,,,0
+632.0,638.0,That's usually an assumption that standard economic models,0,0,,,,,,,,,,0
+638.0,639.0,make.,0,0,,,,,,,,,,0
+639.0,640.0,I think we mentioned almost everything.,0,0,,,,,,,,,,0
+640.0,642.0,We sort of said Bayesian information processor--,0,0,,,,,,,,,,0
+642.0,644.0,essentially processing information,0,0,,,,,,,,,,0
+644.0,647.0,"optimally-- well-defined and stable preferences,",0,0,,,,,,,,,,0
+647.0,650.0,"maximize expected utility, which is sort of like, in some sense,",2,0,0.0,,,,,,,,,0
+650.0,654.0,"rationality if you want, apply exponential discount weighting",1,1,100.0,0.6995119837383168,0.410495686031223,0.0,0.0,1.0,1.0,0.0,0.0,0
+654.0,656.0,current and future well-being.,0,0,,,,,,,,,,0
+656.0,660.0,People are narrowly defined in terms of their self-interest.,0,0,,,,,,,,,,0
+660.0,664.0,"And people have preferences for final outcomes, not changes.",0,0,,,,,,,,,,0
+664.0,666.0,"So what you care about is how the weather is today, not",0,0,,,,,,,,,,0
+666.0,670.0,kind of how the weather changed between yesterday and today,0,0,,,,,,,,,,0
+670.0,672.0,or tomorrow.,0,0,,,,,,,,,,0
+672.0,673.0,And we'll talk about all of these.,0,0,,,,,,,,,,0
+673.0,675.0,"By the way, these are all sort of some terms that",0,0,,,,,,,,,,0
+675.0,677.0,seem maybe unfamiliar to you.,0,0,,,,,,,,,,0
+677.0,679.0,We'll talk about all of these kinds of assumptions,0,0,,,,,,,,,,0
+679.0,683.0,and perhaps how to deviate from them specifically.,0,0,,,,,,,,,,0
+683.0,683.0,OK.,0,0,,,,,,,,,,0
+683.0,686.0,"So now, that we have those assumptions, now",0,0,,,,,,,,,,0
+686.0,689.0,what kinds of deviations when you look into the world--,0,0,,,,,,,,,,0
+689.0,691.0,and sort of one part how you think,0,0,,,,,,,,,,0
+691.0,693.0,"about behavioral economics is, in some sense,",0,0,,,,,,,,,,0
+693.0,695.0,"think about the world, and try to sort of observe",0,0,,,,,,,,,,0
+695.0,696.0,what's going on in the world.,0,0,,,,,,,,,,0
+696.0,698.0,And try to see which assumptions might be,0,0,,,,,,,,,,0
+698.0,701.0,violated in an important way.,0,0,,,,,,,,,,0
+701.0,703.0,And try to sort of improve our models.,0,0,,,,,,,,,,0
+703.0,705.0,So when you think about the world,0,0,,,,,,,,,,0
+705.0,706.0,"and look at these assumptions, can you",0,0,,,,,,,,,,0
+706.0,710.0,come up with real world examples that might sort of violate,0,0,,,,,,,,,,0
+710.0,714.0,these assumptions?,0,0,,,,,,,,,,0
+714.0,716.0,Yes.,0,0,,,,,,,,,,0
+716.0,718.0,AUDIENCE: The last assumption that you,0,0,,,,,,,,,,0
+718.0,723.0,"listed, the one of taste and beliefs or information",0,0,,,,,,,,,,0
+723.0,725.0,"is violated on a constant basis, people",0,0,,,,,,,,,,0
+725.0,728.0,tend to believe what they want to believe.,0,0,,,,,,,,,,0
+728.0,732.0,"FRANK SCHILBACH: And do you have an example, a specific?",0,0,,,,,,,,,,0
+732.0,735.0,AUDIENCE: This is very common as it regards political matters.,0,0,,,,,,,,,,0
+735.0,737.0,I'm not going to name a particular topic,0,0,,,,,,,,,,0
+737.0,740.0,because obvious reasons.,0,0,,,,,,,,,,0
+740.0,747.0,But people often choose to discount information that,0,0,,,,,,,,,,0
+747.0,748.0,goes against their beliefs.,0,0,,,,,,,,,,0
+748.0,751.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+751.0,753.0,So one reason could be-- and there's quite a bit of work,0,0,,,,,,,,,,0
+753.0,754.0,recently.,0,0,,,,,,,,,,0
+754.0,756.0,We'll talk a little bit about in this class about sort,0,0,,,,,,,,,,0
+756.0,758.0,of how political beliefs or other reasons,0,0,,,,,,,,,,0
+758.0,761.0,why people might be motivated to believe certain things.,0,0,,,,,,,,,,0
+761.0,765.0,"One clear example would be climate change, not just",0,0,,,,,,,,,,0
+765.0,766.0,because of political reasons.,0,0,,,,,,,,,,0
+766.0,768.0,"There's some interesting work about,",0,0,,,,,,,,,,0
+768.0,770.0,"when people live in flood areas, for example,",0,0,,,,,,,,,,0
+770.0,771.0,what do they think about climate change?,0,0,,,,,,,,,,0
+771.0,774.0,"And you might sort of say, well, if you really",0,0,,,,,,,,,,0
+774.0,777.0,"live in an area that's potentially affected by floods,",0,0,,,,,,,,,,0
+777.0,778.0,you might really want to know about climate change,0,0,,,,,,,,,,0
+778.0,781.0,and know what's going on and really try to inform yourself.,3,2,66.66666666666666,0.4677311391196479,0.40669724548430786,0.0,1.0,0.0,1.0,0.0,0.0,0
+781.0,783.0,But what people tend to do is sort of try to ignore the issue,10,8,80.0,0.4887079929870504,0.42653547530556096,0.0,1.0,0.0,0.375,0.625,0.0,0
+783.0,787.0,and try to sort of be happy as long as sort of nothing,13,13,100.0,0.48940725384736583,0.4332720218812685,0.0,1.0,0.0,0.46153846153846156,0.5384615384615384,0.0,0
+787.0,788.0,happens.,0,0,,,,,,,,,,0
+788.0,791.0,"Now, that's one example, yes.",1,0,0.0,,,,,,,,,0
+791.0,793.0,Yes.,0,0,,,,,,,,,,0
+793.0,795.0,AUDIENCE: Some purposes might not be well-defined.,0,0,,,,,,,,,,0
+795.0,799.0,"So say, I have a decision on what I want to eat.",0,0,,,,,,,,,,0
+799.0,802.0,I want to eat steak over chicken if I'm,0,0,,,,,,,,,,0
+802.0,804.0,presented with the opportunity.,0,0,,,,,,,,,,0
+804.0,808.0,"But I prefer chicken over pork, but I might else",0,0,,,,,,,,,,0
+808.0,810.0,prefer pork over steak.,0,0,,,,,,,,,,0
+810.0,811.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+811.0,813.0,AUDIENCE: So it's not always well-defined.,0,0,,,,,,,,,,0
+813.0,813.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+813.0,815.0,So one part that you're telling is essentially--,0,0,,,,,,,,,,0
+815.0,818.0,so one part might be it might not just be well-defined.,0,0,,,,,,,,,,0
+818.0,820.0,"There's other issues, like, for example,",0,0,,,,,,,,,,0
+820.0,822.0,that irrelevant other-- there's an assumption economics.,0,0,,,,,,,,,,0
+822.0,825.0,"Usually, as they say, if you choose between A and B,",0,0,,,,,,,,,,0
+825.0,827.0,the availability of C should not matter,0,0,,,,,,,,,,0
+827.0,831.0,"for your choice between A and B. But often, that's not the case.",0,0,,,,,,,,,,0
+831.0,832.0,So if I offer you apples and bananas,0,0,,,,,,,,,,0
+832.0,834.0,"and you also can get cherries, now",0,0,,,,,,,,,,0
+834.0,836.0,suddenly your choice between apples and bananas,0,0,,,,,,,,,,0
+836.0,839.0,might change even if you can't get the cherries--,0,0,,,,,,,,,,0
+839.0,843.0,"sorry, even if you don't choose the cherries eventually.",0,0,,,,,,,,,,0
+843.0,843.0,Exactly.,0,0,,,,,,,,,,0
+843.0,845.0,There might be sort of peoples' preferences,0,0,,,,,,,,,,0
+845.0,847.0,might not be well-defined.,0,0,,,,,,,,,,0
+847.0,849.0,They might also not be stable.,0,0,,,,,,,,,,0
+849.0,850.0,Any other example?,0,0,,,,,,,,,,0
+850.0,851.0,Yes.,0,0,,,,,,,,,,0
+851.0,854.0,"AUDIENCE: Also, for the well-defined preferences,",0,0,,,,,,,,,,0
+854.0,856.0,we have information processing constraints.,0,0,,,,,,,,,,0
+856.0,859.0,"If I'm given a menu of 100 choices,",0,0,,,,,,,,,,0
+859.0,863.0,it's going to be difficult for me to know which one.,0,0,,,,,,,,,,0
+863.0,865.0,"FRANK SCHILBACH: Right, exactly.",0,0,,,,,,,,,,0
+865.0,869.0,So people have lots of information around themselves.,0,0,,,,,,,,,,0
+869.0,873.0,"And if you think about to process that information,",0,0,,,,,,,,,,0
+873.0,876.0,"if you go to a supermarket, it's impossible to know",0,0,,,,,,,,,,0
+876.0,879.0,"all the prices, all the goods, and make all these choices.",0,0,,,,,,,,,,0
+879.0,881.0,"So in some sense, there's an abundance of information",0,0,,,,,,,,,,0
+881.0,882.0,everywhere.,0,0,,,,,,,,,,0
+882.0,887.0,And we have to sort of figure out how to deal with that.,0,0,,,,,,,,,,0
+887.0,887.0,Any other example?,0,0,,,,,,,,,,0
+887.0,889.0,Yes.,0,0,,,,,,,,,,0
+889.0,895.0,AUDIENCE: Some people who might have preferences [INAUDIBLE],0,0,,,,,,,,,,0
+895.0,897.0,"equal an outcome of getting $1,500",0,0,,,,,,,,,,0
+897.0,900.0,would be different if you were initially,0,0,,,,,,,,,,0
+900.0,903.0,"promised $1,000 versus if you [INAUDIBLE]..",0,0,,,,,,,,,,0
+903.0,904.0,"FRANK SCHILBACH: Right, exactly.",0,0,,,,,,,,,,0
+904.0,909.0,So one part is to say people have preferences,0,0,,,,,,,,,,0
+909.0,911.0,"of a final outcome, not changes, which",0,0,,,,,,,,,,0
+911.0,916.0,"is to say you might feel about the weather in certain ways,",0,0,,,,,,,,,,0
+916.0,919.0,"you know, depending on how the weather was yesterday.",0,0,,,,,,,,,,0
+919.0,923.0,Another version of that would be you evaluate the outcomes,0,0,,,,,,,,,,0
+923.0,924.0,that you get based on your expectations.,0,0,,,,,,,,,,0
+924.0,926.0,"And sort of if you thought, you know,",0,0,,,,,,,,,,0
+926.0,930.0,today is going to be really nice or your day is going to be,0,0,,,,,,,,,,0
+930.0,932.0,"really good, but then it happened to be not as good",0,0,,,,,,,,,,0
+932.0,935.0,for whatever reason-- the weather is bad or something bad,0,0,,,,,,,,,,0
+935.0,937.0,happen to you today--,0,0,,,,,,,,,,0
+937.0,939.0,"the typical assumption would be just say, well,",0,0,,,,,,,,,,0
+939.0,941.0,you should just evaluate the final outcome.,0,0,,,,,,,,,,0
+941.0,944.0,It shouldn't matter what you thought about previously what,0,0,,,,,,,,,,0
+944.0,945.0,might happen.,0,0,,,,,,,,,,0
+945.0,947.0,You're going to look at what happens at the end.,0,0,,,,,,,,,,0
+947.0,952.0,And that's how you evaluate your well-being.,0,0,,,,,,,,,,0
+952.0,953.0,Yes.,0,0,,,,,,,,,,0
+953.0,956.0,"AUDIENCE: You might need a commitment device,",0,0,,,,,,,,,,0
+956.0,959.0,so that you--,0,0,,,,,,,,,,0
+959.0,961.0,you might avoid buying potato chips,0,0,,,,,,,,,,0
+961.0,963.0,because you think you'll eat them.,0,0,,,,,,,,,,0
+963.0,964.0,That didn't really make sense.,0,0,,,,,,,,,,0
+964.0,965.0,[INAUDIBLE],0,0,,,,,,,,,,0
+965.0,966.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+966.0,968.0,So people might on purpose restrict their choices,0,0,,,,,,,,,,0
+968.0,971.0,"in certain ways, right?",0,0,,,,,,,,,,0
+971.0,972.0,And this is what gets me eventually,0,0,,,,,,,,,,0
+972.0,974.0,to the laptop policy.,0,0,,,,,,,,,,0
+974.0,976.0,But people might sort of essentially,0,0,,,,,,,,,,0
+976.0,981.0,know that in the future they make certain choices.,0,0,,,,,,,,,,0
+981.0,983.0,"For example, in the laptop case, you might say,",0,0,,,,,,,,,,0
+983.0,986.0,I'm going to use a laptop in class,0,0,,,,,,,,,,0
+986.0,989.0,with all the best intentions to taking notes and paying,4,4,100.0,0.5059621914524186,0.467708290823149,0.0,1.0,0.0,0.0,1.0,0.0,0
+989.0,989.0,attention.,0,0,,,,,,,,,,0
+989.0,991.0,"But you know, at the end of the day,",0,0,,,,,,,,,,0
+991.0,993.0,"you know, you're going to watch the football review",0,0,,,,,,,,,,0
+993.0,994.0,from yesterday or whatever.,0,0,,,,,,,,,,0
+994.0,996.0,Other stuff comes up.,0,0,,,,,,,,,,0
+996.0,998.0,You're going to chat with your friends and so on and so forth.,0,0,,,,,,,,,,0
+998.0,1000.0,"So now, in some sense, if you're as sophisticated,",0,0,,,,,,,,,,0
+1000.0,1003.0,as in if you know what you're going to do in case,0,0,,,,,,,,,,0
+1003.0,1005.0,"you sort of make certain choices, you might say,",0,0,,,,,,,,,,0
+1005.0,1011.0,I choose not to even allow myself to use a laptop at all.,0,0,,,,,,,,,,0
+1011.0,1014.0,The reason being because I know that essentially I'm going,0,0,,,,,,,,,,0
+1014.0,1015.0,to misbehave in the future.,0,0,,,,,,,,,,0
+1015.0,1017.0,"And that's we'll talk about this soon,",0,0,,,,,,,,,,0
+1017.0,1020.0,"I think in lecture three or four, which is essentially",0,0,,,,,,,,,,0
+1020.0,1021.0,"people's demand for commitment, as we",2,1,50.0,0.4962648751650629,0.7185786221345769,0.0,1.0,0.0,0.0,0.0,1.0,0
+1021.0,1023.0,"call it, which is to say people have demand",0,0,,,,,,,,,,0
+1023.0,1025.0,for restricting their choice.,0,0,,,,,,,,,,0
+1025.0,1027.0,"And in any neoclassical model, this doesn't make any sense.",0,0,,,,,,,,,,0
+1027.0,1030.0,Because you're going to choose optimally anyway.,0,0,,,,,,,,,,0
+1030.0,1032.0,And you're going to make the best choice for yourself,0,0,,,,,,,,,,0
+1032.0,1032.0,in any case.,0,0,,,,,,,,,,0
+1032.0,1033.0,That's an assumption.,0,0,,,,,,,,,,0
+1033.0,1036.0,So why would you ever sort of shut down certain choices?,0,0,,,,,,,,,,0
+1036.0,1038.0,"Because, for example, in an emergency,",0,0,,,,,,,,,,0
+1038.0,1039.0,or there might be something really important,0,0,,,,,,,,,,0
+1039.0,1041.0,coming up in class where you might,0,0,,,,,,,,,,0
+1041.0,1043.0,want to use your laptop regardless of what's happening.,0,0,,,,,,,,,,0
+1043.0,1045.0,Why would you shut that down?,0,0,,,,,,,,,,0
+1045.0,1046.0,Exactly.,0,0,,,,,,,,,,0
+1046.0,1050.0,So demand for commitment is another example.,0,0,,,,,,,,,,0
+1050.0,1051.0,Yes.,0,0,,,,,,,,,,0
+1051.0,1055.0,AUDIENCE: People are also not anywhere near perfect Bayesian,0,0,,,,,,,,,,0
+1055.0,1059.0,information processors either.,0,0,,,,,,,,,,0
+1059.0,1063.0,"Or as a general rule, people are pretty",0,0,,,,,,,,,,0
+1063.0,1070.0,bad at updating their beliefs based on new information.,0,0,,,,,,,,,,0
+1070.0,1073.0,And we frequently traffic in 100% and 0%,0,0,,,,,,,,,,0
+1073.0,1079.0,"certainties very often, which far more often than what",0,0,,,,,,,,,,0
+1079.0,1083.0,you would expect from a Bayesian information processor.,0,0,,,,,,,,,,0
+1083.0,1084.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+1084.0,1085.0,AUDIENCE: Practically not [INAUDIBLE]..,0,0,,,,,,,,,,0
+1085.0,1086.0,FRANK SCHILBACH: Exactly.,0,0,,,,,,,,,,0
+1086.0,1089.0,So one summary of that is to say Bayes',1,1,100.0,0.4189886025099655,0.3583084394789215,1.0,0.0,0.0,1.0,0.0,0.0,0
+1089.0,1091.0,"rule, a lot of this sort of updating behavior,",0,0,,,,,,,,,,0
+1091.0,1092.0,is really hard.,0,0,,,,,,,,,,0
+1092.0,1093.0,It's actually tough to do.,0,0,,,,,,,,,,0
+1093.0,1096.0,"And for those of you who do statistics, math, et cetera,",0,0,,,,,,,,,,0
+1096.0,1098.0,you might be able to do that very well.,0,0,,,,,,,,,,0
+1098.0,1099.0,But in a way you're a very small share,0,0,,,,,,,,,,0
+1099.0,1103.0,of the population who actually does that well.,0,0,,,,,,,,,,0
+1103.0,1107.0,"But even among those, there's a bunch of stuff",0,0,,,,,,,,,,0
+1107.0,1108.0,that's really hard to compute in your head.,0,0,,,,,,,,,,0
+1108.0,1110.0,You might be able to write it down and figure it out,0,0,,,,,,,,,,0
+1110.0,1112.0,"eventually, but usually the assumption",0,0,,,,,,,,,,0
+1112.0,1115.0,is that people just do all of this stuff in their heads,9,7,77.77777777777779,0.5116005148971928,0.43070028662551596,0.0,0.8571428571428571,0.14285714285714285,0.5714285714285714,0.42857142857142855,0.0,0
+1115.0,1116.0,and really complicated problems.,0,0,,,,,,,,,,0
+1116.0,1120.0,And that's sort of clearly not the case in many situations.,0,0,,,,,,,,,,0
+1120.0,1124.0,"And then, of course, that's sort of one part of that sort",0,0,,,,,,,,,,0
+1124.0,1126.0,of among MIT students.,0,0,,,,,,,,,,0
+1126.0,1128.0,"But then, you know, there's other populations",0,0,,,,,,,,,,0
+1128.0,1130.0,that are less educated.,0,0,,,,,,,,,,0
+1130.0,1132.0,They might not even know what Bayes' rule is.,0,0,,,,,,,,,,0
+1132.0,1134.0,They might be illiterate and so on and so forth.,0,0,,,,,,,,,,0
+1134.0,1137.0,So the assumption of people perfectly processing,0,0,,,,,,,,,,0
+1137.0,1142.0,information is even perhaps more tenuous.,0,0,,,,,,,,,,0
+1142.0,1143.0,Yeah.,0,0,,,,,,,,,,0
+1143.0,1145.0,"AUDIENCE: A lot of models are usually hedonic,",0,0,,,,,,,,,,0
+1145.0,1147.0,but people usually care about what,0,0,,,,,,,,,,0
+1147.0,1148.0,other people are doing as well.,0,0,,,,,,,,,,0
+1148.0,1152.0,"So for example, I may not be willing to take a class.",0,0,,,,,,,,,,0
+1152.0,1154.0,"But if my friend takes a class or gets into the class,",0,0,,,,,,,,,,0
+1154.0,1156.0,then my utility would go up.,0,0,,,,,,,,,,0
+1156.0,1157.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+1157.0,1160.0,So there's two parts to that.,0,0,,,,,,,,,,0
+1160.0,1161.0,This is essentially the assumption,0,0,,,,,,,,,,0
+1161.0,1163.0,of narrowly defined self-interest and people,0,0,,,,,,,,,,0
+1163.0,1165.0,caring only about themselves or their own consumption.,0,0,,,,,,,,,,0
+1165.0,1167.0,So there's two parts of that.,0,0,,,,,,,,,,0
+1167.0,1168.0,One is you might care about your friends.,0,0,,,,,,,,,,0
+1168.0,1169.0,You might give money to your friends.,0,0,,,,,,,,,,0
+1169.0,1170.0,You might sort of help them out.,0,0,,,,,,,,,,0
+1170.0,1172.0,You might help them with homework.,1,1,100.0,0.48295828125239554,0.4887508883634791,0.0,1.0,0.0,0.0,1.0,0.0,0
+1172.0,1175.0,You might help them in other situations.,0,0,,,,,,,,,,0
+1175.0,1178.0,You might send money to charity and so on and so forth.,0,0,,,,,,,,,,0
+1178.0,1180.0,So this is kind of like you care about other people.,0,0,,,,,,,,,,0
+1180.0,1182.0,And the well-being of other people,3,3,100.0,0.4301087698618888,0.5192088303808758,0.3333333333333333,0.6666666666666666,0.0,0.0,1.0,0.0,0
+1182.0,1185.0,is in your utility function one way or the other.,15,14,93.33333333333333,0.47625985740658455,0.4226262050458163,0.07142857142857142,0.9285714285714286,0.0,0.2857142857142857,0.6428571428571429,0.07142857142857142,1
+1185.0,1188.0,The second part is what you already,15,15,100.0,0.5115363705083745,0.36596286965541547,0.0,1.0,0.0,0.6,0.4,0.0,1
+1188.0,1190.0,"discussed as well, which is kind of social influences,",10,10,100.0,0.5156507159202104,0.35763292565538957,0.0,1.0,0.0,0.4,0.6,0.0,1
+1190.0,1192.0,"call it, which is essentially peer effects.",5,4,80.0,0.5210366268734109,0.46765224811964295,0.0,1.0,0.0,0.0,1.0,0.0,0
+1192.0,1195.0,You care a lot about what other people think about you.,4,2,50.0,0.6111445249076279,0.594894171579545,0.0,0.5,0.5,0.0,0.5,0.5,0
+1195.0,1198.0,You care a lot about what other people do.,0,0,,,,,,,,,,0
+1198.0,1199.0,People get jealous.,0,0,,,,,,,,,,0
+1199.0,1200.0,People get angry.,0,0,,,,,,,,,,0
+1200.0,1201.0,People get envious.,0,0,,,,,,,,,,0
+1201.0,1203.0,And sort of their behavior about what,1,0,0.0,,,,,,,,,0
+1203.0,1207.0,"they want at the end of the day is very volatile and malleable,",0,0,,,,,,,,,,0
+1207.0,1210.0,"essentially, based on influences from others, right?",1,0,0.0,,,,,,,,,0
+1210.0,1214.0,"And that might sort of show up in all sorts of ways,",0,0,,,,,,,,,,0
+1214.0,1216.0,including in terms of peer effects.,0,0,,,,,,,,,,0
+1216.0,1218.0,People do all sorts of things because other people,0,0,,,,,,,,,,0
+1218.0,1220.0,think that's cool.,0,0,,,,,,,,,,0
+1220.0,1223.0,But it's not necessarily what's best for them,0,0,,,,,,,,,,0
+1223.0,1225.0,if they had to choose on their own.,0,0,,,,,,,,,,0
+1225.0,1225.0,"OK, great.",0,0,,,,,,,,,,0
+1225.0,1226.0,So let me stop here.,0,0,,,,,,,,,,0
+1226.0,1229.0,There's a lot of other examples that we can come up with.,0,0,,,,,,,,,,0
+1229.0,1229.0,I have a few here.,0,0,,,,,,,,,,0
+1229.0,1231.0,So one is sort of limited self-control.,0,0,,,,,,,,,,0
+1231.0,1234.0,That's one of my favorite pictures about gym attendance,0,0,,,,,,,,,,0
+1234.0,1236.0,"where you say, well, they seem to be",0,0,,,,,,,,,,0
+1236.0,1239.0,people who have preferences for going to the gym.,0,0,,,,,,,,,,0
+1239.0,1242.0,"But then there's an escalator, and people",0,0,,,,,,,,,,0
+1242.0,1243.0,not working out so much.,0,0,,,,,,,,,,0
+1243.0,1246.0,"So in some sense, something is perhaps amiss here.",0,0,,,,,,,,,,0
+1246.0,1249.0,When you look at sort of-- and this is one of my favorite,0,0,,,,,,,,,,0
+1249.0,1250.0,things to do is--,0,0,,,,,,,,,,0
+1250.0,1253.0,"or not quite as-- it's a fun thing to do, but maybe not one",0,0,,,,,,,,,,0
+1253.0,1256.0,of my favorite things.,0,0,,,,,,,,,,0
+1256.0,1259.0,"When you sort of Google terms, this",0,0,,,,,,,,,,0
+1259.0,1262.0,"is calories or Weight Watchers or the like,",0,0,,,,,,,,,,0
+1262.0,1265.0,"where you say, well, what is people's interest in googling",0,0,,,,,,,,,,0
+1265.0,1267.0,those kinds of terms over the course of a year?,0,0,,,,,,,,,,0
+1267.0,1269.0,"And as you can imagine, what you see",2,2,100.0,0.508457925380086,0.6295143127959951,0.0,1.0,0.0,0.0,0.5,0.5,0
+1269.0,1272.0,are these spikes that are essentially January 1st.,0,0,,,,,,,,,,0
+1272.0,1275.0,People start sort of googling calories.,0,0,,,,,,,,,,0
+1275.0,1277.0,They start googling Weight Watchers,0,0,,,,,,,,,,0
+1277.0,1278.0,and so on and so forth.,0,0,,,,,,,,,,0
+1278.0,1281.0,"And now, of course, you can sort think about some models that",0,0,,,,,,,,,,0
+1281.0,1283.0,"sort of can rationalize this in some sense in saying,",0,0,,,,,,,,,,0
+1283.0,1287.0,"well, January is just a good way to start a diet and so on.",0,0,,,,,,,,,,0
+1287.0,1289.0,"But really the right thing to do is sort of a people,",0,0,,,,,,,,,,0
+1289.0,1292.0,"on January 1st, have all the best of intentions to lose",0,0,,,,,,,,,,0
+1292.0,1297.0,"weight, eat healthier, exercise more, and so on and so forth.",0,0,,,,,,,,,,0
+1297.0,1300.0,"And then the year starts, the semester",0,0,,,,,,,,,,0
+1300.0,1301.0,happens and so on and so forth.,0,0,,,,,,,,,,0
+1301.0,1305.0,"And the good intentions sort of fade away,",0,0,,,,,,,,,,0
+1305.0,1309.0,which is essentially limited self-control.,0,0,,,,,,,,,,0
+1309.0,1311.0,There's some interesting things about demand,0,0,,,,,,,,,,0
+1311.0,1315.0,"for information, especially when it comes to health.",0,0,,,,,,,,,,0
+1315.0,1317.0,"You know, every time I ask this--",0,0,,,,,,,,,,0
+1317.0,1320.0,and I've taught this class a few years so far.,0,0,,,,,,,,,,0
+1320.0,1322.0,"Every time I ask this, I sort of realize how old I am.",0,0,,,,,,,,,,0
+1322.0,1324.0,Who knows Dr. House?,1,1,100.0,0.5192902940906045,0.44041905051988983,0.0,1.0,0.0,0.0,1.0,0.0,0
+1324.0,1325.0,"Oh, not bad.",0,0,,,,,,,,,,0
+1325.0,1328.0,So can anybody explain to me Thirteen and Dr. House,2,2,100.0,0.5391769320446884,0.46941518112932396,0.0,1.0,0.0,0.0,1.0,0.0,0
+1328.0,1329.0,and what is sort of their deal?,0,0,,,,,,,,,,0
+1329.0,1338.0,And what does this have to do with demand for information?,0,0,,,,,,,,,,0
+1338.0,1338.0,So who's Thirteen?,0,0,,,,,,,,,,0
+1338.0,1342.0,Or what is her health issues?,0,0,,,,,,,,,,0
+1342.0,1343.0,"AUDIENCE: She's got a genetic disease, I think.",0,0,,,,,,,,,,0
+1343.0,1344.0,"FRANK SCHILBACH: Yes, she has--",0,0,,,,,,,,,,0
+1344.0,1346.0,"AUDIENCE: She has, like--",0,0,,,,,,,,,,0
+1346.0,1347.0,I'm not--,0,0,,,,,,,,,,0
+1347.0,1348.0,"FRANK SCHILBACH: Huntington's, yes.",0,0,,,,,,,,,,0
+1348.0,1349.0,"AUDIENCE: Yeah, Huntington's.",0,0,,,,,,,,,,0
+1349.0,1350.0,FRANK SCHILBACH: Right.,1,1,100.0,0.5567038467625115,0.3018086241798509,0.0,1.0,0.0,1.0,0.0,0.0,0
+1350.0,1351.0,AUDIENCE: He finds out later on.,0,0,,,,,,,,,,0
+1351.0,1351.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+1351.0,1354.0,"So she has a disease, which is called Huntington's disease,",0,0,,,,,,,,,,0
+1354.0,1358.0,"which we'll also talk about more in the class, which essentially",0,0,,,,,,,,,,0
+1358.0,1361.0,is a brain disease where over time,1,1,100.0,0.46712105183754016,0.663009484591112,0.0,1.0,0.0,0.0,0.0,1.0,0
+1361.0,1363.0,your brain more or less degenerates.,0,0,,,,,,,,,,0
+1363.0,1369.0,"And it's a really bad condition where at age 40, 50",0,0,,,,,,,,,,0
+1369.0,1369.0,that manifests.,0,0,,,,,,,,,,0
+1369.0,1374.0,And it's a very serious condition.,0,0,,,,,,,,,,0
+1374.0,1376.0,It's a genetic disease in the sense,0,0,,,,,,,,,,0
+1376.0,1378.0,"of, if your parents have that disease,",0,0,,,,,,,,,,0
+1378.0,1379.0,"the chance of you having it is way,",0,0,,,,,,,,,,0
+1379.0,1383.0,way higher than in the general population.,0,0,,,,,,,,,,0
+1383.0,1386.0,"There's a test for it, but there's no cure.",1,0,0.0,,,,,,,,,0
+1386.0,1389.0,"So now, the dilemma and the show then",0,0,,,,,,,,,,0
+1389.0,1393.0,comes where she essentially is thinking about getting tested.,0,0,,,,,,,,,,0
+1393.0,1396.0,"And Dr. House, who in some ways very rational",0,0,,,,,,,,,,0
+1396.0,1398.0,"and others not so much, essentially",0,0,,,,,,,,,,0
+1398.0,1401.0,encourages her to get that test.,0,0,,,,,,,,,,0
+1401.0,1404.0,"And any rational model would say, well,",0,0,,,,,,,,,,0
+1404.0,1405.0,you should really get that.,0,0,,,,,,,,,,0
+1405.0,1408.0,"Any sort of neoclassical model would say,",0,0,,,,,,,,,,0
+1408.0,1409.0,you should get that test.,0,0,,,,,,,,,,0
+1409.0,1410.0,Why should you get the test?,0,0,,,,,,,,,,0
+1410.0,1412.0,Why is that helpful?,0,0,,,,,,,,,,0
+1412.0,1413.0,AUDIENCE: More information.,0,0,,,,,,,,,,0
+1413.0,1415.0,FRANK SCHILBACH: And what's the information helpful for?,0,0,,,,,,,,,,0
+1415.0,1418.0,AUDIENCE: [? It ?] [? would update ?] [? price ?],0,0,,,,,,,,,,0
+1418.0,1418.0,[? of action. ?],0,0,,,,,,,,,,0
+1418.0,1419.0,"FRANK SCHILBACH: Right, exactly.",0,0,,,,,,,,,,0
+1419.0,1420.0,You would say information is good.,0,0,,,,,,,,,,0
+1420.0,1421.0,Why is information good?,0,0,,,,,,,,,,0
+1421.0,1423.0,Because there's lots of important choices,0,0,,,,,,,,,,0
+1423.0,1426.0,that you might make that depend on that information.,2,2,100.0,0.5251578008814386,0.4835104283890381,0.0,1.0,0.0,0.0,1.0,0.0,0
+1426.0,1429.0,You might think about how much money you want to save.,0,0,,,,,,,,,,0
+1429.0,1432.0,You think about your choices about taking,0,0,,,,,,,,,,0
+1432.0,1437.0,"a vacation, about career choices, about partner choices,",0,0,,,,,,,,,,0
+1437.0,1440.0,"about having children, all sorts of issues",0,0,,,,,,,,,,0
+1440.0,1441.0,about health behaviors.,0,0,,,,,,,,,,0
+1441.0,1443.0,You might sort of take better care of yourself.,0,0,,,,,,,,,,0
+1443.0,1445.0,There's all sorts of really important decisions,0,0,,,,,,,,,,0
+1445.0,1448.0,that might hinge on the fact your life will be dramatically,0,0,,,,,,,,,,0
+1448.0,1452.0,different whether you have Huntington's disease or not.,0,0,,,,,,,,,,0
+1452.0,1454.0,"Now, Thirteen does not want to--",0,0,,,,,,,,,,0
+1454.0,1455.0,"I think she actually does the test,",0,0,,,,,,,,,,0
+1455.0,1460.0,and then doesn't want to see the result. And why is that?,1,1,100.0,0.605829513047013,0.37026810034681956,0.0,0.0,1.0,1.0,0.0,0.0,0
+1460.0,1460.0,Yes.,0,0,,,,,,,,,,0
+1460.0,1462.0,"AUDIENCE: Even if you have the condition,",0,0,,,,,,,,,,0
+1462.0,1463.0,there's no cure for the disease.,0,0,,,,,,,,,,0
+1463.0,1468.0,So it might help your quality of life if you [INAUDIBLE]..,0,0,,,,,,,,,,0
+1468.0,1469.0,FRANK SCHILBACH: So that's one view.,0,0,,,,,,,,,,0
+1469.0,1471.0,"Just to view that, I think, in some sense, as I said,",0,0,,,,,,,,,,0
+1471.0,1473.0,"you could make other decisions, like economic choices.",0,0,,,,,,,,,,0
+1473.0,1474.0,You could save more.,0,0,,,,,,,,,,0
+1474.0,1475.0,You could see the doctor more.,0,0,,,,,,,,,,0
+1475.0,1477.0,"You could go more on vacations or whatever,",0,0,,,,,,,,,,0
+1477.0,1478.0,do fun things in life.,0,0,,,,,,,,,,0
+1478.0,1482.0,"But you could say, well, maybe that's not that important.",0,0,,,,,,,,,,0
+1482.0,1486.0,But the neoclassical or the classical economics model,0,0,,,,,,,,,,0
+1486.0,1488.0,would still argue that you should get that information.,1,1,100.0,0.4613285929647211,0.3823026889979868,0.0,1.0,0.0,1.0,0.0,0.0,0
+1488.0,1489.0,It wouldn't hurt you.,0,0,,,,,,,,,,0
+1489.0,1491.0,You wouldn't want to refuse it.,0,0,,,,,,,,,,0
+1491.0,1492.0,But why is she refusing it?,0,0,,,,,,,,,,0
+1492.0,1493.0,Yes.,0,0,,,,,,,,,,0
+1493.0,1494.0,AUDIENCE: I think maybe she doesn't,0,0,,,,,,,,,,0
+1494.0,1495.0,want to live the rest of her life,0,0,,,,,,,,,,0
+1495.0,1496.0,knowing she has the disease.,0,0,,,,,,,,,,0
+1496.0,1497.0,FRANK SCHILBACH: Exactly.,0,0,,,,,,,,,,0
+1497.0,1500.0,"So she essentially derives utility from information,",1,1,100.0,0.4853785908935117,0.4601102488113753,0.0,1.0,0.0,0.0,1.0,0.0,0
+1500.0,1502.0,"if you want, from her beliefs.",0,0,,,,,,,,,,0
+1502.0,1505.0,She likes to sort of pretend to herself that she's healthy,0,0,,,,,,,,,,0
+1505.0,1508.0,or the chance of her being healthy is very high.,0,0,,,,,,,,,,0
+1508.0,1511.0,"Now, under some assumptions, you might",0,0,,,,,,,,,,0
+1511.0,1514.0,want to not get tested and sort of see the result of that test.,0,0,,,,,,,,,,0
+1514.0,1517.0,"Because once you have the test, if it's positive,",0,0,,,,,,,,,,0
+1517.0,1520.0,it's very hard to pretend to yourself,0,0,,,,,,,,,,0
+1520.0,1522.0,that you're healthy because there's,0,0,,,,,,,,,,0
+1522.0,1524.0,a hard test saying that.,0,0,,,,,,,,,,0
+1524.0,1526.0,"Before the test, she can still sort of think,",0,0,,,,,,,,,,0
+1526.0,1528.0,"try to forget about it, and try to sort of live",0,0,,,,,,,,,,0
+1528.0,1531.0,a happy life sort of until the symptoms set in.,0,0,,,,,,,,,,0
+1531.0,1535.0,But that's a clearer violation of the classical model,0,0,,,,,,,,,,0
+1535.0,1540.0,of the assumptions that I was showing you above.,0,0,,,,,,,,,,0
+1540.0,1543.0,The next part is default effects.,0,0,,,,,,,,,,0
+1543.0,1545.0,So what I'm showing over here is the fraction,0,0,,,,,,,,,,0
+1545.0,1549.0,of organ donors by country and type of default.,0,0,,,,,,,,,,0
+1549.0,1554.0,"There's two types of defaults, often, for organ donations.",0,0,,,,,,,,,,0
+1554.0,1557.0,"This is from a few years ago, but I think, overall, things",0,0,,,,,,,,,,0
+1557.0,1559.0,have not changed that much.,0,0,,,,,,,,,,0
+1559.0,1561.0,There's opt-in versus opt-out.,0,0,,,,,,,,,,0
+1561.0,1564.0,"So in the countries on the left, essentially",0,0,,,,,,,,,,0
+1564.0,1565.0,you have an opt-in policy.,0,0,,,,,,,,,,0
+1565.0,1567.0,"In a sense, if you don't do anything,",0,0,,,,,,,,,,0
+1567.0,1568.0,you're not an organ donor.,0,0,,,,,,,,,,0
+1568.0,1571.0,So you have to actively say in some form,0,0,,,,,,,,,,0
+1571.0,1575.0,or some form of declaration that you want to be an organ donor.,0,0,,,,,,,,,,0
+1575.0,1578.0,"On the right, there's opt-out policies,",0,0,,,,,,,,,,0
+1578.0,1580.0,"which means essentially, if you don't do anything,",0,0,,,,,,,,,,0
+1580.0,1583.0,you'll be automatically registered or viewed,0,0,,,,,,,,,,0
+1583.0,1584.0,as an organ donor.,0,0,,,,,,,,,,0
+1584.0,1589.0,"You can opt out, but only if you do so,",0,0,,,,,,,,,,0
+1589.0,1590.0,you'll actually be opted out.,0,0,,,,,,,,,,0
+1590.0,1592.0,"Otherwise, if there's an accident or the like,",0,0,,,,,,,,,,0
+1592.0,1594.0,you'll be viewed as an organ donor.,0,0,,,,,,,,,,0
+1594.0,1596.0,"Now, what's weird about this graph?",0,0,,,,,,,,,,0
+1596.0,1599.0,Or why is this sort of potentially a violation,1,1,100.0,0.5339572247509077,0.43453318377971123,0.0,1.0,0.0,0.0,1.0,0.0,0
+1599.0,1605.0,of the neoclassical or the typical economics assumptions?,0,0,,,,,,,,,,0
+1605.0,1606.0,Yes.,0,0,,,,,,,,,,0
+1606.0,1609.0,AUDIENCE: Because assuming that the people have,0,0,,,,,,,,,,0
+1609.0,1612.0,"the same preference of whether they want to opt-in or opt-out,",0,0,,,,,,,,,,0
+1612.0,1616.0,then there should be the same proportion across.,0,0,,,,,,,,,,0
+1616.0,1619.0,But the difference is that the effort required,0,0,,,,,,,,,,0
+1619.0,1622.0,to make that change or the lack of indifference,0,0,,,,,,,,,,0
+1622.0,1624.0,causes there to be the imbalance between the opt-out,0,0,,,,,,,,,,0
+1624.0,1624.0,and the opt-in.,0,0,,,,,,,,,,0
+1624.0,1626.0,"FRANK SCHILBACH: Right, exactly.",0,0,,,,,,,,,,0
+1626.0,1629.0,So some people in--,0,0,,,,,,,,,,0
+1629.0,1631.0,"I don't want to get in trouble, but some people",0,0,,,,,,,,,,0
+1631.0,1634.0,would argue Germany and Austria is actually not that different.,0,0,,,,,,,,,,0
+1634.0,1634.0,So I'm German.,0,0,,,,,,,,,,0
+1634.0,1636.0,So some Austrians might disagree.,0,0,,,,,,,,,,0
+1636.0,1639.0,"But you would say, you know, overall, Germans and Austrians",0,0,,,,,,,,,,0
+1639.0,1640.0,are not that different overall.,0,0,,,,,,,,,,0
+1640.0,1641.0,"And you think, you know, their preferences in particular,",0,0,,,,,,,,,,0
+1641.0,1642.0,they might be different.,0,0,,,,,,,,,,0
+1642.0,1644.0,But their preferences for organ donations,0,0,,,,,,,,,,0
+1644.0,1647.0,"are probably pretty similar across those two countries,",0,0,,,,,,,,,,0
+1647.0,1648.0,which is a reasonable assumption.,0,0,,,,,,,,,,0
+1648.0,1650.0,"Second, lots of people care a lot",0,0,,,,,,,,,,0
+1650.0,1653.0,"about what happens to them after they die, right?",0,0,,,,,,,,,,0
+1653.0,1655.0,"So they, for whatever reasons, religious or other,",0,0,,,,,,,,,,0
+1655.0,1656.0,"they might actually care a lot about,",0,0,,,,,,,,,,0
+1656.0,1660.0,"at the end of the day, what happens to their body",0,0,,,,,,,,,,0
+1660.0,1660.0,and so on.,0,0,,,,,,,,,,0
+1660.0,1663.0,And that's obviously their choice to make.,0,0,,,,,,,,,,0
+1663.0,1665.0,"Now, if you assume those two things,",0,0,,,,,,,,,,0
+1665.0,1668.0,then it's very hard to reconcile this picture.,0,0,,,,,,,,,,0
+1668.0,1671.0,"Because, essentially, the opt-in and opt-out",0,0,,,,,,,,,,0
+1671.0,1672.0,is a very small change to make.,0,0,,,,,,,,,,0
+1672.0,1675.0,It's very simple and easy to do.,0,0,,,,,,,,,,0
+1675.0,1676.0,You just have to fill out some form.,0,0,,,,,,,,,,0
+1676.0,1678.0,"Maybe it takes you an hour, maybe two.",0,0,,,,,,,,,,0
+1678.0,1680.0,You have to maybe go to some office or the like.,0,0,,,,,,,,,,0
+1680.0,1683.0,"But if you really care, you could easily do it.",0,0,,,,,,,,,,0
+1683.0,1685.0,Yet you see huge differences in outcome,0,0,,,,,,,,,,0
+1685.0,1689.0,"based on this very simple small change, which",0,0,,,,,,,,,,0
+1689.0,1692.0,is very hard to model or write down a model that sort,0,0,,,,,,,,,,0
+1692.0,1693.0,of rationalizes this behavior.,0,0,,,,,,,,,,0
+1693.0,1697.0,"So somehow the default, sort of the way in which the decision",0,0,,,,,,,,,,0
+1697.0,1700.0,"is presented, seems to really affect people's behavior",0,0,,,,,,,,,,0
+1700.0,1704.0,in a fundamental way.,0,0,,,,,,,,,,0
+1704.0,1706.0,"OK, next one is GlowCaps.",0,0,,,,,,,,,,0
+1706.0,1710.0,"This is help for people to take their medication, in particular",0,0,,,,,,,,,,0
+1710.0,1712.0,"for the elderly, which essentially",0,0,,,,,,,,,,0
+1712.0,1715.0,is a reminder for people.,0,0,,,,,,,,,,0
+1715.0,1717.0,"You can sort of program this in certain ways, like every day",0,0,,,,,,,,,,0
+1717.0,1720.0,"or every few hours, GlowCaps.",0,0,,,,,,,,,,0
+1720.0,1721.0,So it's either sort of making sounds,0,0,,,,,,,,,,0
+1721.0,1724.0,or such blinking and the like and gets,0,0,,,,,,,,,,0
+1724.0,1726.0,you to take your medication.,0,0,,,,,,,,,,0
+1726.0,1729.0,And it's a very sort of simple proof of concept,0,0,,,,,,,,,,0
+1729.0,1731.0,that reminders are important and can save people's lives.,0,0,,,,,,,,,,0
+1731.0,1734.0,And people have done studies on that and so on.,0,0,,,,,,,,,,0
+1734.0,1736.0,"But essentially, it's a very simple proof of concept",0,0,,,,,,,,,,0
+1736.0,1737.0,"that memory is limited, right?",0,0,,,,,,,,,,0
+1737.0,1740.0,"If your memory was perfect, if you could remember everything,",0,0,,,,,,,,,,0
+1740.0,1743.0,"if you were a perfect information processor,",0,0,,,,,,,,,,0
+1743.0,1745.0,"you would not forget about your medication,",0,0,,,,,,,,,,0
+1745.0,1747.0,"especially if it's important, especially",0,0,,,,,,,,,,0
+1747.0,1750.0,if it's medication that potentially saves your life.,0,0,,,,,,,,,,0
+1750.0,1757.0,Yet we see that people's medication usage is strongly,0,0,,,,,,,,,,0
+1757.0,1760.0,affected by sort of types of policies or products,0,0,,,,,,,,,,0
+1760.0,1762.0,that can help people remember.,0,0,,,,,,,,,,0
+1762.0,1766.0,So that's essentially a rejection of perfect memory.,0,0,,,,,,,,,,0
+1766.0,1768.0,Next one is charity.,0,0,,,,,,,,,,0
+1768.0,1772.0,So if you think about people in all sorts of ways,0,0,,,,,,,,,,0
+1772.0,1776.0,"seem to care about others in the sense of just giving money,",0,0,,,,,,,,,,0
+1776.0,1779.0,"here's one charity that's called GiveDirectly, which",0,0,,,,,,,,,,0
+1779.0,1781.0,"is a very nice charity in a sense that what it does,",0,0,,,,,,,,,,0
+1781.0,1786.0,"essentially, is a very simple way of helping the poor by just",3,3,100.0,0.518109833263911,0.35274524554574654,0.0,1.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0
+1786.0,1788.0,directly transferring money to poor countries.,4,4,100.0,0.5346955866473833,0.45144741108605224,0.0,1.0,0.0,0.25,0.75,0.0,0
+1788.0,1790.0,"So on the right, you see an actual recipient",0,0,,,,,,,,,,0
+1790.0,1792.0,from GiveDirectly.,0,0,,,,,,,,,,0
+1792.0,1793.0,That person has a phone.,0,0,,,,,,,,,,0
+1793.0,1796.0,They're sort of a mobile phone based transfers,0,0,,,,,,,,,,0
+1796.0,1797.0,"where, essentially, you can send money",0,0,,,,,,,,,,0
+1797.0,1800.0,to people with mobile phones.,0,0,,,,,,,,,,0
+1800.0,1804.0,So if you decided now to give $100 to that person--,0,0,,,,,,,,,,0
+1804.0,1806.0,it could be that person or a similar person--,0,0,,,,,,,,,,0
+1806.0,1809.0,"95 of those or 90 of those dollars would then, in fact,",4,3,75.0,0.4040803072154046,0.4416603653163635,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666,0.0,0
+1809.0,1812.0,arrive at the cell phone of that person.,10,10,100.0,0.45812131475032924,0.33570185153220816,0.1,0.9,0.0,0.5,0.5,0.0,1
+1812.0,1814.0,"Now, why are people doing this?",0,0,,,,,,,,,,0
+1814.0,1816.0,"Presumably, because they care about others",0,0,,,,,,,,,,0
+1816.0,1818.0,one way or the other.,0,0,,,,,,,,,,0
+1818.0,1820.0,"It could be either that, in some sense, that's",1,1,100.0,0.4845494553753066,0.4421200716396378,0.0,1.0,0.0,0.0,1.0,0.0,0
+1820.0,1821.0,part of the utility function.,0,0,,,,,,,,,,0
+1821.0,1823.0,Just donating money to others makes you happier.,0,0,,,,,,,,,,0
+1823.0,1826.0,And that's essentially a way in which you improve your being.,0,0,,,,,,,,,,0
+1826.0,1829.0,You just have others well-being in your utility function.,0,0,,,,,,,,,,0
+1829.0,1831.0,Or it could be things like what we said previously.,0,0,,,,,,,,,,0
+1831.0,1834.0,It could you sort of think it's appropriate thing to do.,0,0,,,,,,,,,,0
+1834.0,1835.0,Maybe other people do.,0,0,,,,,,,,,,0
+1835.0,1836.0,It's an important thing to do.,0,0,,,,,,,,,,0
+1836.0,1837.0,Maybe you can tell your friends about it,0,0,,,,,,,,,,0
+1837.0,1839.0,and so on and so forth.,0,0,,,,,,,,,,0
+1839.0,1840.0,"But one way or the other, people give lots of money",0,0,,,,,,,,,,0
+1840.0,1843.0,"to charity, which in some sense says, one way or the other,",0,0,,,,,,,,,,0
+1843.0,1845.0,you must care about others overall.,0,0,,,,,,,,,,0
+1845.0,1850.0,So others are in your utility function.,0,0,,,,,,,,,,0
+1850.0,1853.0,"So now, attention, if you have seen this before,",0,0,,,,,,,,,,0
+1853.0,1855.0,don't tell your friends about it.,0,0,,,,,,,,,,0
+1855.0,1860.0,Here's a simple attention test that I want you to do.,0,0,,,,,,,,,,0
+1860.0,1863.0,"What's interesting about this is, in some ways,",0,0,,,,,,,,,,0
+1863.0,1864.0,you might have seen this before.,0,0,,,,,,,,,,0
+1864.0,1867.0,Some of you may have seen the gorilla before.,0,0,,,,,,,,,,0
+1867.0,1870.0,Who didn't see the gorilla?,0,0,,,,,,,,,,0
+1870.0,1870.0,That's OK.,0,0,,,,,,,,,,0
+1870.0,1871.0,I didn't see it either.,0,0,,,,,,,,,,0
+1871.0,1873.0,But some people have seen it before.,0,0,,,,,,,,,,0
+1873.0,1875.0,There's a bunch of experiments that people,0,0,,,,,,,,,,0
+1875.0,1878.0,"have done that essentially show that, often, a large fraction",0,0,,,,,,,,,,0
+1878.0,1880.0,of people don't see this gorilla.,0,0,,,,,,,,,,0
+1880.0,1882.0,And there's various ways in which people,0,0,,,,,,,,,,0
+1882.0,1884.0,do other types of experiments.,0,0,,,,,,,,,,0
+1884.0,1887.0,"There's types of experiments where essentially people,",0,0,,,,,,,,,,0
+1887.0,1888.0,they go to some bank teller.,0,0,,,,,,,,,,0
+1888.0,1891.0,"The bank teller says, I'm going to go away and then comes back.",0,0,,,,,,,,,,0
+1891.0,1893.0,"And then there's a different person who comes back,",0,0,,,,,,,,,,0
+1893.0,1894.0,and people don't notice.,0,0,,,,,,,,,,0
+1894.0,1896.0,There's various versions of that.,0,0,,,,,,,,,,0
+1896.0,1899.0,And so what's interesting about this in some sense is--,0,0,,,,,,,,,,0
+1899.0,1902.0,"so A, it proves, in some ways, that attention is limited.",0,0,,,,,,,,,,0
+1902.0,1906.0,You just focus your attention on some things and not others.,0,0,,,,,,,,,,0
+1906.0,1908.0,And you might miss important things.,0,0,,,,,,,,,,0
+1908.0,1910.0,"Now, that's OK in some ways.",0,0,,,,,,,,,,0
+1910.0,1912.0,"There's sort of a version of that that says, well,",0,0,,,,,,,,,,0
+1912.0,1914.0,it might be sort of rational inattention.,0,0,,,,,,,,,,0
+1914.0,1917.0,"In some sense, you focus on the important things in life.",0,0,,,,,,,,,,0
+1917.0,1919.0,"And you might miss some things, and that's OK.",0,0,,,,,,,,,,0
+1919.0,1921.0,"In some sense, I asked you, or the video asked you,",0,0,,,,,,,,,,0
+1921.0,1923.0,to count the number of passes.,0,0,,,,,,,,,,0
+1923.0,1925.0,"So in some sense, the gorilla is irrelevant.",0,0,,,,,,,,,,0
+1925.0,1927.0,And that's true in this case.,0,0,,,,,,,,,,0
+1927.0,1929.0,"But in many other cases, people might sort of not",0,0,,,,,,,,,,0
+1929.0,1930.0,rationally pay attention.,0,0,,,,,,,,,,0
+1930.0,1932.0,They might sort of miss some really important things,0,0,,,,,,,,,,0
+1932.0,1935.0,in their lives in part because they're,1,1,100.0,0.6902592229605741,0.05916878062383599,0.0,0.0,1.0,1.0,0.0,0.0,0
+1935.0,1937.0,"distracted, in part because they don't want",0,0,,,,,,,,,,0
+1937.0,1939.0,to pay attention and so on.,0,0,,,,,,,,,,0
+1939.0,1942.0,And some strand of behavioral economics,0,0,,,,,,,,,,0
+1942.0,1945.0,which we'll talk about is sort of when,0,0,,,,,,,,,,0
+1945.0,1948.0,people do not pay attention and then make,2,2,100.0,0.5107529106063957,0.48058108183934456,0.0,1.0,0.0,0.0,1.0,0.0,0
+1948.0,1952.0,mistakes because of that.,4,4,100.0,0.5372417588007151,0.41090651563339553,0.0,0.75,0.25,0.75,0.25,0.0,0
+1952.0,1953.0,OK.,0,0,,,,,,,,,,0
+1953.0,1956.0,So I could go on and on with lots of different examples.,0,0,,,,,,,,,,0
+1956.0,1959.0,But the bottom line here is that most researchers in psychology,0,0,,,,,,,,,,0
+1959.0,1963.0,"economics believe that the classical model of behavior,",0,0,,,,,,,,,,0
+1963.0,1967.0,"sort of the homo economicus, is too extreme in various ways.",0,0,,,,,,,,,,0
+1967.0,1971.0,"That person is too selfish, too rational, and too willful.",0,0,,,,,,,,,,0
+1971.0,1974.0,"And in some ways, we want to kind of understand",0,0,,,,,,,,,,0
+1974.0,1976.0,how relaxing some of these assumptions,0,0,,,,,,,,,,0
+1976.0,1979.0,might make economic models more realistic.,0,0,,,,,,,,,,0
+1979.0,1982.0,"Now, in some sense, no economist would, in fact,",0,0,,,,,,,,,,0
+1982.0,1984.0,argue that the assumptions of the standard models,0,0,,,,,,,,,,0
+1984.0,1985.0,are exactly correct.,0,0,,,,,,,,,,0
+1985.0,1988.0,"The questions are, are these deviations important?",0,0,,,,,,,,,,0
+1988.0,1989.0,Do they actually matter for something,0,0,,,,,,,,,,0
+1989.0,1991.0,important in explaining people's behavior?,0,0,,,,,,,,,,0
+1991.0,1995.0,And which of those assumptions or deviations actually matter?,0,0,,,,,,,,,,0
+1995.0,1998.0,And that's kind of the name of the game here.,0,0,,,,,,,,,,0
+1998.0,2002.0,"In fact, when you talk to cognitive scientist,",0,0,,,,,,,,,,0
+2002.0,2006.0,"psychologist, et cetera, they will tell you the world",0,0,,,,,,,,,,0
+2006.0,2008.0,is full of cognitive biases.,0,0,,,,,,,,,,0
+2008.0,2010.0,And you might not be able to read this.,0,0,,,,,,,,,,0
+2010.0,2011.0,And that's kind of the point.,0,0,,,,,,,,,,0
+2011.0,2014.0,There's so many different things in which we are biased.,0,0,,,,,,,,,,0
+2014.0,2015.0,"In some sense, every choice that we make",0,0,,,,,,,,,,0
+2015.0,2016.0,"or any things that we do, there's",0,0,,,,,,,,,,0
+2016.0,2019.0,lots of biases that interfere with people's choices.,0,0,,,,,,,,,,0
+2019.0,2020.0,And almost any choice you can think of,0,0,,,,,,,,,,0
+2020.0,2022.0,"or any behavior they can think about,",0,0,,,,,,,,,,0
+2022.0,2024.0,there will be psychology or other experiments,0,0,,,,,,,,,,0
+2024.0,2028.0,showing that people do not behave perfectly.,0,0,,,,,,,,,,0
+2028.0,2034.0,"Now, the key question then is, which of those assumptions",0,0,,,,,,,,,,0
+2034.0,2035.0,are important?,0,0,,,,,,,,,,0
+2035.0,2039.0,And which of those violations of assumptions should we focus on?,0,0,,,,,,,,,,0
+2039.0,2041.0,"And for that, I want to step back a little bit",0,0,,,,,,,,,,0
+2041.0,2042.0,"and say, OK, what is actually a model?",0,0,,,,,,,,,,0
+2042.0,2044.0,What are economic models trying to do?,0,0,,,,,,,,,,0
+2044.0,2045.0,And so what is a model?,0,0,,,,,,,,,,0
+2045.0,2049.0,A model is a simplified representation of the world.,0,0,,,,,,,,,,0
+2049.0,2052.0,"And we know, in some sense, that the assumptions of the models",1,1,100.0,0.31871949985772674,0.388373160355509,1.0,0.0,0.0,1.0,0.0,0.0,0
+2052.0,2053.0,are not true.,2,2,100.0,0.2529422284112674,0.47648735660510305,1.0,0.0,0.0,0.0,1.0,0.0,0
+2053.0,2056.0,They're sort of supposed to be approximately true and exactly,4,4,100.0,0.45761776140705973,0.273586000357133,0.25,0.75,0.0,1.0,0.0,0.0,1
+2056.0,2058.0,false.,0,0,,,,,,,,,,0
+2058.0,2060.0,"So when you think about used models of the Earth,",0,0,,,,,,,,,,0
+2060.0,2062.0,"in some sense, they're flat, spherical, ellipsoid,",0,0,,,,,,,,,,0
+2062.0,2064.0,"and so on and so forth, models.",0,0,,,,,,,,,,0
+2064.0,2068.0,"Now, good models do not account for bumps and grooves",10,10,100.0,0.5058058861123091,0.2977733150343117,0.0,0.8,0.2,1.0,0.0,0.0,1
+2068.0,2068.0,and so on.,0,0,,,,,,,,,,0
+2068.0,2072.0,A perfect replica of the Earth is not a useful model to use.,8,4,50.0,0.6063680822988039,0.40130321909695565,0.0,0.5,0.5,0.5,0.5,0.0,1
+2072.0,2074.0,You kind of want to simplify and capture,0,0,,,,,,,,,,0
+2074.0,2077.0,the essence of what's important.,0,0,,,,,,,,,,0
+2077.0,2078.0,"So now, then what's a good model?",0,0,,,,,,,,,,0
+2078.0,2081.0,"Well, a good model-- and you can read a bit about this in Gabaix",0,0,,,,,,,,,,0
+2081.0,2082.0,and Laibson's paper.,0,0,,,,,,,,,,0
+2082.0,2084.0,A good model is supposed to be simple.,0,0,,,,,,,,,,0
+2084.0,2086.0,It's supposed to be easy to work with and tractable.,0,0,,,,,,,,,,0
+2086.0,2088.0,"So in some sense, you have only a few variables,",0,0,,,,,,,,,,0
+2088.0,2091.0,a few things that matter.,0,0,,,,,,,,,,0
+2091.0,2094.0,It's conceptually insightful in the sense,0,0,,,,,,,,,,0
+2094.0,2096.0,that it focuses on important things.,0,0,,,,,,,,,,0
+2096.0,2097.0,It tells you about behavior that we really,0,0,,,,,,,,,,0
+2097.0,2099.0,care about and important ideas.,0,0,,,,,,,,,,0
+2099.0,2102.0,"It's generalizable in a sense that, ideally, we",0,0,,,,,,,,,,0
+2102.0,2106.0,are trying to look for some behaviors that are generally,0,0,,,,,,,,,,0
+2106.0,2106.0,in some sense.,0,0,,,,,,,,,,0
+2106.0,2110.0,So if I can just explain you one simple choice in one domain,0,0,,,,,,,,,,0
+2110.0,2112.0,"and write a model about it, but that model",0,0,,,,,,,,,,0
+2112.0,2114.0,"doesn't apply for anything else, that's",0,0,,,,,,,,,,0
+2114.0,2116.0,not a good model to work with.,0,0,,,,,,,,,,0
+2116.0,2119.0,The model is supposed to be falsifiable in a sense,0,0,,,,,,,,,,0
+2119.0,2120.0,that we can actually test them.,0,0,,,,,,,,,,0
+2120.0,2122.0,And that's kind of what we do in experimental and behavioral,0,0,,,,,,,,,,0
+2122.0,2123.0,economics.,0,0,,,,,,,,,,0
+2123.0,2126.0,We try to test people's theories and then empirical work,0,0,,,,,,,,,,0
+2126.0,2130.0,and then sort of falsify or reject models that are wrong,0,0,,,,,,,,,,0
+2130.0,2133.0,and sort of accept or do not reject,0,0,,,,,,,,,,0
+2133.0,2136.0,models we think are better.,1,0,0.0,,,,,,,,,0
+2136.0,2138.0,"There's supposed to be empirical consistency in a sense of,",0,0,,,,,,,,,,0
+2138.0,2140.0,"if I explain one behavior, I should also",0,0,,,,,,,,,,0
+2140.0,2142.0,explain this over time or in different domains.,0,0,,,,,,,,,,0
+2142.0,2144.0,And we should be able to make good predictions,0,0,,,,,,,,,,0
+2144.0,2147.0,for people's behavior.,0,0,,,,,,,,,,0
+2147.0,2150.0,"Now, are the assumptions of the standard models",0,0,,,,,,,,,,0
+2150.0,2151.0,true for most people?,0,0,,,,,,,,,,0
+2151.0,2153.0,The answer is no.,0,0,,,,,,,,,,0
+2153.0,2157.0,"But the key insight here, the key properties of good models,",0,0,,,,,,,,,,0
+2157.0,2158.0,is simplicity.,0,0,,,,,,,,,,0
+2158.0,2161.0,"So in some sense, assuming perfect rationality,",0,0,,,,,,,,,,0
+2161.0,2164.0,selfishness and willpower is actually a simple thing,0,0,,,,,,,,,,0
+2164.0,2165.0,to do in some sense.,0,0,,,,,,,,,,0
+2165.0,2168.0,The reason why economists have made those assumptions,0,0,,,,,,,,,,0
+2168.0,2170.0,to start with is not necessarily because they thought,0,0,,,,,,,,,,0
+2170.0,2173.0,people are perfectly rational or that there,0,0,,,,,,,,,,0
+2173.0,2176.0,are not these psychological issues going on.,0,0,,,,,,,,,,0
+2176.0,2178.0,The reason is actually simplicity.,0,0,,,,,,,,,,0
+2178.0,2179.0,It's an easy thing to do.,0,0,,,,,,,,,,0
+2179.0,2181.0,You model how you think people should behave,0,0,,,,,,,,,,0
+2181.0,2184.0,and how they behave perfectly.,0,0,,,,,,,,,,0
+2184.0,2187.0,And making some of these models sort of richer,0,0,,,,,,,,,,0
+2187.0,2189.0,in their psychology is actually complicated,0,0,,,,,,,,,,0
+2189.0,2192.0,and makes the models more complex and harder to analyze.,0,0,,,,,,,,,,0
+2192.0,2195.0,"So that is just to say, well, then the question is,",0,0,,,,,,,,,,0
+2195.0,2197.0,can we find some assumptions of economics?,0,0,,,,,,,,,,0
+2197.0,2199.0,Can we make them more realistic in a tractable way?,0,0,,,,,,,,,,0
+2199.0,2201.0,"In a sense, can we find key things",0,0,,,,,,,,,,0
+2201.0,2205.0,that we change that keep the models tractable,0,0,,,,,,,,,,0
+2205.0,2207.0,while then also explaining important things better,1,0,0.0,,,,,,,,,0
+2207.0,2208.0,than we can before?,0,0,,,,,,,,,,0
+2208.0,2210.0,So it's not about just taking all sorts,0,0,,,,,,,,,,0
+2210.0,2212.0,of psychological issues that might be going on,0,0,,,,,,,,,,0
+2212.0,2214.0,"and say, well, economic assumptions are wrong",0,0,,,,,,,,,,0
+2214.0,2218.0,or models of economics are wrong or the assumptions of those,0,0,,,,,,,,,,0
+2218.0,2219.0,are wrong.,0,0,,,,,,,,,,0
+2219.0,2221.0,We know that these assumptions are wrong.,0,0,,,,,,,,,,0
+2221.0,2224.0,"The question is, can we make somewhat simple assumptions",0,0,,,,,,,,,,0
+2224.0,2226.0,or improvements of those assumptions,0,0,,,,,,,,,,0
+2226.0,2227.0,based on insights from psychology,0,0,,,,,,,,,,0
+2227.0,2230.0,and other fields that help us improve those models,0,0,,,,,,,,,,0
+2230.0,2233.0,and then make better predictions and all,0,0,,,,,,,,,,0
+2233.0,2235.0,of that in a tractable way?,0,0,,,,,,,,,,0
+2235.0,2237.0,"So now, this is very important here.",0,0,,,,,,,,,,0
+2237.0,2240.0,A good behavior economist or a good student in this class,0,0,,,,,,,,,,0
+2240.0,2242.0,is also a good economist.,0,0,,,,,,,,,,0
+2242.0,2244.0,Behavioral economics is not sort of trying,0,0,,,,,,,,,,0
+2244.0,2246.0,to replace standard economics.,1,0,0.0,,,,,,,,,0
+2246.0,2248.0,So I don't want you to go to my colleagues,0,0,,,,,,,,,,0
+2248.0,2251.0,"and say, you know, 1401, 1402, and so on, this is all garbage.",0,0,,,,,,,,,,0
+2251.0,2254.0,Frank is telling you we do things differently.,0,0,,,,,,,,,,0
+2254.0,2256.0,"In fact, you very much need to know those kinds of things",0,0,,,,,,,,,,0
+2256.0,2258.0,from standard economics to understand,0,0,,,,,,,,,,0
+2258.0,2262.0,what the assumptions are and how to best to deviate from that.,0,0,,,,,,,,,,0
+2262.0,2267.0,"And so such then, key principles of mainstream economics",0,0,,,,,,,,,,0
+2267.0,2269.0,continue to apply.,0,0,,,,,,,,,,0
+2269.0,2271.0,Decision makers are still highly sophisticated.,0,0,,,,,,,,,,0
+2271.0,2273.0,Markets and incentives matter.,0,0,,,,,,,,,,0
+2273.0,2277.0,"They, in fact, play a key role in shaping behavior.",0,0,,,,,,,,,,0
+2277.0,2280.0,And markets allocate resources well most of the time.,0,0,,,,,,,,,,0
+2280.0,2283.0,"The question is, can we sort of focus on important deviations",0,0,,,,,,,,,,0
+2283.0,2286.0,and try to fix those?,0,0,,,,,,,,,,0
+2286.0,2288.0,"And then, again, sort of methodological principles",0,0,,,,,,,,,,0
+2288.0,2289.0,still apply.,0,0,,,,,,,,,,0
+2289.0,2291.0,Use observational experimental data.,0,0,,,,,,,,,,0
+2291.0,2294.0,Mathematical models are good and so on and so forth.,0,0,,,,,,,,,,0
+2294.0,2296.0,"And ideally, models would sort of",0,0,,,,,,,,,,0
+2296.0,2298.0,finesse the special case of perfect,0,0,,,,,,,,,,0
+2298.0,2301.0,rationality or perfectly sort of standard economic models.,0,0,,,,,,,,,,0
+2301.0,2303.0,And they try to build in some parameters that,0,0,,,,,,,,,,0
+2303.0,2305.0,deviate from that and try to understand,0,0,,,,,,,,,,0
+2305.0,2307.0,can we make better predictions.,0,0,,,,,,,,,,0
+2307.0,2310.0,"And then so, often, prices are actually",0,0,,,,,,,,,,0
+2310.0,2311.0,the most important aspects of choice.,0,0,,,,,,,,,,0
+2311.0,2313.0,Here's one experiment by Ito et al.,0,0,,,,,,,,,,0
+2313.0,2316.0,that try to essentially sort of change people's energy usage,0,0,,,,,,,,,,0
+2316.0,2317.0,and so on.,0,0,,,,,,,,,,0
+2317.0,2318.0,And they have two treatments.,0,0,,,,,,,,,,0
+2318.0,2320.0,"One is called moral suasion, which",0,0,,,,,,,,,,0
+2320.0,2322.0,essentially is telling people--,0,0,,,,,,,,,,0
+2322.0,2324.0,sort of appealing to their morals in some ways.,0,0,,,,,,,,,,0
+2324.0,2327.0,"And the other one is essentially just financial incentive,",0,0,,,,,,,,,,0
+2327.0,2329.0,straight up changing the price of people's choices.,0,0,,,,,,,,,,0
+2329.0,2331.0,And what you see in this experiment essentially,0,0,,,,,,,,,,0
+2331.0,2335.0,"is there's, in red, you have the impact.",0,0,,,,,,,,,,0
+2335.0,2337.0,These are all treatment effects over time comparing a treatment,0,0,,,,,,,,,,0
+2337.0,2339.0,group and a control group.,0,0,,,,,,,,,,0
+2339.0,2341.0,"And you see, in red, the treatment effects",0,0,,,,,,,,,,0
+2341.0,2342.0,of the incentives.,0,0,,,,,,,,,,0
+2342.0,2345.0,And you see these are relatively large and persist over time.,0,0,,,,,,,,,,0
+2345.0,2347.0,And you see the treatment effects of the moral suasion,0,0,,,,,,,,,,0
+2347.0,2351.0,"treatment, which happens to be reasonably large to start with,",0,0,,,,,,,,,,0
+2351.0,2353.0,but essentially just goes away.,0,0,,,,,,,,,,0
+2353.0,2354.0,What did we learn from that?,0,0,,,,,,,,,,0
+2354.0,2356.0,We've learned from that prices matter.,0,0,,,,,,,,,,0
+2356.0,2358.0,"And maybe in this case, moral suasion",0,0,,,,,,,,,,0
+2358.0,2359.0,is just not that important.,0,0,,,,,,,,,,0
+2359.0,2360.0,And that's perfectly fine.,0,0,,,,,,,,,,0
+2360.0,2363.0,We're trying to identify situations or cases,0,0,,,,,,,,,,0
+2363.0,2366.0,where some of the underlying psychological issues,0,0,,,,,,,,,,0
+2366.0,2367.0,are important.,0,0,,,,,,,,,,0
+2367.0,2370.0,"And we've learned from an experiment that, in some cases,",0,0,,,,,,,,,,0
+2370.0,2371.0,it doesn't apply.,0,0,,,,,,,,,,0
+2371.0,2372.0,"Well, so be it.",0,0,,,,,,,,,,0
+2372.0,2373.0,Then we should focus on other cases,0,0,,,,,,,,,,0
+2373.0,2378.0,where the psychological issues are more important.,1,0,0.0,,,,,,,,,0
+2378.0,2378.0,OK.,0,0,,,,,,,,,,0
+2378.0,2384.0,So then what's sort of our broad approach to each topic?,0,0,,,,,,,,,,0
+2384.0,2386.0,"We're trying to sort of start with an intuitive, empirical,",0,0,,,,,,,,,,0
+2386.0,2389.0,and experimental examples how people,0,0,,,,,,,,,,0
+2389.0,2391.0,behave in some situations.,0,0,,,,,,,,,,0
+2391.0,2392.0,"We try to think about their motivations,",0,0,,,,,,,,,,0
+2392.0,2395.0,try to see about how they make choices and behaviors,0,0,,,,,,,,,,0
+2395.0,2397.0,and how they behave in certain situations.,0,0,,,,,,,,,,0
+2397.0,2399.0,And then we're going to try and sort of model this,0,0,,,,,,,,,,0
+2399.0,2401.0,in a more precise way and try to consider,0,0,,,,,,,,,,0
+2401.0,2403.0,how the modeling of that perhaps deviates,0,0,,,,,,,,,,0
+2403.0,2407.0,from the neoclassical or the classical model of economics.,0,0,,,,,,,,,,0
+2407.0,2409.0,"Some other times, you also just start",0,0,,,,,,,,,,0
+2409.0,2410.0,"from the classical model of economics,",0,0,,,,,,,,,,0
+2410.0,2413.0,"look at the predictions, and say, well, can we reject that?",0,0,,,,,,,,,,0
+2413.0,2414.0,Or do we make certain predictions,0,0,,,,,,,,,,0
+2414.0,2415.0,that are just not true?,0,0,,,,,,,,,,0
+2415.0,2417.0,"And then say, can we sort of improve",1,1,100.0,0.7133016379413131,0.5761124219799608,0.0,0.0,1.0,0.0,1.0,0.0,0
+2417.0,2418.0,those types of assumptions?,0,0,,,,,,,,,,0
+2418.0,2420.0,"And then, overall, we're trying to think about then",0,0,,,,,,,,,,0
+2420.0,2423.0,how these hypotheses or deviations might,0,0,,,,,,,,,,0
+2423.0,2425.0,be able to explain how people behave in markets,0,0,,,,,,,,,,0
+2425.0,2427.0,"and what choices they make and how, perhaps, we",0,0,,,,,,,,,,0
+2427.0,2430.0,can think about policies that might affect the people's,1,1,100.0,0.45668401000882924,0.5250019045507617,0.0,1.0,0.0,0.0,1.0,0.0,0
+2430.0,2435.0,"well-being, their welfare, or any other consequences.",0,0,,,,,,,,,,0
+2435.0,2442.0,Any questions so far?,0,0,,,,,,,,,,0
+2442.0,2443.0,OK.,0,0,,,,,,,,,,0
+2443.0,2447.0,"So now, I want to give you one very simple, in some sense,",0,0,,,,,,,,,,0
+2447.0,2450.0,stylized example which sort of demonstrates a little bit what,0,0,,,,,,,,,,0
+2450.0,2454.0,sort of the neoclassical economic standard,0,0,,,,,,,,,,0
+2454.0,2457.0,economic assumptions are and how sort of enriching,0,0,,,,,,,,,,0
+2457.0,2460.0,a model with psychological considerations,0,0,,,,,,,,,,0
+2460.0,2462.0,might be more powerful.,0,0,,,,,,,,,,0
+2462.0,2465.0,"So when you think about laptops in class,",0,0,,,,,,,,,,0
+2465.0,2469.0,what are sort of standard economic considerations?,0,0,,,,,,,,,,0
+2469.0,2470.0,Should you allow laptops?,0,0,,,,,,,,,,0
+2470.0,2471.0,Should there be laptops in class?,0,0,,,,,,,,,,0
+2471.0,2472.0,Is that a good thing or a bad thing?,0,0,,,,,,,,,,0
+2472.0,2479.0,Or what do you think about that?,1,0,0.0,,,,,,,,,0
+2479.0,2482.0,"And now, I'm asking for standard, non-psychological",0,0,,,,,,,,,,0
+2482.0,2485.0,"issues, just saying, if you went to a classical economist",0,0,,,,,,,,,,0
+2485.0,2487.0,"and say, should we allow laptops in class,",0,0,,,,,,,,,,0
+2487.0,2490.0,what would be considerations for that?,0,0,,,,,,,,,,0
+2490.0,2491.0,Yeah.,0,0,,,,,,,,,,0
+2491.0,2493.0,AUDIENCE: Externalities-- if you're distracting,0,0,,,,,,,,,,0
+2493.0,2494.0,people who are around you?,0,0,,,,,,,,,,0
+2494.0,2495.0,FRANK SCHILBACH: Yes.,0,0,,,,,,,,,,0
+2495.0,2500.0,So you could call that psychological or not.,2,2,100.0,0.7456297751587115,0.733558791726906,0.0,0.0,1.0,0.0,0.0,1.0,0
+2500.0,2502.0,"But essentially, it could distract people essentially.",0,0,,,,,,,,,,0
+2502.0,2506.0,"And externalities tend to be sort of, very",0,0,,,,,,,,,,0
+2506.0,2509.0,"much in classical economics-- essentially, if you smoke,",0,0,,,,,,,,,,0
+2509.0,2509.0,it affects others.,0,0,,,,,,,,,,0
+2509.0,2512.0,"Similarly, if you had a laptop, it might affect others.",0,0,,,,,,,,,,0
+2512.0,2513.0,It's a little bit sort of in the middle,0,0,,,,,,,,,,0
+2513.0,2516.0,between psychological and economic considerations.,0,0,,,,,,,,,,0
+2516.0,2519.0,"Because in some sense, if somebody next to you",0,0,,,,,,,,,,0
+2519.0,2521.0,"would use a laptop, then I would just say, well,",0,0,,,,,,,,,,0
+2521.0,2523.0,why don't you just focus on class anyway?,0,0,,,,,,,,,,0
+2523.0,2525.0,You should be able to just ignore that.,0,0,,,,,,,,,,0
+2525.0,2527.0,But setting that aside that exactly externalities,1,1,100.0,0.7373964666406401,0.45623767063346254,0.0,0.0,1.0,0.0,1.0,0.0,0
+2527.0,2530.0,are surely one considerations that we have.,0,0,,,,,,,,,,0
+2530.0,2531.0,What's the pro-side?,0,0,,,,,,,,,,0
+2531.0,2533.0,Or why would we allow laptops?,0,0,,,,,,,,,,0
+2533.0,2535.0,What's good about laptops in class?,0,0,,,,,,,,,,0
+2535.0,2536.0,Yeah.,0,0,,,,,,,,,,0
+2536.0,2538.0,AUDIENCE: It could just be efficient for taking notes.,0,0,,,,,,,,,,0
+2538.0,2540.0,Some people might need to use them.,0,0,,,,,,,,,,0
+2540.0,2544.0,"Some people may are dyslexic, stuff like that.",0,0,,,,,,,,,,0
+2544.0,2545.0,So it's just good.,0,0,,,,,,,,,,0
+2545.0,2546.0,FRANK SCHILBACH: Exactly.,0,0,,,,,,,,,,0
+2546.0,2548.0,It's a useful technology to take notes.,0,0,,,,,,,,,,0
+2548.0,2550.0,And you might just be better at that,0,0,,,,,,,,,,0
+2550.0,2551.0,or might be more comfortable.,0,0,,,,,,,,,,0
+2551.0,2552.0,It's easier for you to do.,0,0,,,,,,,,,,0
+2552.0,2555.0,Maybe it also saves some paper or whatever.,0,0,,,,,,,,,,0
+2555.0,2557.0,What else are laptops good for?,0,0,,,,,,,,,,0
+2557.0,2558.0,Yeah.,0,0,,,,,,,,,,0
+2558.0,2559.0,AUDIENCE: More choice is just always better.,0,0,,,,,,,,,,0
+2559.0,2561.0,"So if each person has their laptop,",0,0,,,,,,,,,,0
+2561.0,2563.0,they can choose what's better for them to pay attention--,0,0,,,,,,,,,,0
+2563.0,2564.0,"FRANK SCHILBACH: Yes, exactly.",0,0,,,,,,,,,,0
+2564.0,2566.0,If you are so inclined and want to watch football,0,0,,,,,,,,,,0
+2566.0,2569.0,"from yesterday, the replay and so on, if you prefer that",0,0,,,,,,,,,,0
+2569.0,2571.0,"and that's good for you, you know,",0,0,,,,,,,,,,0
+2571.0,2572.0,"who should be stopping you, right?",0,0,,,,,,,,,,0
+2572.0,2579.0,"And so in some sense, laptops are useful for note taking.",0,0,,,,,,,,,,0
+2579.0,2582.0,They're also useful for non-class activities.,1,0,0.0,,,,,,,,,0
+2582.0,2583.0,"And as you say, each student should",0,0,,,,,,,,,,0
+2583.0,2586.0,be able to choose for themselves what's good.,0,0,,,,,,,,,,0
+2586.0,2592.0,And that may involve paying attention or not.,0,0,,,,,,,,,,0
+2592.0,2595.0,"Now, what are sort of some psychological considerations?",0,0,,,,,,,,,,0
+2595.0,2596.0,"We had one of them, which essentially",0,0,,,,,,,,,,0
+2596.0,2599.0,"distracting others, which essentially is the externality.",0,0,,,,,,,,,,0
+2599.0,2600.0,What else?,0,0,,,,,,,,,,0
+2600.0,2601.0,Yeah.,0,0,,,,,,,,,,0
+2601.0,2604.0,AUDIENCE: Temptation and not valuing your future learning?,1,1,100.0,0.5565917839666803,0.5009819233077017,0.0,1.0,0.0,0.0,1.0,0.0,0
+2604.0,2606.0,"FRANK SCHILBACH: Right, exactly.",0,0,,,,,,,,,,0
+2606.0,2608.0,You might sort of have all the best,0,0,,,,,,,,,,0
+2608.0,2611.0,"intentions of taking notes, what I said previously.",0,0,,,,,,,,,,0
+2611.0,2612.0,"But then, you know, it gets a little dull",0,0,,,,,,,,,,0
+2612.0,2614.0,and boring at minute 40.,0,0,,,,,,,,,,0
+2614.0,2616.0,And you might sort of be inclined to sort think,1,1,100.0,0.6551026146058472,0.5935212085994471,0.0,0.0,1.0,0.0,0.0,1.0,1
+2616.0,2618.0,about other stuff and sort of start,0,0,,,,,,,,,,0
+2618.0,2622.0,surfing an internet or the like or start chatting or whatever.,0,0,,,,,,,,,,0
+2622.0,2624.0,That's sort of essentially limited self-control one,0,0,,,,,,,,,,0
+2624.0,2625.0,way or the other.,0,0,,,,,,,,,,0
+2625.0,2625.0,Yeah.,0,0,,,,,,,,,,0
+2625.0,2627.0,AUDIENCE: Yeah.,0,0,,,,,,,,,,0
+2627.0,2630.0,"So I think even if you don't fall into the temptation,",0,0,,,,,,,,,,0
+2630.0,2632.0,you kind of have to spend energy resisting the temptation,0,0,,,,,,,,,,0
+2632.0,2634.0,and that might kind of distract you.,0,0,,,,,,,,,,0
+2634.0,2635.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+2635.0,2636.0,So there's some cognitive resources,0,0,,,,,,,,,,0
+2636.0,2639.0,potentially from that.,0,0,,,,,,,,,,0
+2639.0,2640.0,That's a very nice observation.,0,0,,,,,,,,,,0
+2640.0,2641.0,Exactly.,0,0,,,,,,,,,,0
+2641.0,2642.0,That also might be true.,0,0,,,,,,,,,,0
+2642.0,2644.0,"There's another part to that, which",0,0,,,,,,,,,,0
+2644.0,2647.0,is people tend to overestimate how much they can multitask.,0,0,,,,,,,,,,0
+2647.0,2650.0,And there's a large number of experiments,0,0,,,,,,,,,,0
+2650.0,2652.0,"that say, well, I'm actually paying attention.",0,0,,,,,,,,,,0
+2652.0,2654.0,I'm just sort of reading some other stuff.,0,0,,,,,,,,,,0
+2654.0,2656.0,I'm chatting with my friend.,0,0,,,,,,,,,,0
+2656.0,2659.0,"And people actually think they pay attention, and they learn.",0,0,,,,,,,,,,0
+2659.0,2660.0,"Trust me, they do not.",0,0,,,,,,,,,,0
+2660.0,2664.0,"So essentially, there's a large, large literature on people",0,0,,,,,,,,,,0
+2664.0,2666.0,"thinking that they can multitask when, in fact, they cannot.",1,1,100.0,0.4724452430442694,0.4120628905910955,0.0,1.0,0.0,1.0,0.0,0.0,0
+2666.0,2668.0,And this is a very human thing to do.,10,10,100.0,0.4682186670098467,0.4474841240497495,0.0,1.0,0.0,0.3,0.7,0.0,0
+2668.0,2671.0,You might think you can study for an exam by watching TV.,15,15,100.0,0.4737474277995815,0.41601213351818545,0.0,1.0,0.0,0.4666666666666667,0.5333333333333333,0.0,0
+2671.0,2674.0,Chances are you're not studying very well.,15,15,100.0,0.4553840726014712,0.435521921318943,0.06666666666666667,0.9333333333333333,0.0,0.3333333333333333,0.6666666666666666,0.0,0
+2674.0,2679.0,So that's essentially some form of overconfidence.,7,6,85.71428571428571,0.5495074932270799,0.26737117415089523,0.0,0.6666666666666666,0.3333333333333333,1.0,0.0,0.0,2
+2679.0,2680.0,Right.,0,0,,,,,,,,,,0
+2680.0,2681.0,"And then there's another part, which",0,0,,,,,,,,,,0
+2681.0,2685.0,"is a sort of somewhat different psychological consideration,",0,0,,,,,,,,,,0
+2685.0,2688.0,"which is people tend to not like hard paternalism, as in,",0,0,,,,,,,,,,0
+2688.0,2689.0,if you sort of--,0,0,,,,,,,,,,0
+2689.0,2692.0,we talk about this at the very end when we talk about policy.,0,0,,,,,,,,,,0
+2692.0,2694.0,People don't like certain hard rules,0,0,,,,,,,,,,0
+2694.0,2695.0,"about you're allowed to do this, or you",0,0,,,,,,,,,,0
+2695.0,2697.0,don't allow to do x or y.,0,0,,,,,,,,,,0
+2697.0,2698.0,You have to come to class or whatever.,0,0,,,,,,,,,,0
+2698.0,2700.0,People tend to not like that.,0,0,,,,,,,,,,0
+2700.0,2702.0,That's more another sort of consideration,0,0,,,,,,,,,,0
+2702.0,2707.0,if you think about what is the right policy to do.,0,0,,,,,,,,,,0
+2707.0,2709.0,"Now, what policy solutions could we do?",0,0,,,,,,,,,,0
+2709.0,2710.0,What laptop policies have you seen?,0,0,,,,,,,,,,0
+2710.0,2717.0,Or how do you think about them?,0,0,,,,,,,,,,0
+2717.0,2719.0,Maybe somebody else?,0,0,,,,,,,,,,0
+2719.0,2720.0,Yes.,0,0,,,,,,,,,,0
+2720.0,2722.0,"AUDIENCE: I haven't seen it, but let the people with laptops",0,0,,,,,,,,,,0
+2722.0,2723.0,sit in the back.,0,0,,,,,,,,,,0
+2723.0,2724.0,FRANK SCHILBACH: Yes.,0,0,,,,,,,,,,0
+2724.0,2726.0,You could do that.,0,0,,,,,,,,,,0
+2726.0,2727.0,Yeah.,0,0,,,,,,,,,,0
+2727.0,2730.0,And sort of that's kind of minimizing the externality,0,0,,,,,,,,,,0
+2730.0,2732.0,potentially.,0,0,,,,,,,,,,0
+2732.0,2735.0,"It's not really helping with self-control, I guess, right?",0,0,,,,,,,,,,0
+2735.0,2737.0,"Because particularly, if you sit in the back,",0,0,,,,,,,,,,0
+2737.0,2740.0,nobody sees what you're doing.,0,0,,,,,,,,,,0
+2740.0,2743.0,And you might be so inclined to do all sorts of things.,0,0,,,,,,,,,,0
+2743.0,2744.0,Yes.,0,0,,,,,,,,,,0
+2744.0,2747.0,"AUDIENCE: I've had professors say a hard no on laptops,",0,0,,,,,,,,,,0
+2747.0,2749.0,but if you have special needs or if you,0,0,,,,,,,,,,0
+2749.0,2750.0,"think you're a special case, you can",0,0,,,,,,,,,,0
+2750.0,2752.0,tell the professor [INAUDIBLE].,0,0,,,,,,,,,,0
+2752.0,2753.0,FRANK SCHILBACH: Right.,0,0,,,,,,,,,,0
+2753.0,2755.0,So that's sort of like hard paternalism,2,2,100.0,0.5074318113474645,0.3657188069159761,0.0,1.0,0.0,1.0,0.0,0.0,0
+2755.0,2759.0,with some exceptions potentially.,20,20,100.0,0.498008214001333,0.44307036252521315,0.15,0.85,0.0,0.2,0.8,0.0,0
+2759.0,2760.0,Yeah.,5,5,100.0,0.26407575393689864,0.3715018054577334,1.0,0.0,0.0,0.6,0.4,0.0,0
+2760.0,2763.0,AUDIENCE: I've seen only devices that,15,15,100.0,0.35452691887496907,0.3580569885830937,1.0,0.0,0.0,1.0,0.0,0.0,0
+2763.0,2766.0,are flat on the table allowed for [INAUDIBLE]..,15,15,100.0,0.36073388249332317,0.378663053836223,1.0,0.0,0.0,1.0,0.0,0.0,0
+2766.0,2769.0,"FRANK SCHILBACH: For note-taking, yeah.",15,15,100.0,0.4043445896115851,0.4035360930484761,0.7333333333333333,0.26666666666666666,0.0,0.6,0.4,0.0,0
+2769.0,2772.0,AUDIENCE: I've seen TAs sitting in the back,15,15,100.0,0.47040864800656185,0.37693901952596787,0.06666666666666667,0.9333333333333333,0.0,0.6,0.4,0.0,1
+2772.0,2775.0,and keeping track of class participation.,15,14,93.33333333333333,0.41014033093966296,0.40794552348559326,0.42857142857142855,0.5714285714285714,0.0,0.5714285714285714,0.42857142857142855,0.0,0
+2775.0,2778.0,"So if they see you doing something not academic,",15,15,100.0,0.4248964591600474,0.36474270186301144,0.4666666666666667,0.5333333333333333,0.0,0.8666666666666667,0.13333333333333333,0.0,0
+2778.0,2780.0,they could technically ding you for it.,10,10,100.0,0.4011350618273026,0.41724467329930104,0.5,0.5,0.0,0.5,0.5,0.0,0
+2780.0,2781.0,FRANK SCHILBACH: Yeah.,5,5,100.0,0.39086077189667356,0.34069558351858664,0.6,0.4,0.0,1.0,0.0,0.0,0
+2781.0,2782.0,That's what they're for.,5,5,100.0,0.3557430969456588,0.3759414748910187,0.8,0.2,0.0,0.6,0.4,0.0,0
+2782.0,2783.0,No.,4,4,100.0,0.48414660135390364,0.4720811002082844,0.0,1.0,0.0,0.25,0.5,0.25,0
+2783.0,2786.0,No.,0,0,,,,,,,,,,0
+2786.0,2788.0,Anything else?,3,2,66.66666666666666,0.5674904652409115,0.46362336914689456,0.0,0.5,0.5,0.0,1.0,0.0,0
+2788.0,2790.0,AUDIENCE: I've seen classes where you're just,3,3,100.0,0.5401791305814144,0.3864592559235925,0.0,1.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0
+2790.0,2791.0,"allowed to use your laptop because, I guess,",5,5,100.0,0.5060933658351385,0.49382393427887183,0.0,1.0,0.0,0.0,1.0,0.0,0
+2791.0,2793.0,you're an adult. And you're responsible for letting,10,10,100.0,0.545316470036744,0.4618272319802047,0.0,0.8,0.2,0.1,0.9,0.0,0
+2793.0,2794.0,you learn.,5,5,100.0,0.5937695148737991,0.47754276891729897,0.0,0.2,0.8,0.0,1.0,0.0,0
+2794.0,2795.0,"FRANK SCHILBACH: Right, exactly.",5,5,100.0,0.5696217866795031,0.4627891179822308,0.0,0.8,0.2,0.0,1.0,0.0,0
+2795.0,2796.0,That's sort of laissez-faire and saying,5,5,100.0,0.5830833450668835,0.4397002927906916,0.0,0.4,0.6,0.2,0.8,0.0,0
+2796.0,2797.0,you know what's best for you.,5,5,100.0,0.4937037601009456,0.427124424667457,0.0,1.0,0.0,0.4,0.6,0.0,0
+2797.0,2799.0,"In some sense, since this is sort",6,6,100.0,0.47779515665370614,0.41581810723582113,0.0,1.0,0.0,0.5,0.5,0.0,0
+2799.0,2802.0,"of a psychology and behavioral class,",0,0,,,,,,,,,,0
+2802.0,2807.0,I tend to disagree with some of those assumptions.,0,0,,,,,,,,,,0
+2807.0,2807.0,"But, yes, exactly.",0,0,,,,,,,,,,0
+2807.0,2811.0,That's laissez-faire.,0,0,,,,,,,,,,0
+2811.0,2817.0,Any other thoughts?,0,0,,,,,,,,,,0
+2817.0,2817.0,OK.,0,0,,,,,,,,,,0
+2817.0,2818.0,So then here they are.,0,0,,,,,,,,,,0
+2818.0,2820.0,So there's laissez-faire.,0,0,,,,,,,,,,0
+2820.0,2822.0,There's educational intervention which essentially is providing,0,0,,,,,,,,,,0
+2822.0,2826.0,people information about laptops or what,0,0,,,,,,,,,,0
+2826.0,2828.0,laptops do for learning.,0,0,,,,,,,,,,0
+2828.0,2830.0,There's some experiments I'll show you in a second.,0,0,,,,,,,,,,0
+2830.0,2832.0,Educational interventions tend to actually,2,2,100.0,0.5504619913085945,0.46384256924918704,0.0,1.0,0.0,0.5,0.0,0.5,0
+2832.0,2833.0,not work particularly well.,0,0,,,,,,,,,,0
+2833.0,2835.0,"So essentially, just giving people information",0,0,,,,,,,,,,0
+2835.0,2837.0,tends to not change behavior often,0,0,,,,,,,,,,0
+2837.0,2839.0,in the way we'd like to do that.,0,0,,,,,,,,,,0
+2839.0,2840.0,You could tax laptop use.,0,0,,,,,,,,,,0
+2840.0,2842.0,"You say, it's costly to, but that",0,0,,,,,,,,,,0
+2842.0,2844.0,would be the typical sort of public economic sort,0,0,,,,,,,,,,0
+2844.0,2844.0,of solution.,0,0,,,,,,,,,,0
+2844.0,2847.0,I think I'm not allowed to take money from you guys.,0,0,,,,,,,,,,0
+2847.0,2849.0,So I might not do that.,0,0,,,,,,,,,,0
+2849.0,2852.0,You could ban laptops.,0,0,,,,,,,,,,0
+2852.0,2854.0,That was a previous suggestion to say except for students,0,0,,,,,,,,,,0
+2854.0,2856.0,with medical need.,0,0,,,,,,,,,,0
+2856.0,2858.0,You could make a non-laptop section the default,0,0,,,,,,,,,,0
+2858.0,2862.0,and let students opt out or opt in depending on that.,0,0,,,,,,,,,,0
+2862.0,2864.0,"It's essentially saying, the default choice",0,0,,,,,,,,,,0
+2864.0,2866.0,"is one, essentially no laptops.",0,0,,,,,,,,,,0
+2866.0,2870.0,But you can opt into that by emailing to a TA,0,0,,,,,,,,,,0
+2870.0,2871.0,and then use it in a certain section.,0,0,,,,,,,,,,0
+2871.0,2874.0,"We'll talk about, in the problem set, a little bit why",1,1,100.0,0.5494055903206054,0.33688570632849435,0.0,1.0,0.0,1.0,0.0,0.0,0
+2874.0,2875.0,that might be a good idea.,1,0,0.0,,,,,,,,,0
+2875.0,2878.0,You could also set up an active choice between the laptop,0,0,,,,,,,,,,0
+2878.0,2880.0,and the no laptop sections.,0,0,,,,,,,,,,0
+2880.0,2883.0,So here's the educational interventions.,0,0,,,,,,,,,,0
+2883.0,2885.0,The evidence-- and there's very clear evidence,0,0,,,,,,,,,,0
+2885.0,2887.0,from various settings that shows that laptops in class,0,0,,,,,,,,,,0
+2887.0,2890.0,are not good for learning on average.,0,0,,,,,,,,,,0
+2890.0,2893.0,There's a very nice article by Susan Dynarski in The New York,0,0,,,,,,,,,,0
+2893.0,2893.0,Times.,0,0,,,,,,,,,,0
+2893.0,2895.0,We'll put this online as well that you could read.,0,0,,,,,,,,,,0
+2895.0,2897.0,"But essentially, one of these studies",0,0,,,,,,,,,,0
+2897.0,2899.0,"is a randomized controlled trial that,",3,2,66.66666666666666,0.5513067729106389,0.11618824661797508,0.0,1.0,0.0,1.0,0.0,0.0,1
+2899.0,2901.0,"actually, an MIT grad student, a former MIT grad student had",0,0,,,,,,,,,,0
+2901.0,2904.0,"done, in an intro econ class.",0,0,,,,,,,,,,0
+2904.0,2905.0,This is Carter et al.,0,0,,,,,,,,,,0
+2905.0,2906.0,And essentially what they find is,0,0,,,,,,,,,,0
+2906.0,2909.0,that allowing computers in class reduced test scores,0,0,,,,,,,,,,0
+2909.0,2911.0,by 0.18 standard deviations.,0,0,,,,,,,,,,0
+2911.0,2913.0,That's quite a large number.,0,0,,,,,,,,,,0
+2913.0,2916.0,"That's essentially saying they did randomize across classes,",0,0,,,,,,,,,,0
+2916.0,2919.0,"like at the classroom level, whether they allowed laptops",0,0,,,,,,,,,,0
+2919.0,2920.0,in class or not.,0,0,,,,,,,,,,0
+2920.0,2922.0,"Interestingly, they found negative effects",0,0,,,,,,,,,,0
+2922.0,2926.0,"both of unconstrained laptops, like on any laptop use,",0,0,,,,,,,,,,0
+2926.0,2928.0,but also the flat tablet solution.,0,0,,,,,,,,,,0
+2928.0,2931.0,So even the flat tablet solution was worse,0,0,,,,,,,,,,0
+2931.0,2934.0,than sort of the note-taking with pen and paper.,0,0,,,,,,,,,,0
+2934.0,2935.0,"You know, and there's a bunch of evidence",0,0,,,,,,,,,,0
+2935.0,2937.0,that sort of shows that.,0,0,,,,,,,,,,0
+2937.0,2938.0,"So in this class, what we're going",0,0,,,,,,,,,,0
+2938.0,2941.0,"to have a sort of a version of an opt-in policy, which is",0,0,,,,,,,,,,0
+2941.0,2943.0,there's going to be a laptop section starting,0,0,,,,,,,,,,0
+2943.0,2944.0,"next class, which is going to be in the front on one",0,0,,,,,,,,,,0
+2944.0,2945.0,side of the class.,0,0,,,,,,,,,,0
+2945.0,2949.0,The reason being we're trying to sort of minimize externalities.,0,0,,,,,,,,,,0
+2949.0,2951.0,"It's in the front, not in the back.",0,0,,,,,,,,,,0
+2951.0,2954.0,"The reason being that, if you're in the very back,",3,2,66.66666666666666,0.4918598649754604,0.4439873261514049,0.0,1.0,0.0,0.5,0.5,0.0,0
+2954.0,2956.0,then there's no supervision.,0,0,,,,,,,,,,0
+2956.0,2959.0,"I'll, I guess, ask some TAs to sit sort of in the back.",1,1,100.0,0.6814727366395402,0.3452922383179165,0.0,0.0,1.0,1.0,0.0,0.0,0
+2959.0,2962.0,"If there's too much other activities going on,",0,0,,,,,,,,,,0
+2962.0,2964.0,maybe there won't be a laptop section anymore.,1,1,100.0,0.47711383081508973,0.4090856514082032,0.0,1.0,0.0,1.0,0.0,0.0,0
+2964.0,2966.0,"Anyway, there will be sort of considerations",0,0,,,,,,,,,,0
+2966.0,2968.0,about that in the problem set.,1,1,100.0,0.5992881838057053,0.6222262459305705,0.0,0.0,1.0,0.0,0.0,1.0,0
+2968.0,2969.0,"But the point of all of that is to say,",0,0,,,,,,,,,,0
+2969.0,2973.0,"if you just had the standard economic considerations,",0,0,,,,,,,,,,0
+2973.0,2975.0,you would make certain policies on very sort,0,0,,,,,,,,,,0
+2975.0,2978.0,of simple considerations by missing important facts.,0,0,,,,,,,,,,0
+2978.0,2980.0,And that might be sort of the psychological externality.,0,0,,,,,,,,,,0
+2980.0,2984.0,"It might be the self-control problems, the overestimation",1,0,0.0,,,,,,,,,0
+2984.0,2986.0,of people's ability to multitask and so on and so forth.,0,0,,,,,,,,,,0
+2986.0,2988.0,And all of those things might sort of,0,0,,,,,,,,,,0
+2988.0,2990.0,interfere with people's optimal choices.,1,0,0.0,,,,,,,,,0
+2990.0,2994.0,And that makes certain more paternalistic policies,0,0,,,,,,,,,,0
+2994.0,2996.0,potentially more promising.,0,0,,,,,,,,,,0
+2996.0,2998.0,"But again, in the problem set, you'll think about some",0,0,,,,,,,,,,0
+2998.0,3001.0,of these solutions.,2,2,100.0,0.6362797701173396,0.67374676352436,0.0,0.0,1.0,0.0,0.0,1.0,0
+3001.0,3002.0,Any questions on the laptops?,0,0,,,,,,,,,,0
+3002.0,3003.0,Yes.,0,0,,,,,,,,,,0
+3003.0,3005.0,"AUDIENCE: I might be thinking of a different study,",2,2,100.0,0.5608809326995838,0.255496877487024,0.0,0.5,0.5,1.0,0.0,0.0,0
+3005.0,3008.0,"but if this is the same one, I got",0,0,,,,,,,,,,0
+3008.0,3011.0,"that, in their other classes, they previously were not",0,0,,,,,,,,,,0
+3011.0,3012.0,allowed to use laptops.,0,0,,,,,,,,,,0
+3012.0,3017.0,So it might be that they had not optimized themselves,0,0,,,,,,,,,,0
+3017.0,3020.0,for laptop usage during class.,0,0,,,,,,,,,,0
+3020.0,3021.0,FRANK SCHILBACH: That's interesting.,0,0,,,,,,,,,,0
+3021.0,3024.0,So I think there are several studies that show that.,0,0,,,,,,,,,,0
+3024.0,3027.0,I don't know the details on that.,0,0,,,,,,,,,,0
+3027.0,3031.0,"But if you can send that to me, I'm happy to look at that",0,0,,,,,,,,,,0
+3031.0,3032.0,and reconsider.,0,0,,,,,,,,,,0
+3032.0,3034.0,I think my view overall is that sort of the existing evidence,0,0,,,,,,,,,,0
+3034.0,3037.0,essentially shows laptops are bad.,0,0,,,,,,,,,,0
+3037.0,3040.0,"Since I'm interested in your learning,",0,0,,,,,,,,,,0
+3040.0,3041.0,that's what I go with.,0,0,,,,,,,,,,0
+3041.0,3044.0,But I'm happy to be educated.,0,0,,,,,,,,,,0
+3044.0,3048.0,I'll try and put the slides online always the night,0,0,,,,,,,,,,0
+3048.0,3050.0,before in case you want to print them out or look at them,0,0,,,,,,,,,,0
+3050.0,3053.0,or whatever during class.,0,0,,,,,,,,,,0
+3053.0,3056.0,You're welcome to do that.,0,0,,,,,,,,,,0
+3056.0,3056.0,OK.,0,0,,,,,,,,,,0
+3056.0,3058.0,So then let me tell you very briefly,0,0,,,,,,,,,,0
+3058.0,3061.0,about different topics of the class,0,0,,,,,,,,,,0
+3061.0,3063.0,and what we're going to cover.,0,0,,,,,,,,,,0
+3063.0,3065.0,"So first, we're going to have an introduction",0,0,,,,,,,,,,0
+3065.0,3067.0,and overview of today's introduction lecture.,0,0,,,,,,,,,,0
+3067.0,3070.0,"The overview will be on Wednesday,",0,0,,,,,,,,,,0
+3070.0,3072.0,which will providing you an overview of what,0,0,,,,,,,,,,0
+3072.0,3075.0,the different topics are and how to think about them,0,0,,,,,,,,,,0
+3075.0,3077.0,and what evidence do we actually have.,0,0,,,,,,,,,,0
+3077.0,3078.0,So I was kind of a little bit handwavy,0,0,,,,,,,,,,0
+3078.0,3081.0,in a sense of showing you lots of flashy pictures of people,0,0,,,,,,,,,,0
+3081.0,3082.0,misbehaving.,0,0,,,,,,,,,,0
+3082.0,3085.0,"But in fact, I'm going to show you some more",1,1,100.0,0.5495886216466901,0.18751012265622222,0.0,1.0,0.0,1.0,0.0,0.0,0
+3085.0,3087.0,"sort of rigorous evidence that we have that, in fact,",0,0,,,,,,,,,,0
+3087.0,3090.0,some of the assumptions of the classical model,0,0,,,,,,,,,,0
+3090.0,3093.0,are violated and sort of how we think about them,0,0,,,,,,,,,,0
+3093.0,3095.0,and how we might sort incorporate them,0,0,,,,,,,,,,0
+3095.0,3096.0,into economics.,0,0,,,,,,,,,,0
+3096.0,3098.0,So that's going to be an overview on Wednesday.,0,0,,,,,,,,,,0
+3098.0,3100.0,Then we're going to talk a lot about preferences.,0,0,,,,,,,,,,0
+3100.0,3104.0,"You can think about essentially, when people make choices,",0,0,,,,,,,,,,0
+3104.0,3106.0,there's a utility function.,0,0,,,,,,,,,,0
+3106.0,3109.0,And sort of one set of behavioral economics issues,0,0,,,,,,,,,,0
+3109.0,3111.0,are changes to the utility function.,0,0,,,,,,,,,,0
+3111.0,3115.0,"This might be time preferences and people's self-control,",0,0,,,,,,,,,,0
+3115.0,3116.0,which we already discussed.,0,0,,,,,,,,,,0
+3116.0,3118.0,"It might be risk preferences, how people think about risk,",0,0,,,,,,,,,,0
+3118.0,3120.0,how they think about gains and losses,0,0,,,,,,,,,,0
+3120.0,3123.0,and how their preferences are reference-dependent.,0,0,,,,,,,,,,0
+3123.0,3127.0,This is what a student was saying earlier about how,0,0,,,,,,,,,,0
+3127.0,3129.0,you evaluate something might depend,0,0,,,,,,,,,,0
+3129.0,3132.0,a lot on your expectation of that outcome as opposed,0,0,,,,,,,,,,0
+3132.0,3135.0,to just the outcome itself.,0,0,,,,,,,,,,0
+3135.0,3137.0,Then we're going to talk quite a bit about social preferences.,0,0,,,,,,,,,,0
+3137.0,3141.0,This is sort of like how much we weigh,0,0,,,,,,,,,,0
+3141.0,3145.0,others' utility and our utility function,0,0,,,,,,,,,,0
+3145.0,3148.0,or their consumption and our utility function.,0,0,,,,,,,,,,0
+3148.0,3150.0,We'll do some experiments in class,0,0,,,,,,,,,,0
+3150.0,3152.0,"on that, which should be a lot of fun,",0,0,,,,,,,,,,0
+3152.0,3154.0,"and then discuss various issues about,",0,0,,,,,,,,,,0
+3154.0,3155.0,"A, how much people care about others",0,0,,,,,,,,,,0
+3155.0,3157.0,and how they're affected by others',0,0,,,,,,,,,,0
+3157.0,3159.0,behavior and social influences.,0,0,,,,,,,,,,0
+3159.0,3162.0,So that's kind of the first half of the class broadly,0,0,,,,,,,,,,0
+3162.0,3165.0,about changes in people's preferences.,0,0,,,,,,,,,,0
+3165.0,3168.0,Then we're going to talk more about beliefs broadly,0,0,,,,,,,,,,0
+3168.0,3173.0,speaking and sort of how people view information in the world.,0,0,,,,,,,,,,0
+3173.0,3175.0,"We talk a little about emotions, what's",0,0,,,,,,,,,,0
+3175.0,3177.0,called projection and attribution bias.,0,0,,,,,,,,,,0
+3177.0,3179.0,"These are issues about, for example,",0,0,,,,,,,,,,0
+3179.0,3180.0,"when people are hungry or tired, they",0,0,,,,,,,,,,0
+3180.0,3183.0,might make quite different choices.,0,0,,,,,,,,,,0
+3183.0,3186.0,And so that might affect their preferences.,0,0,,,,,,,,,,0
+3186.0,3189.0,But it might also affect their beliefs in some sense.,1,1,100.0,0.6060886623417185,0.9836089247407558,0.0,0.0,1.0,0.0,0.0,1.0,0
+3189.0,3190.0,"If you think about how you're going to behave,",0,0,,,,,,,,,,0
+3190.0,3192.0,"if you're hungry right now, it's very hard for you",0,0,,,,,,,,,,0
+3192.0,3195.0,to believe or think about that you might not,0,0,,,,,,,,,,0
+3195.0,3197.0,be hungry in the future.,0,0,,,,,,,,,,0
+3197.0,3199.0,This is sort of the classical example is,0,0,,,,,,,,,,0
+3199.0,3201.0,shopping on an empty stomach.,0,0,,,,,,,,,,0
+3201.0,3203.0,There's lots of different applications of that.,0,0,,,,,,,,,,0
+3203.0,3205.0,There's people buy convertibles when it's sunny,0,0,,,,,,,,,,0
+3205.0,3209.0,and then return them when it rains.,0,0,,,,,,,,,,0
+3209.0,3210.0,"But there's also much more serious issues,",0,0,,,,,,,,,,0
+3210.0,3212.0,in particular things like depression.,0,0,,,,,,,,,,0
+3212.0,3213.0,"For example, when people are depressed,",0,0,,,,,,,,,,0
+3213.0,3216.0,it's very hard for them to think about how,0,0,,,,,,,,,,0
+3216.0,3218.0,it might feel when they're not depressed anymore,0,0,,,,,,,,,,0
+3218.0,3219.0,in the future.,0,0,,,,,,,,,,0
+3219.0,3221.0,So we'll talk about sort of projection and attribution,0,0,,,,,,,,,,0
+3221.0,3222.0,"bias, which is kind of these biases",0,0,,,,,,,,,,0
+3222.0,3225.0,and how to think about people states of the world.,1,0,0.0,,,,,,,,,0
+3225.0,3227.0,"How about limited attention, that people",0,0,,,,,,,,,,0
+3227.0,3229.0,sort of don't pay attention to certain things,0,0,,,,,,,,,,0
+3229.0,3231.0,in the world and sort of how that might affect people's,0,0,,,,,,,,,,0
+3231.0,3233.0,"behavior, how we might sort of exploit that potentially",0,0,,,,,,,,,,0
+3233.0,3235.0,if we're taxing them or how we might sort of direct,0,0,,,,,,,,,,0
+3235.0,3236.0,their attention to certain things,0,0,,,,,,,,,,0
+3236.0,3238.0,and might improve their behavior?,0,0,,,,,,,,,,0
+3238.0,3241.0,"Similarly, then we talk about beliefs and learning.",0,0,,,,,,,,,,0
+3241.0,3243.0,This is kind of like what information,0,0,,,,,,,,,,0
+3243.0,3244.0,do they have available--,0,0,,,,,,,,,,0
+3244.0,3248.0,"A, how they update their beliefs when they get information.",0,0,,,,,,,,,,0
+3248.0,3250.0,And are they able to process information well?,1,1,100.0,0.5527576801767092,0.3092793450507277,0.0,1.0,0.0,1.0,0.0,0.0,0
+3250.0,3252.0,"B, is there demand for information?",0,0,,,,,,,,,,0
+3252.0,3254.0,Do people get utility from beliefs?,0,0,,,,,,,,,,0
+3254.0,3256.0,This is what I was talking about like health,0,0,,,,,,,,,,0
+3256.0,3258.0,behaviors or the health information where people might,0,0,,,,,,,,,,0
+3258.0,3260.0,have motivated beliefs in the sense,0,0,,,,,,,,,,0
+3260.0,3264.0,"that they like to believe certain things when,",0,0,,,,,,,,,,0
+3264.0,3266.0,"in fact, they're not true in part",0,0,,,,,,,,,,0
+3266.0,3268.0,because it makes them happy or in part because they,1,0,0.0,,,,,,,,,0
+3268.0,3272.0,want to be right about something or their party or whatever.,0,0,,,,,,,,,,0
+3272.0,3274.0,"We'll talk a little about augmental accounting,",0,0,,,,,,,,,,0
+3274.0,3277.0,which is people tend to sort of narrowly bracket their choices.,0,0,,,,,,,,,,0
+3277.0,3280.0,They might sort of have certain accounts in their behavior,0,0,,,,,,,,,,0
+3280.0,3283.0,and decide sort of separately as opposed to aggregating,0,0,,,,,,,,,,0
+3283.0,3285.0,their behavior as a whole.,0,0,,,,,,,,,,0
+3285.0,3287.0,And that's sort of an issue that's,0,0,,,,,,,,,,0
+3287.0,3290.0,"less researched, but quite interesting overall.",0,0,,,,,,,,,,0
+3290.0,3292.0,Then we're going to move towards sort,0,0,,,,,,,,,,0
+3292.0,3294.0,"of more radical deviations, if you want,",0,0,,,,,,,,,,0
+3294.0,3297.0,"from the standard model, which is things malleability",0,0,,,,,,,,,,0
+3297.0,3298.0,"and accessibility of preferences,",0,0,,,,,,,,,,0
+3298.0,3301.0,which is to say people might not actually know what they want.,0,0,,,,,,,,,,0
+3301.0,3303.0,They might not even understand what their preferences are,0,0,,,,,,,,,,0
+3303.0,3306.0,or their preferences are easily manipulable.,0,0,,,,,,,,,,0
+3306.0,3310.0,"I can sort make you choose A or B or A versus B or B versus A,",0,0,,,,,,,,,,0
+3310.0,3313.0,depending on what kind of situation I put you in.,0,0,,,,,,,,,,0
+3313.0,3317.0,And you might not even notice that I'm doing that.,1,0,0.0,,,,,,,,,0
+3317.0,3318.0,And that makes things a lot trickier.,0,0,,,,,,,,,,0
+3318.0,3320.0,"Because then, in some sense, it's",1,1,100.0,0.6069889359253609,0.7269360897464174,0.0,0.0,1.0,0.0,0.0,1.0,0
+3320.0,3322.0,much harder to sort of say should,0,0,,,,,,,,,,0
+3322.0,3324.0,the government or any sort of other policy maker,0,0,,,,,,,,,,0
+3324.0,3325.0,choose A or B if we don't even know,0,0,,,,,,,,,,0
+3325.0,3328.0,"what people's preferences are, when people don't even know",0,0,,,,,,,,,,0
+3328.0,3329.0,what their own preferences are?,0,0,,,,,,,,,,0
+3329.0,3331.0,We're going to talk about happiness and mental health.,0,0,,,,,,,,,,0
+3331.0,3333.0,"Just kind of broadly speaking, what makes people happy?",0,0,,,,,,,,,,0
+3333.0,3335.0,"And can we think about that, in particular, sort",0,0,,,,,,,,,,0
+3335.0,3337.0,of financial choices and others?,0,0,,,,,,,,,,0
+3337.0,3339.0,I'll tell you a little bit about some,0,0,,,,,,,,,,0
+3339.0,3340.0,of the work on mental health that I,0,0,,,,,,,,,,0
+3340.0,3343.0,"have been doing, thinking about kind of how mental health might",0,0,,,,,,,,,,0
+3343.0,3346.0,affect economic behaviors and choices,1,0,0.0,,,,,,,,,0
+3346.0,3348.0,"and, in part, how people's demand for mental health",0,0,,,,,,,,,,0
+3348.0,3352.0,interventions might be shaped by influences of others.,0,0,,,,,,,,,,0
+3352.0,3356.0,"We're going to talk about gender and racial discrimination,",0,0,,,,,,,,,,0
+3356.0,3359.0,which sometimes there's sort of classical and neoclassical,0,0,,,,,,,,,,0
+3359.0,3360.0,models of discrimination.,0,0,,,,,,,,,,0
+3360.0,3362.0,"But we, in particular, think about sort",0,0,,,,,,,,,,0
+3362.0,3364.0,of issues of discrimination that are sort of not,0,0,,,,,,,,,,0
+3364.0,3368.0,"rational in the sense of think about unfair, in some sense,",0,0,,,,,,,,,,0
+3368.0,3370.0,discrimination.,0,0,,,,,,,,,,0
+3370.0,3371.0,"Finally, we're going to talk about sort",0,0,,,,,,,,,,0
+3371.0,3374.0,of policy and paternalism.,0,0,,,,,,,,,,0
+3374.0,3376.0,One broad issue is about-- and this goes back,0,0,,,,,,,,,,0
+3376.0,3379.0,"to malleability and inaccessibility of preferences,",1,1,100.0,0.5873332753502308,0.6048936590706762,0.0,0.0,1.0,0.0,0.0,1.0,0
+3379.0,3382.0,which is essentially ways in which choices,0,0,,,,,,,,,,0
+3382.0,3386.0,"can be affected through frames, defaults, and nudges.",0,0,,,,,,,,,,0
+3386.0,3388.0,"And sometimes I say, I can manipulate your choice",0,0,,,,,,,,,,0
+3388.0,3390.0,architecture in certain ways that,0,0,,,,,,,,,,0
+3390.0,3392.0,make you choose certain things.,0,0,,,,,,,,,,0
+3392.0,3395.0,"You know, I might sort of send you letters to do your taxes.",0,0,,,,,,,,,,0
+3395.0,3399.0,I can sort of frame or set certain defaults,0,0,,,,,,,,,,0
+3399.0,3403.0,for organ donations or for savings choices and the like.,0,0,,,,,,,,,,0
+3403.0,3407.0,And that might have profound effects on people's behavior.,0,0,,,,,,,,,,0
+3407.0,3409.0,Once we go through that in a sense of showing,0,0,,,,,,,,,,0
+3409.0,3412.0,"you some evidence that it's possible to do that, we're",0,0,,,,,,,,,,0
+3412.0,3414.0,going to talk a little bit about policy and paternalism,0,0,,,,,,,,,,0
+3414.0,3417.0,"in a sense of say, OK, now, if I know I can change",0,0,,,,,,,,,,0
+3417.0,3420.0,"your behavior in certain ways, what kinds of policies",0,0,,,,,,,,,,0
+3420.0,3421.0,should we do?,0,0,,,,,,,,,,0
+3421.0,3422.0,"And should we, in fact, do that?",0,0,,,,,,,,,,0
+3422.0,3424.0,Or should we tax people?,0,0,,,,,,,,,,0
+3424.0,3427.0,Should we set certain frames and defaults?,1,1,100.0,0.5474125091121366,0.650280538623111,0.0,1.0,0.0,0.0,0.0,1.0,0
+3427.0,3429.0,"And you know, are we potentially making",0,0,,,,,,,,,,0
+3429.0,3431.0,some people worse off while making some people better,0,0,,,,,,,,,,0
+3431.0,3434.0,off by doing these kinds of policies?,1,1,100.0,0.5273455502086011,0.5510985181061785,0.0,1.0,0.0,0.0,1.0,0.0,0
+3434.0,3437.0,There's often also some ethical issues associated with that.,1,0,0.0,,,,,,,,,0
+3437.0,3439.0,"And then, finally, I'm going to talk about poverty.",0,0,,,,,,,,,,0
+3439.0,3443.0,This is sort of mostly the research that I do,0,0,,,,,,,,,,0
+3443.0,3445.0,and thinking about poverty issues,0,0,,,,,,,,,,0
+3445.0,3447.0,through the lens of psychology.,0,0,,,,,,,,,,0
+3447.0,3450.0,"Again, I'll tell you a little bit about the work I do myself.",0,0,,,,,,,,,,0
+3450.0,3452.0,"Partially, we get to talk a little bit",0,0,,,,,,,,,,0
+3452.0,3455.0,about so how financial constraints or just thinking,0,0,,,,,,,,,,0
+3455.0,3458.0,"about money affects people's behavior and then, second, how",0,0,,,,,,,,,,0
+3458.0,3460.0,others' issues related to poverty,0,0,,,,,,,,,,0
+3460.0,3465.0,"might shape people's choices, decision making,",0,0,,,,,,,,,,0
+3465.0,3468.0,"and their labor market outcomes, earnings, and so on",0,0,,,,,,,,,,0
+3468.0,3470.0,and where there's potentially something,0,0,,,,,,,,,,0
+3470.0,3473.0,that you might want to call a psychological or behavioral,1,0,0.0,,,,,,,,,0
+3473.0,3475.0,poverty trap.,0,0,,,,,,,,,,0
+3475.0,3483.0,Any questions on these topics?,1,1,100.0,0.5331456967985332,0.5448886649414465,0.0,1.0,0.0,0.0,1.0,0.0,0
+3483.0,3483.0,OK.,0,0,,,,,,,,,,0
+3483.0,3486.0,"So then readings for next time, this is Wednesday.",0,0,,,,,,,,,,0
+3486.0,3490.0,Please read-- there's a paper on the course website by Matthew,0,0,,,,,,,,,,0
+3490.0,3494.0,"Rabin, who is one of sort of the all-stars",0,0,,,,,,,,,,0
+3494.0,3496.0,in behavioral economics.,0,0,,,,,,,,,,0
+3496.0,3499.0,"20 years ago, he wrote a very useful perspective",0,0,,,,,,,,,,0
+3499.0,3501.0,on psychology and economics that sort of discusses,0,0,,,,,,,,,,0
+3501.0,3503.0,"a lot of the issues of behavioral economics,",9,9,100.0,0.47816575666710837,0.39228397537061643,0.1111111111111111,0.8888888888888888,0.0,0.6666666666666666,0.3333333333333333,0.0,1
+3503.0,3505.0,how to think about that.,10,8,80.0,0.4964988860636462,0.30919845869391155,0.0,1.0,0.0,0.875,0.125,0.0,3
+3505.0,3508.0,"Again, read sections one and two.",15,9,60.0,0.4942679836509878,0.1535027308872784,0.0,1.0,0.0,0.8888888888888888,0.1111111111111111,0.0,1
+3508.0,3509.0,We're not going to test you specifically,5,5,100.0,0.4754628740643437,0.3487999004299687,0.0,1.0,0.0,0.6,0.4,0.0,1
+3509.0,3511.0,"on very specific things, but you should sort of",10,10,100.0,0.4274203750647213,0.39863124708204173,0.3,0.7,0.0,0.5,0.5,0.0,0
+3511.0,3515.0,"be able to sort of remember, at least roughly, what's",20,20,100.0,0.5108099853137094,0.3861113036260641,0.05,0.85,0.1,0.65,0.35,0.0,1
+3515.0,3523.1206,in that paper.,8,6,75.0,0.4981222789532686,0.2410583920434319,0.0,1.0,0.0,1.0,0.0,0.0,1

@@ -1,0 +1,8 @@
+﻿audit_version,scope,subject_id,selected_recordings,successful_recordings,failed_or_missing_recordings,total_segments,min_segments_per_recording,median_segments_per_recording,max_segments_per_recording
+v0.2,ALL,ALL,28,28,0,1441,10,43,207
+v0.2,SUBJECT,1,1,1,0,207,,,
+v0.2,SUBJECT,2,4,4,0,212,,,
+v0.2,SUBJECT,3,8,8,0,181,,,
+v0.2,SUBJECT,4,3,3,0,187,,,
+v0.2,SUBJECT,5,7,7,0,215,,,
+v0.2,SUBJECT,6,5,5,0,439,,,

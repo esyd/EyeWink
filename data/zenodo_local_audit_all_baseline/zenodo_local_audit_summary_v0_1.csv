@@ -1,0 +1,14 @@
+﻿audit_version,metric,value
+v0.1,inventory_recording_rows,60
+v0.1,expected_video_files,60
+v0.1,local_matched_video_files,32
+v0.1,missing_video_files,28
+v0.1,missing_video_size_gb,14.523953
+v0.1,recognized_local_transcript_or_annotation_files,156
+v0.1,inventory_eligible_recordings,28
+v0.1,eligible_recordings_available_locally,15
+v0.1,eligible_recordings_missing_locally,13
+v0.1,eligible_missing_video_size_gb,7.334316
+v0.1,eligible_local_subject_count,4
+v0.1,duplicate_match_rows,156
+v0.1,unrecognized_local_files,0

@@ -1,0 +1,11 @@
+﻿issue_type,filename,details,recording_id
+unparsed_annotation_filename,Speech_annotations_of_unscripted_monologues\Subject_5_Take12_LS\Subjcet_5_Take12_LS_events.tsv,Filename does not match expected dataset convention.,
+video_only,,video_count=1; annotation_count=0,Subject_1_Take02_MG
+video_only,,video_count=1; annotation_count=0,Subject_1_Take05
+video_only,,video_count=1; annotation_count=0,Subject_2_Take07_MG
+video_only,,video_count=1; annotation_count=0,Subject_3_Take01_MG
+video_only,,video_count=1; annotation_count=0,Subject_3_Take05_MG
+video_only,,video_count=1; annotation_count=0,Subject_3_Take08
+video_only,,video_count=1; annotation_count=0,Subject_4_Take06_MG
+video_only,,video_count=1; annotation_count=0,Subject_5_Take04
+video_only,,video_count=1; annotation_count=0,Subject_5_Take12_LS

@@ -1,0 +1,555 @@
+version: 0.1.0
+
+metadata:
+  language: de
+  unit_of_analysis: sentence_like_transcript_segment
+  classification_type: rule_based
+  context_policy: adjacent_segments_for_reference_resolution_only
+  confirmatory_variables:
+    - temporal_orientation
+    - modality
+  exploratory_variables:
+    - sensory_modality
+  source_rules_version: coding_rules_v0_4.yaml
+  adaptation_note: >
+    German-language adaptation for spontaneous unscripted monologues.
+    Rules preserve the original category system while replacing English-specific
+    lexical and grammatical markers with German ones.
+
+global_settings:
+  lowercase_text: true
+  remove_extra_spaces: true
+  min_meaningful_words: 3
+  confidence_thresholds:
+    high: 0.75
+    medium: 0.5
+    low: 0.3
+  review_policy:
+    needs_review_if_confidence_below: 0.5
+    needs_review_if_top_scores_tied: true
+    needs_review_if_mixed_markers_present: true
+    needs_review_if_short_ambiguous_segment: true
+  output_for_mixed_unclear:
+    retain_in_dataset: true
+    exclude_from_confirmatory_comparisons: true
+    report_descriptively: true
+
+temporal_orientation:
+  final_categories:
+    - past
+    - present_general
+    - future_normative
+    - mixed_unclear
+  scoring:
+    default_score: 0
+    tie_label: mixed_unclear
+    no_match_label: mixed_unclear
+  rules:
+    past:
+      - rule_id: TEMP_DE_PAST_001
+        name: autobiographical_past_preterite
+        description: First-person autobiographical past event or state.
+        patterns:
+          - '\bich\s+(war|hatte|wurde|ging|kam|sah|nahm|fand|dachte|wusste|merkte|blieb|arbeitete|studierte|lernte|bekam|machte)\b'
+          - '\bwir\s+(waren|hatten|wurden|gingen|kamen|sahen|nahmen|fanden|dachten|wussten|merkten|blieben|arbeiteten|studierten|lernten|bekamen|machten)\b'
+        score: 3
+
+      - rule_id: TEMP_DE_PAST_002
+        name: conversational_perfect_first_person
+        description: Spoken German Perfekt constructions common in autobiographical narration.
+        patterns:
+          - '\bich\s+(hab|habe)\b.{0,80}\b(ge\w+|bekommen|gemacht|gearbeitet|gesehen|gedacht|gemerkt|gefunden|gelernt|gesagt|erfahren|gekriegt|beworben)\b'
+          - '\bich\s+bin\b.{0,80}\b(ge\w+|gewesen|gegangen|gekommen|gefahren|geblieben)\b'
+          - '\bwir\s+(haben|ham)\b.{0,80}\b(ge\w+|bekommen|gemacht|gearbeitet|gesehen|gedacht|gemerkt|gefunden|gelernt|gesagt|erfahren|gekriegt)\b'
+          - '\bwir\s+sind\b.{0,80}\b(ge\w+|gewesen|gegangen|gekommen|gefahren|geblieben)\b'
+        score: 3
+
+      - rule_id: TEMP_DE_PAST_003
+        name: explicit_past_time_markers
+        description: Explicit temporal markers locating content in the past.
+        patterns:
+          - '\bgestern\b'
+          - '\bletztes jahr\b'
+          - '\bletzten monat\b'
+          - '\bletzte woche\b'
+          - '\bvor \d+ (?:jahr|jahren|monat|monaten|woche|wochen|tag|tagen)\b'
+          - '\bdamals\b'
+          - '\bfrüher\b'
+          - '\bzu der zeit\b'
+          - '\bin \d{4}\b'
+        score: 3
+
+      - rule_id: TEMP_DE_PAST_004
+        name: retrospective_sequence_markers
+        description: Conversational narrative sequencing typical of recalled events.
+        patterns:
+          - '\bda hab ich\b'
+          - '\bda habe ich\b'
+          - '\bdann hab ich\b'
+          - '\bdann habe ich\b'
+          - '\bdanach\b'
+          - '\banschließend\b'
+          - '\bspäter\b'
+          - '\bals ich\b'
+          - '\bals wir\b'
+        score: 2
+
+      - rule_id: TEMP_DE_PAST_005
+        name: autobiographical_memory_markers
+        description: Explicit retrospective or autobiographical recall.
+        patterns:
+          - '\bich erinnere mich\b'
+          - '\bich weiß noch\b'
+          - '\bich kann mich erinnern\b'
+          - '\brückblickend\b'
+          - '\bim nachhinein\b'
+        score: 3
+
+    present_general:
+      - rule_id: TEMP_DE_PRESENT_001
+        name: generic_man_statements
+        description: General claims formulated with generic man.
+        patterns:
+          - '\bman\s+(muss|kann|sollte|macht|kriegt|bekommt|hat|ist|braucht|sieht|merkt|weiß|lernt|arbeitet|verdient)\b'
+        score: 3
+
+      - rule_id: TEMP_DE_PRESENT_002
+        name: generic_du_statements
+        description: Generic second-person descriptions of typical processes or situations.
+        patterns:
+          - '\bdu\s+(musst|kannst|machst|kriegst|bekommst|hast|bist|brauchst|siehst|merkst|weißt|arbeitest|verdienst)\b'
+        score: 2
+
+      - rule_id: TEMP_DE_PRESENT_003
+        name: current_belief_or_evaluation
+        description: Current belief, judgment, knowledge, or interpretation.
+        patterns:
+          - '\bich\s+(glaube|denke|finde|weiß|meine|verstehe|fühle)\b'
+          - '\bich glaub\b'
+          - '\bich denk\b'
+          - '\bmeiner meinung nach\b'
+        score: 2
+
+      - rule_id: TEMP_DE_PRESENT_004
+        name: general_truth_or_explanation
+        description: General, timeless, or explanatory present-tense statement.
+        patterns:
+          - '\bes gibt\b'
+          - '\bdas ist\b'
+          - '\bdas bedeutet\b'
+          - '\bdas heißt\b'
+          - '\bim endeffekt\b'
+          - '\bim allgemeinen\b'
+          - '\bgenerell\b'
+          - '\bnormalerweise\b'
+          - '\büblicherweise\b'
+          - '\bgrundsätzlich\b'
+        score: 2
+
+      - rule_id: TEMP_DE_PRESENT_005
+        name: general_process_or_work_description
+        description: General explanation of how a task, system, workplace, or process functions.
+        patterns:
+          - '\bwenn du\b.{0,120}\b(musst|kannst|machst|kriegst|bekommst|hast)\b'
+          - '\bdann musst du\b'
+          - '\bdann kannst du\b'
+          - '\bda musst du\b'
+          - '\bda kannst du\b'
+          - '\bdie leute\b.{0,80}\b(machen|arbeiten|kriegen|bekommen|haben|sind)\b'
+        score: 3
+
+    future_normative:
+      - rule_id: TEMP_DE_FUTURE_001
+        name: explicit_future_werden
+        description: Explicit future construction with werden.
+        patterns:
+          - '\bich werde\b'
+          - '\bdu wirst\b'
+          - '\ber wird\b'
+          - '\bsie wird\b'
+          - '\bwir werden\b'
+          - '\bihr werdet\b'
+          - '\bsie werden\b'
+        score: 3
+
+      - rule_id: TEMP_DE_FUTURE_002
+        name: future_time_markers
+        description: Explicit future time reference.
+        patterns:
+          - '\bmorgen\b'
+          - '\bnächste woche\b'
+          - '\bnächsten monat\b'
+          - '\bnächstes jahr\b'
+          - '\bin zukunft\b'
+          - '\birgendwann\b'
+          - '\bspäter einmal\b'
+        score: 3
+
+      - rule_id: TEMP_DE_FUTURE_003
+        name: normative_obligation_or_recommendation
+        description: Advice, obligation, recommendation, or normative action.
+        patterns:
+          - '\bman sollte\b'
+          - '\bdu solltest\b'
+          - '\bihr solltet\b'
+          - '\bman muss\b'
+          - '\bdu musst\b'
+          - '\bihr müsst\b'
+          - '\bman darf nicht\b'
+          - '\bdu darfst nicht\b'
+        score: 3
+
+      - rule_id: TEMP_DE_FUTURE_004
+        name: intention_or_goal
+        description: Intention, plan, or desired future action.
+        patterns:
+          - '\bich will\b'
+          - '\bich möchte\b'
+          - '\bich plane\b'
+          - '\bwir wollen\b'
+          - '\bwir möchten\b'
+          - '\bmein ziel ist\b'
+        score: 3
+
+      - rule_id: TEMP_DE_FUTURE_005
+        name: conditional_possibility_or_hypothetical
+        description: Conditional, hypothetical, or possible future outcome.
+        patterns:
+          - '\bwenn du\b.{0,120}\b(kannst|könntest|würdest|wirst)\b'
+          - '\bwenn man\b.{0,120}\b(kann|könnte|würde|wird)\b'
+          - '\bwenn wir\b.{0,120}\b(können|könnten|würden|werden)\b'
+          - '\bwürde\b'
+          - '\bkönnte\b'
+          - '\bkönnten\b'
+          - '\bvielleicht\b'
+          - '\bmöglicherweise\b'
+          - '\bwahrscheinlich\b'
+        score: 2
+
+      - rule_id: TEMP_DE_FUTURE_006
+        name: imperative_or_direct_advice
+        description: Direct recommendation or imperative.
+        patterns:
+          - '^\s*(mach|macht|geh|geht|versuch|versucht|denk|denkt|lern|lernt|nimm|nehmt|lass|lasst|schau|schaut)\b'
+        score: 3
+
+    mixed_unclear:
+      - rule_id: TEMP_DE_MIXED_001
+        name: short_or_fragmented_segment
+        description: Very short filler-like or semantically incomplete segment.
+        patterns:
+          - '^\s*(ja|genau|also|äh|ähm|hm|hmm|naja|okay|gut|so|und dann|ja genau)\s*$'
+        score: 3
+
+      - rule_id: TEMP_DE_MIXED_002
+        name: explicit_past_plus_normative_or_future
+        description: Segment contains strong markers of both past and future/normative orientation.
+        patterns:
+          - '\b(war|hatte|hab|habe|bin|wurde)\b.*\b(sollte|muss|musst|würde|werde|will|möchte)\b'
+          - '\b(sollte|muss|musst|würde|werde|will|möchte)\b.*\b(war|hatte|hab|habe|bin|wurde)\b'
+        score: 2
+
+modality:
+  final_categories:
+    - real_events
+    - assumptions_recommendations
+    - mixed_unclear
+  scoring:
+    default_score: 0
+    tie_label: mixed_unclear
+    no_match_label: mixed_unclear
+  rules:
+    real_events:
+      - rule_id: MOD_DE_REAL_001
+        name: first_person_autobiographical_event
+        description: Speaker reports a first-person event or state as factual.
+        patterns:
+          - '\bich\s+(war|hatte|wurde|ging|kam|sah|nahm|fand|dachte|wusste|merkte|blieb|arbeitete|studierte|lernte|bekam|machte)\b'
+          - '\bich\s+(hab|habe)\b.{0,80}\b(ge\w+|bekommen|gemacht|gearbeitet|gesehen|gedacht|gemerkt|gefunden|gelernt|gesagt|erfahren|gekriegt|beworben)\b'
+          - '\bich\s+bin\b.{0,80}\b(ge\w+|gewesen|gegangen|gekommen|gefahren|geblieben)\b'
+        score: 3
+
+      - rule_id: MOD_DE_REAL_002
+        name: first_person_plural_event
+        description: Speaker reports a shared event as factual.
+        patterns:
+          - '\bwir\s+(waren|hatten|wurden|gingen|kamen|sahen|nahmen|fanden|dachten|wussten|merkten|blieben|arbeiteten|studierten|lernten|bekamen|machten)\b'
+          - '\bwir\s+(haben|ham)\b.{0,80}\b(ge\w+|bekommen|gemacht|gearbeitet|gesehen|gedacht|gemerkt|gefunden|gelernt|gesagt|erfahren|gekriegt)\b'
+          - '\bwir\s+sind\b.{0,80}\b(ge\w+|gewesen|gegangen|gekommen|gefahren|geblieben)\b'
+        score: 3
+
+      - rule_id: MOD_DE_REAL_003
+        name: concrete_time_or_place_reference
+        description: Specific time or place information supporting factual event reporting.
+        patterns:
+          - '\bin \d{4}\b'
+          - '\bim august\b'
+          - '\bim september\b'
+          - '\bim oktober\b'
+          - '\bbei mercedes\b'
+          - '\bin oldenburg\b'
+          - '\bin bremen\b'
+          - '\bim werk\b'
+          - '\bin der halle\b'
+          - '\bhalle neun\b'
+        score: 2
+
+      - rule_id: MOD_DE_REAL_004
+        name: concrete_application_work_or_life_event
+        description: Concrete autobiographical work, application, travel, education, or life event.
+        patterns:
+          - '\bich hab mich beworben\b'
+          - '\bich habe mich beworben\b'
+          - '\bich hab .* zusage gekriegt\b'
+          - '\bich habe .* zusage bekommen\b'
+          - '\bich hab .* erfahren\b'
+          - '\bich habe .* erfahren\b'
+          - '\bich war an der\b'
+          - '\bich bin .* hin\b'
+          - '\bich musste\b'
+        score: 3
+
+      - rule_id: MOD_DE_REAL_005
+        name: concrete_narrative_sequence
+        description: Narrative sequence markers associated with factual autobiographical reporting.
+        patterns:
+          - '\bda hab ich\b'
+          - '\bda habe ich\b'
+          - '\bdann hab ich\b'
+          - '\bdann habe ich\b'
+          - '\bdanach\b'
+          - '\banschließend\b'
+        score: 2
+
+    assumptions_recommendations:
+      - rule_id: MOD_DE_ASSUMP_001
+        name: advice_or_normative_statement
+        description: Advice, obligation, recommendation, or norm.
+        patterns:
+          - '\bman sollte\b'
+          - '\bdu solltest\b'
+          - '\bihr solltet\b'
+          - '\bman muss\b'
+          - '\bdu musst\b'
+          - '\bihr müsst\b'
+          - '\bman darf nicht\b'
+          - '\bdu darfst nicht\b'
+        score: 3
+
+      - rule_id: MOD_DE_ASSUMP_002
+        name: hypothetical_or_conditional
+        description: Hypothetical scenario or conditional reasoning.
+        patterns:
+          - '\bwenn du\b'
+          - '\bwenn man\b'
+          - '\bwenn wir\b'
+          - '\bwürde\b'
+          - '\bwürdest\b'
+          - '\bwürden\b'
+          - '\bkönnte\b'
+          - '\bkönntest\b'
+          - '\bkönnten\b'
+        score: 2
+
+      - rule_id: MOD_DE_ASSUMP_003
+        name: uncertainty_or_possibility
+        description: Possibility, uncertainty, or tentative interpretation.
+        patterns:
+          - '\bvielleicht\b'
+          - '\bwahrscheinlich\b'
+          - '\bmöglicherweise\b'
+          - '\bvermutlich\b'
+          - '\bich glaube\b'
+          - '\bich glaub\b'
+          - '\bich denke\b'
+          - '\bich denk\b'
+        score: 2
+
+      - rule_id: MOD_DE_ASSUMP_004
+        name: evaluation_or_interpretation
+        description: General evaluation or interpretation rather than a concrete event report.
+        patterns:
+          - '\bdas ist (?:gut|schlecht|wichtig|schwierig|einfach|cool|krass|hart)\b'
+          - '\bdas problem ist\b'
+          - '\bder punkt ist\b'
+          - '\bim endeffekt\b'
+          - '\bman muss halt sagen\b'
+          - '\bich finde\b'
+          - '\bmeiner meinung nach\b'
+        score: 2
+
+      - rule_id: MOD_DE_ASSUMP_005
+        name: generic_man_generalization
+        description: Generalized statement about typical people, actions, or processes.
+        patterns:
+          - '\bman\s+(muss|kann|macht|kriegt|bekommt|hat|ist|braucht|sieht|merkt|weiß|lernt|arbeitet|verdient)\b'
+        score: 3
+
+      - rule_id: MOD_DE_ASSUMP_006
+        name: generic_du_generalization
+        description: Generic second-person statement about typical situations or processes.
+        patterns:
+          - '\bdu\s+(musst|kannst|machst|kriegst|bekommst|hast|bist|brauchst|siehst|merkst|weißt|arbeitest|verdienst)\b'
+        score: 2
+
+      - rule_id: MOD_DE_ASSUMP_007
+        name: intention_goal_or_preference
+        description: Intention, desired action, preference, or goal.
+        patterns:
+          - '\bich will\b'
+          - '\bich möchte\b'
+          - '\bwir wollen\b'
+          - '\bwir möchten\b'
+          - '\bmein ziel ist\b'
+        score: 3
+
+      - rule_id: MOD_DE_ASSUMP_008
+        name: direct_recommendation_or_imperative
+        description: Direct recommendation or instruction.
+        patterns:
+          - '^\s*(mach|macht|geh|geht|versuch|versucht|denk|denkt|lern|lernt|nimm|nehmt|lass|lasst|schau|schaut)\b'
+        score: 3
+
+      - rule_id: MOD_DE_ASSUMP_009
+        name: general_process_explanation
+        description: Generalized explanation of how a task, workplace, or process typically functions.
+        patterns:
+          - '\bdann musst du\b'
+          - '\bdann kannst du\b'
+          - '\bda musst du\b'
+          - '\bda kannst du\b'
+          - '\bwenn du\b.{0,120}\b(musst|kannst|machst|kriegst|bekommst|hast)\b'
+          - '\bdie leute\b.{0,80}\b(machen|arbeiten|kriegen|bekommen|haben|sind)\b'
+        score: 3
+
+      - rule_id: MOD_DE_ASSUMP_010
+        name: generalized_evaluation_markers
+        description: Conversational markers that may introduce evaluation or interpretation.
+        patterns:
+          - '\beigentlich\b'
+          - '\birgendwie\b'
+          - '\bhalt\b'
+          - '\bsozusagen\b'
+          - '\bsagen wir mal\b'
+        score: 1
+        notes: Low score because these discourse markers should not determine modality on their own.
+
+    mixed_unclear:
+      - rule_id: MOD_DE_MIXED_001
+        name: short_or_fragmented_segment
+        description: Very short filler-like or semantically incomplete segment.
+        patterns:
+          - '^\s*(ja|genau|also|äh|ähm|hm|hmm|naja|okay|gut|so|und dann|ja genau)\s*$'
+        score: 3
+
+      - rule_id: MOD_DE_MIXED_002
+        name: explicit_real_plus_assumption_or_recommendation
+        description: Segment contains both factual autobiographical reporting and strong recommendation or hypothetical language.
+        patterns:
+          - '\bich\s+(war|hatte|hab|habe|bin|wurde)\b.*\b(sollte|muss|musst|würde|könnte|will|möchte)\b'
+          - '\b(sollte|muss|musst|würde|könnte|will|möchte)\b.*\bich\s+(war|hatte|hab|habe|bin|wurde)\b'
+        score: 2
+
+context_resolution:
+  enabled: true
+  allowed_context:
+    previous_segment: true
+    next_segment: true
+  restriction:
+    - Context may be used only to resolve ambiguous references.
+    - The assigned code must describe the target segment only.
+    - Context must not introduce new content codes if the target segment itself does not support them.
+  ambiguous_reference_markers:
+    - dies
+    - das
+    - es
+    - er
+    - sie
+    - die
+    - dann
+    - da
+    - dort
+    - deswegen
+    - deshalb
+    - dadurch
+    - wie gesagt
+    - ich meine
+    - genau das
+    - dieselbe sache
+  context_use_flags:
+    - context_not_needed
+    - context_used_reference_resolution
+    - context_needed_but_unresolved
+
+sensory_modality_optional:
+  enabled: false
+  use_in_confirmatory_analysis: false
+  status: optional_exploratory_or_pilot_only
+  final_categories:
+    - visual
+    - auditory
+    - kinesthetic_body
+    - abstract_non_sensory
+    - mixed_unclear
+  rules:
+    visual:
+      patterns:
+        - '\bsehen\b'
+        - '\bsah\b'
+        - '\bgesehen\b'
+        - '\bschauen\b'
+        - '\bgucken\b'
+        - '\bblicken\b'
+        - '\bbild\b'
+        - '\bsichtbar\b'
+    auditory:
+      patterns:
+        - '\bhören\b'
+        - '\bgehört\b'
+        - '\bzuhören\b'
+        - '\bgeräusch\b'
+        - '\bstimme\b'
+        - '\blärm\b'
+    kinesthetic_body:
+      patterns:
+        - '\bfühlen\b'
+        - '\bgefühlt\b'
+        - '\bbewegen\b'
+        - '\bgehen\b'
+        - '\blaufen\b'
+        - '\bkörper\b'
+        - '\bkörperlich\b'
+        - '\bheben\b'
+        - '\btragen\b'
+    abstract_non_sensory:
+      patterns:
+        - '\bdenken\b'
+        - '\bglauben\b'
+        - '\bverstehen\b'
+        - '\bbedeutung\b'
+        - '\bidee\b'
+        - '\bkonzept\b'
+
+output_columns:
+  required_input:
+    - video_id
+    - segment_id
+    - start_time
+    - end_time
+    - text
+  recommended_input:
+    - duration_sec
+  classifier_output:
+    - temporal_orientation_pred
+    - temporal_orientation_confidence
+    - temporal_orientation_rules
+    - modality_pred
+    - modality_confidence
+    - modality_rules
+    - needs_review
+    - coding_notes
+  optional_output:
+    - context_use_flag
+    - sensory_modality_pred
+    - sensory_modality_confidence
+    - sensory_modality_rules

@@ -1,0 +1,128 @@
+selected_window_start,selected_window_end,original_t_start,original_t_end,video_id,t_start,t_end,text,frames,valid_gaze_frames,valid_gaze_pct,gaze_nx_mean,gaze_ny_mean,gaze_x_left_pct,gaze_x_center_pct,gaze_x_right_pct,gaze_y_up_pct,gaze_y_center_pct,gaze_y_down_pct,blink_count,t_start_rel,t_end_rel
+3150.0,3450.0,3150.0,3152.0,pilot_007,3150.0,3152.0,"on that, which should be a lot of fun,",0,0,,,,,,,,,,0,0.0,2.0
+3150.0,3450.0,3152.0,3154.0,pilot_007,3152.0,3154.0,"and then discuss various issues about,",0,0,,,,,,,,,,0,2.0,4.0
+3150.0,3450.0,3154.0,3155.0,pilot_007,3154.0,3155.0,"A, how much people care about others",0,0,,,,,,,,,,0,4.0,5.0
+3150.0,3450.0,3155.0,3157.0,pilot_007,3155.0,3157.0,and how they're affected by others',0,0,,,,,,,,,,0,5.0,7.0
+3150.0,3450.0,3157.0,3159.0,pilot_007,3157.0,3159.0,behavior and social influences.,0,0,,,,,,,,,,0,7.0,9.0
+3150.0,3450.0,3159.0,3162.0,pilot_007,3159.0,3162.0,So that's kind of the first half of the class broadly,0,0,,,,,,,,,,0,9.0,12.0
+3150.0,3450.0,3162.0,3165.0,pilot_007,3162.0,3165.0,about changes in people's preferences.,0,0,,,,,,,,,,0,12.0,15.0
+3150.0,3450.0,3165.0,3168.0,pilot_007,3165.0,3168.0,Then we're going to talk more about beliefs broadly,0,0,,,,,,,,,,0,15.0,18.0
+3150.0,3450.0,3168.0,3173.0,pilot_007,3168.0,3173.0,speaking and sort of how people view information in the world.,0,0,,,,,,,,,,0,18.0,23.0
+3150.0,3450.0,3173.0,3175.0,pilot_007,3173.0,3175.0,"We talk a little about emotions, what's",0,0,,,,,,,,,,0,23.0,25.0
+3150.0,3450.0,3175.0,3177.0,pilot_007,3175.0,3177.0,called projection and attribution bias.,0,0,,,,,,,,,,0,25.0,27.0
+3150.0,3450.0,3177.0,3179.0,pilot_007,3177.0,3179.0,"These are issues about, for example,",0,0,,,,,,,,,,0,27.0,29.0
+3150.0,3450.0,3179.0,3180.0,pilot_007,3179.0,3180.0,"when people are hungry or tired, they",0,0,,,,,,,,,,0,29.0,30.0
+3150.0,3450.0,3180.0,3183.0,pilot_007,3180.0,3183.0,might make quite different choices.,0,0,,,,,,,,,,0,30.0,33.0
+3150.0,3450.0,3183.0,3186.0,pilot_007,3183.0,3186.0,And so that might affect their preferences.,0,0,,,,,,,,,,0,33.0,36.0
+3150.0,3450.0,3186.0,3189.0,pilot_007,3186.0,3189.0,But it might also affect their beliefs in some sense.,1,1,100.0,0.6060886623417185,0.9836089247407558,0.0,0.0,1.0,0.0,0.0,1.0,0,36.0,39.0
+3150.0,3450.0,3189.0,3190.0,pilot_007,3189.0,3190.0,"If you think about how you're going to behave,",0,0,,,,,,,,,,0,39.0,40.0
+3150.0,3450.0,3190.0,3192.0,pilot_007,3190.0,3192.0,"if you're hungry right now, it's very hard for you",0,0,,,,,,,,,,0,40.0,42.0
+3150.0,3450.0,3192.0,3195.0,pilot_007,3192.0,3195.0,to believe or think about that you might not,0,0,,,,,,,,,,0,42.0,45.0
+3150.0,3450.0,3195.0,3197.0,pilot_007,3195.0,3197.0,be hungry in the future.,0,0,,,,,,,,,,0,45.0,47.0
+3150.0,3450.0,3197.0,3199.0,pilot_007,3197.0,3199.0,This is sort of the classical example is,0,0,,,,,,,,,,0,47.0,49.0
+3150.0,3450.0,3199.0,3201.0,pilot_007,3199.0,3201.0,shopping on an empty stomach.,0,0,,,,,,,,,,0,49.0,51.0
+3150.0,3450.0,3201.0,3203.0,pilot_007,3201.0,3203.0,There's lots of different applications of that.,0,0,,,,,,,,,,0,51.0,53.0
+3150.0,3450.0,3203.0,3205.0,pilot_007,3203.0,3205.0,There's people buy convertibles when it's sunny,0,0,,,,,,,,,,0,53.0,55.0
+3150.0,3450.0,3205.0,3209.0,pilot_007,3205.0,3209.0,and then return them when it rains.,0,0,,,,,,,,,,0,55.0,59.0
+3150.0,3450.0,3209.0,3210.0,pilot_007,3209.0,3210.0,"But there's also much more serious issues,",0,0,,,,,,,,,,0,59.0,60.0
+3150.0,3450.0,3210.0,3212.0,pilot_007,3210.0,3212.0,in particular things like depression.,0,0,,,,,,,,,,0,60.0,62.0
+3150.0,3450.0,3212.0,3213.0,pilot_007,3212.0,3213.0,"For example, when people are depressed,",0,0,,,,,,,,,,0,62.0,63.0
+3150.0,3450.0,3213.0,3216.0,pilot_007,3213.0,3216.0,it's very hard for them to think about how,0,0,,,,,,,,,,0,63.0,66.0
+3150.0,3450.0,3216.0,3218.0,pilot_007,3216.0,3218.0,it might feel when they're not depressed anymore,0,0,,,,,,,,,,0,66.0,68.0
+3150.0,3450.0,3218.0,3219.0,pilot_007,3218.0,3219.0,in the future.,0,0,,,,,,,,,,0,68.0,69.0
+3150.0,3450.0,3219.0,3221.0,pilot_007,3219.0,3221.0,So we'll talk about sort of projection and attribution,0,0,,,,,,,,,,0,69.0,71.0
+3150.0,3450.0,3221.0,3222.0,pilot_007,3221.0,3222.0,"bias, which is kind of these biases",0,0,,,,,,,,,,0,71.0,72.0
+3150.0,3450.0,3222.0,3225.0,pilot_007,3222.0,3225.0,and how to think about people states of the world.,1,0,0.0,,,,,,,,,0,72.0,75.0
+3150.0,3450.0,3225.0,3227.0,pilot_007,3225.0,3227.0,"How about limited attention, that people",0,0,,,,,,,,,,0,75.0,77.0
+3150.0,3450.0,3227.0,3229.0,pilot_007,3227.0,3229.0,sort of don't pay attention to certain things,0,0,,,,,,,,,,0,77.0,79.0
+3150.0,3450.0,3229.0,3231.0,pilot_007,3229.0,3231.0,in the world and sort of how that might affect people's,0,0,,,,,,,,,,0,79.0,81.0
+3150.0,3450.0,3231.0,3233.0,pilot_007,3231.0,3233.0,"behavior, how we might sort of exploit that potentially",0,0,,,,,,,,,,0,81.0,83.0
+3150.0,3450.0,3233.0,3235.0,pilot_007,3233.0,3235.0,if we're taxing them or how we might sort of direct,0,0,,,,,,,,,,0,83.0,85.0
+3150.0,3450.0,3235.0,3236.0,pilot_007,3235.0,3236.0,their attention to certain things,0,0,,,,,,,,,,0,85.0,86.0
+3150.0,3450.0,3236.0,3238.0,pilot_007,3236.0,3238.0,and might improve their behavior?,0,0,,,,,,,,,,0,86.0,88.0
+3150.0,3450.0,3238.0,3241.0,pilot_007,3238.0,3241.0,"Similarly, then we talk about beliefs and learning.",0,0,,,,,,,,,,0,88.0,91.0
+3150.0,3450.0,3241.0,3243.0,pilot_007,3241.0,3243.0,This is kind of like what information,0,0,,,,,,,,,,0,91.0,93.0
+3150.0,3450.0,3243.0,3244.0,pilot_007,3243.0,3244.0,do they have available--,0,0,,,,,,,,,,0,93.0,94.0
+3150.0,3450.0,3244.0,3248.0,pilot_007,3244.0,3248.0,"A, how they update their beliefs when they get information.",0,0,,,,,,,,,,0,94.0,98.0
+3150.0,3450.0,3248.0,3250.0,pilot_007,3248.0,3250.0,And are they able to process information well?,1,1,100.0,0.5527576801767092,0.3092793450507277,0.0,1.0,0.0,1.0,0.0,0.0,0,98.0,100.0
+3150.0,3450.0,3250.0,3252.0,pilot_007,3250.0,3252.0,"B, is there demand for information?",0,0,,,,,,,,,,0,100.0,102.0
+3150.0,3450.0,3252.0,3254.0,pilot_007,3252.0,3254.0,Do people get utility from beliefs?,0,0,,,,,,,,,,0,102.0,104.0
+3150.0,3450.0,3254.0,3256.0,pilot_007,3254.0,3256.0,This is what I was talking about like health,0,0,,,,,,,,,,0,104.0,106.0
+3150.0,3450.0,3256.0,3258.0,pilot_007,3256.0,3258.0,behaviors or the health information where people might,0,0,,,,,,,,,,0,106.0,108.0
+3150.0,3450.0,3258.0,3260.0,pilot_007,3258.0,3260.0,have motivated beliefs in the sense,0,0,,,,,,,,,,0,108.0,110.0
+3150.0,3450.0,3260.0,3264.0,pilot_007,3260.0,3264.0,"that they like to believe certain things when,",0,0,,,,,,,,,,0,110.0,114.0
+3150.0,3450.0,3264.0,3266.0,pilot_007,3264.0,3266.0,"in fact, they're not true in part",0,0,,,,,,,,,,0,114.0,116.0
+3150.0,3450.0,3266.0,3268.0,pilot_007,3266.0,3268.0,because it makes them happy or in part because they,1,0,0.0,,,,,,,,,0,116.0,118.0
+3150.0,3450.0,3268.0,3272.0,pilot_007,3268.0,3272.0,want to be right about something or their party or whatever.,0,0,,,,,,,,,,0,118.0,122.0
+3150.0,3450.0,3272.0,3274.0,pilot_007,3272.0,3274.0,"We'll talk a little about augmental accounting,",0,0,,,,,,,,,,0,122.0,124.0
+3150.0,3450.0,3274.0,3277.0,pilot_007,3274.0,3277.0,which is people tend to sort of narrowly bracket their choices.,0,0,,,,,,,,,,0,124.0,127.0
+3150.0,3450.0,3277.0,3280.0,pilot_007,3277.0,3280.0,They might sort of have certain accounts in their behavior,0,0,,,,,,,,,,0,127.0,130.0
+3150.0,3450.0,3280.0,3283.0,pilot_007,3280.0,3283.0,and decide sort of separately as opposed to aggregating,0,0,,,,,,,,,,0,130.0,133.0
+3150.0,3450.0,3283.0,3285.0,pilot_007,3283.0,3285.0,their behavior as a whole.,0,0,,,,,,,,,,0,133.0,135.0
+3150.0,3450.0,3285.0,3287.0,pilot_007,3285.0,3287.0,And that's sort of an issue that's,0,0,,,,,,,,,,0,135.0,137.0
+3150.0,3450.0,3287.0,3290.0,pilot_007,3287.0,3290.0,"less researched, but quite interesting overall.",0,0,,,,,,,,,,0,137.0,140.0
+3150.0,3450.0,3290.0,3292.0,pilot_007,3290.0,3292.0,Then we're going to move towards sort,0,0,,,,,,,,,,0,140.0,142.0
+3150.0,3450.0,3292.0,3294.0,pilot_007,3292.0,3294.0,"of more radical deviations, if you want,",0,0,,,,,,,,,,0,142.0,144.0
+3150.0,3450.0,3294.0,3297.0,pilot_007,3294.0,3297.0,"from the standard model, which is things malleability",0,0,,,,,,,,,,0,144.0,147.0
+3150.0,3450.0,3297.0,3298.0,pilot_007,3297.0,3298.0,"and accessibility of preferences,",0,0,,,,,,,,,,0,147.0,148.0
+3150.0,3450.0,3298.0,3301.0,pilot_007,3298.0,3301.0,which is to say people might not actually know what they want.,0,0,,,,,,,,,,0,148.0,151.0
+3150.0,3450.0,3301.0,3303.0,pilot_007,3301.0,3303.0,They might not even understand what their preferences are,0,0,,,,,,,,,,0,151.0,153.0
+3150.0,3450.0,3303.0,3306.0,pilot_007,3303.0,3306.0,or their preferences are easily manipulable.,0,0,,,,,,,,,,0,153.0,156.0
+3150.0,3450.0,3306.0,3310.0,pilot_007,3306.0,3310.0,"I can sort make you choose A or B or A versus B or B versus A,",0,0,,,,,,,,,,0,156.0,160.0
+3150.0,3450.0,3310.0,3313.0,pilot_007,3310.0,3313.0,depending on what kind of situation I put you in.,0,0,,,,,,,,,,0,160.0,163.0
+3150.0,3450.0,3313.0,3317.0,pilot_007,3313.0,3317.0,And you might not even notice that I'm doing that.,1,0,0.0,,,,,,,,,0,163.0,167.0
+3150.0,3450.0,3317.0,3318.0,pilot_007,3317.0,3318.0,And that makes things a lot trickier.,0,0,,,,,,,,,,0,167.0,168.0
+3150.0,3450.0,3318.0,3320.0,pilot_007,3318.0,3320.0,"Because then, in some sense, it's",1,1,100.0,0.6069889359253609,0.7269360897464174,0.0,0.0,1.0,0.0,0.0,1.0,0,168.0,170.0
+3150.0,3450.0,3320.0,3322.0,pilot_007,3320.0,3322.0,much harder to sort of say should,0,0,,,,,,,,,,0,170.0,172.0
+3150.0,3450.0,3322.0,3324.0,pilot_007,3322.0,3324.0,the government or any sort of other policy maker,0,0,,,,,,,,,,0,172.0,174.0
+3150.0,3450.0,3324.0,3325.0,pilot_007,3324.0,3325.0,choose A or B if we don't even know,0,0,,,,,,,,,,0,174.0,175.0
+3150.0,3450.0,3325.0,3328.0,pilot_007,3325.0,3328.0,"what people's preferences are, when people don't even know",0,0,,,,,,,,,,0,175.0,178.0
+3150.0,3450.0,3328.0,3329.0,pilot_007,3328.0,3329.0,what their own preferences are?,0,0,,,,,,,,,,0,178.0,179.0
+3150.0,3450.0,3329.0,3331.0,pilot_007,3329.0,3331.0,We're going to talk about happiness and mental health.,0,0,,,,,,,,,,0,179.0,181.0
+3150.0,3450.0,3331.0,3333.0,pilot_007,3331.0,3333.0,"Just kind of broadly speaking, what makes people happy?",0,0,,,,,,,,,,0,181.0,183.0
+3150.0,3450.0,3333.0,3335.0,pilot_007,3333.0,3335.0,"And can we think about that, in particular, sort",0,0,,,,,,,,,,0,183.0,185.0
+3150.0,3450.0,3335.0,3337.0,pilot_007,3335.0,3337.0,of financial choices and others?,0,0,,,,,,,,,,0,185.0,187.0
+3150.0,3450.0,3337.0,3339.0,pilot_007,3337.0,3339.0,I'll tell you a little bit about some,0,0,,,,,,,,,,0,187.0,189.0
+3150.0,3450.0,3339.0,3340.0,pilot_007,3339.0,3340.0,of the work on mental health that I,0,0,,,,,,,,,,0,189.0,190.0
+3150.0,3450.0,3340.0,3343.0,pilot_007,3340.0,3343.0,"have been doing, thinking about kind of how mental health might",0,0,,,,,,,,,,0,190.0,193.0
+3150.0,3450.0,3343.0,3346.0,pilot_007,3343.0,3346.0,affect economic behaviors and choices,1,0,0.0,,,,,,,,,0,193.0,196.0
+3150.0,3450.0,3346.0,3348.0,pilot_007,3346.0,3348.0,"and, in part, how people's demand for mental health",0,0,,,,,,,,,,0,196.0,198.0
+3150.0,3450.0,3348.0,3352.0,pilot_007,3348.0,3352.0,interventions might be shaped by influences of others.,0,0,,,,,,,,,,0,198.0,202.0
+3150.0,3450.0,3352.0,3356.0,pilot_007,3352.0,3356.0,"We're going to talk about gender and racial discrimination,",0,0,,,,,,,,,,0,202.0,206.0
+3150.0,3450.0,3356.0,3359.0,pilot_007,3356.0,3359.0,which sometimes there's sort of classical and neoclassical,0,0,,,,,,,,,,0,206.0,209.0
+3150.0,3450.0,3359.0,3360.0,pilot_007,3359.0,3360.0,models of discrimination.,0,0,,,,,,,,,,0,209.0,210.0
+3150.0,3450.0,3360.0,3362.0,pilot_007,3360.0,3362.0,"But we, in particular, think about sort",0,0,,,,,,,,,,0,210.0,212.0
+3150.0,3450.0,3362.0,3364.0,pilot_007,3362.0,3364.0,of issues of discrimination that are sort of not,0,0,,,,,,,,,,0,212.0,214.0
+3150.0,3450.0,3364.0,3368.0,pilot_007,3364.0,3368.0,"rational in the sense of think about unfair, in some sense,",0,0,,,,,,,,,,0,214.0,218.0
+3150.0,3450.0,3368.0,3370.0,pilot_007,3368.0,3370.0,discrimination.,0,0,,,,,,,,,,0,218.0,220.0
+3150.0,3450.0,3370.0,3371.0,pilot_007,3370.0,3371.0,"Finally, we're going to talk about sort",0,0,,,,,,,,,,0,220.0,221.0
+3150.0,3450.0,3371.0,3374.0,pilot_007,3371.0,3374.0,of policy and paternalism.,0,0,,,,,,,,,,0,221.0,224.0
+3150.0,3450.0,3374.0,3376.0,pilot_007,3374.0,3376.0,One broad issue is about-- and this goes back,0,0,,,,,,,,,,0,224.0,226.0
+3150.0,3450.0,3376.0,3379.0,pilot_007,3376.0,3379.0,"to malleability and inaccessibility of preferences,",1,1,100.0,0.5873332753502308,0.6048936590706762,0.0,0.0,1.0,0.0,0.0,1.0,0,226.0,229.0
+3150.0,3450.0,3379.0,3382.0,pilot_007,3379.0,3382.0,which is essentially ways in which choices,0,0,,,,,,,,,,0,229.0,232.0
+3150.0,3450.0,3382.0,3386.0,pilot_007,3382.0,3386.0,"can be affected through frames, defaults, and nudges.",0,0,,,,,,,,,,0,232.0,236.0
+3150.0,3450.0,3386.0,3388.0,pilot_007,3386.0,3388.0,"And sometimes I say, I can manipulate your choice",0,0,,,,,,,,,,0,236.0,238.0
+3150.0,3450.0,3388.0,3390.0,pilot_007,3388.0,3390.0,architecture in certain ways that,0,0,,,,,,,,,,0,238.0,240.0
+3150.0,3450.0,3390.0,3392.0,pilot_007,3390.0,3392.0,make you choose certain things.,0,0,,,,,,,,,,0,240.0,242.0
+3150.0,3450.0,3392.0,3395.0,pilot_007,3392.0,3395.0,"You know, I might sort of send you letters to do your taxes.",0,0,,,,,,,,,,0,242.0,245.0
+3150.0,3450.0,3395.0,3399.0,pilot_007,3395.0,3399.0,I can sort of frame or set certain defaults,0,0,,,,,,,,,,0,245.0,249.0
+3150.0,3450.0,3399.0,3403.0,pilot_007,3399.0,3403.0,for organ donations or for savings choices and the like.,0,0,,,,,,,,,,0,249.0,253.0
+3150.0,3450.0,3403.0,3407.0,pilot_007,3403.0,3407.0,And that might have profound effects on people's behavior.,0,0,,,,,,,,,,0,253.0,257.0
+3150.0,3450.0,3407.0,3409.0,pilot_007,3407.0,3409.0,Once we go through that in a sense of showing,0,0,,,,,,,,,,0,257.0,259.0
+3150.0,3450.0,3409.0,3412.0,pilot_007,3409.0,3412.0,"you some evidence that it's possible to do that, we're",0,0,,,,,,,,,,0,259.0,262.0
+3150.0,3450.0,3412.0,3414.0,pilot_007,3412.0,3414.0,going to talk a little bit about policy and paternalism,0,0,,,,,,,,,,0,262.0,264.0
+3150.0,3450.0,3414.0,3417.0,pilot_007,3414.0,3417.0,"in a sense of say, OK, now, if I know I can change",0,0,,,,,,,,,,0,264.0,267.0
+3150.0,3450.0,3417.0,3420.0,pilot_007,3417.0,3420.0,"your behavior in certain ways, what kinds of policies",0,0,,,,,,,,,,0,267.0,270.0
+3150.0,3450.0,3420.0,3421.0,pilot_007,3420.0,3421.0,should we do?,0,0,,,,,,,,,,0,270.0,271.0
+3150.0,3450.0,3421.0,3422.0,pilot_007,3421.0,3422.0,"And should we, in fact, do that?",0,0,,,,,,,,,,0,271.0,272.0
+3150.0,3450.0,3422.0,3424.0,pilot_007,3422.0,3424.0,Or should we tax people?,0,0,,,,,,,,,,0,272.0,274.0
+3150.0,3450.0,3424.0,3427.0,pilot_007,3424.0,3427.0,Should we set certain frames and defaults?,1,1,100.0,0.5474125091121366,0.650280538623111,0.0,1.0,0.0,0.0,0.0,1.0,0,274.0,277.0
+3150.0,3450.0,3427.0,3429.0,pilot_007,3427.0,3429.0,"And you know, are we potentially making",0,0,,,,,,,,,,0,277.0,279.0
+3150.0,3450.0,3429.0,3431.0,pilot_007,3429.0,3431.0,some people worse off while making some people better,0,0,,,,,,,,,,0,279.0,281.0
+3150.0,3450.0,3431.0,3434.0,pilot_007,3431.0,3434.0,off by doing these kinds of policies?,1,1,100.0,0.5273455502086011,0.5510985181061785,0.0,1.0,0.0,0.0,1.0,0.0,0,281.0,284.0
+3150.0,3450.0,3434.0,3437.0,pilot_007,3434.0,3437.0,There's often also some ethical issues associated with that.,1,0,0.0,,,,,,,,,0,284.0,287.0
+3150.0,3450.0,3437.0,3439.0,pilot_007,3437.0,3439.0,"And then, finally, I'm going to talk about poverty.",0,0,,,,,,,,,,0,287.0,289.0
+3150.0,3450.0,3439.0,3443.0,pilot_007,3439.0,3443.0,This is sort of mostly the research that I do,0,0,,,,,,,,,,0,289.0,293.0
+3150.0,3450.0,3443.0,3445.0,pilot_007,3443.0,3445.0,and thinking about poverty issues,0,0,,,,,,,,,,0,293.0,295.0
+3150.0,3450.0,3445.0,3447.0,pilot_007,3445.0,3447.0,through the lens of psychology.,0,0,,,,,,,,,,0,295.0,297.0
+3150.0,3450.0,3447.0,3450.0,pilot_007,3447.0,3450.0,"Again, I'll tell you a little bit about the work I do myself.",0,0,,,,,,,,,,0,297.0,300.0
