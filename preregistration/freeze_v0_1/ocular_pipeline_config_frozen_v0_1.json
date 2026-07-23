@@ -1,0 +1,95 @@
+{
+  "config_version": "v0.1-frozen",
+  "status": "frozen after two-eye technical-pilot validation",
+  "technical_pilot": "Subject_1_Take04",
+  "frame_processing": {
+    "full_frame": true,
+    "sample_fps": null,
+    "parent_ear_threshold": 0.2,
+    "min_parent_blink_frames": 2,
+    "min_ear_for_gaze": 0.15,
+    "min_eye_width_px": 2.0,
+    "min_eye_aperture_px": 1.0,
+    "gaze_x_bounds": [
+      0.0,
+      1.0
+    ],
+    "gaze_y_bounds": [
+      0.0,
+      1.0
+    ],
+    "primary_required_valid_eyes": 2,
+    "primary_eye_combination": "arithmetic mean of left and right normalized coordinates when both eyes are valid"
+  },
+  "blink_refinement": {
+    "long_parent_min_duration_sec": 0.4,
+    "context_before_sec": 0.6,
+    "context_after_sec": 0.6,
+    "search_pad_sec": 0.12,
+    "close_ratio": 0.78,
+    "reopen_ratio": 0.88,
+    "min_blink_duration_sec": 0.06,
+    "max_single_blink_duration_sec": 0.5,
+    "cluster_gap_sec": 0.25,
+    "min_valid_frames_for_refinement": 5,
+    "min_baseline_ear": 0.08,
+    "max_frame_gap_multiplier": 1.75,
+    "dedup_tolerance_sec": 0.04,
+    "dedup_overlap_fraction": 0.8,
+    "primary_event_types": [
+      "single_blink",
+      "blink_cluster_member"
+    ],
+    "uncertain_event_types": [
+      "single_blink_candidate",
+      "blink_containing_episode"
+    ]
+  },
+  "segment_alignment": {
+    "interval_convention": "[start,end)",
+    "blink_assignment": "event start time",
+    "boundary_window_sec_diagnostic": 0.5,
+    "primary_interval": "full target segment",
+    "speech_only": "sensitivity/exploratory"
+  },
+  "primary_segment_features": {
+    "gaze_x": "median valid two-eye combined gaze_x within segment",
+    "gaze_y": "median valid two-eye combined gaze_y within segment",
+    "gaze_centering": "subtract recording median across valid frame-level combined gaze values",
+    "blink_outcome": "primary refined blink count",
+    "blink_exposure": "blink_observation_duration_sec_all",
+    "speech_rate": "n_words / speech_duration_sec * 60"
+  },
+  "segment_qc": {
+    "min_segment_duration_sec": 1.0,
+    "min_gaze_valid_duration_sec": 1.0,
+    "min_valid_gaze_pct": 70.0,
+    "min_blink_observation_duration_sec": 1.0,
+    "uncertain_event_count_exclusion": null
+  },
+  "head_pose": {
+    "primary_exclusion": null,
+    "use": "reporting and sensitivity analysis"
+  },
+  "freeze_date": "2026-07-23",
+  "technical_pilot_results": {
+    "recording": "Subject_1_Take04",
+    "frames": 9771,
+    "two_eye_valid_frames": 7977,
+    "two_eye_valid_frame_pct": 81.64,
+    "segments": 58,
+    "gaze_segments_retained": 55,
+    "gaze_segments_retained_pct": 94.828,
+    "blink_segments_retained": 57,
+    "blink_segments_retained_pct": 98.276,
+    "joint_segments_retained": 55,
+    "joint_segments_retained_pct": 94.828,
+    "primary_blinks_assigned_to_segments": 296
+  },
+  "sensitivity_analyses": {
+    "one_valid_eye_gaze": "repeat gaze aggregation allowing either one or two valid eyes",
+    "speech_only_interval": "repeat outcome aggregation for speech-only portions of target segments",
+    "head_pose": "report and optionally adjust for or restrict by yaw, pitch, and roll",
+    "uncertain_blink_events": "descriptive/sensitivity analyses including uncertain event types separately"
+  }
+}

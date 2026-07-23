@@ -29,7 +29,6 @@ csv/*.xlsx
 outputs/
 plots/
 figures/
-tools/
 archive/
 
 # Keep sample/demo data if needed
@@ -55,3 +54,16 @@ archive/
 
 #doc
 doc/
+
+# EyeWink local/generated freeze artifacts
+
+data/
+archive/
+project_inventory/
+cleanup_reports/
+source_inventory/
+preregistration/package_final/
+preregistration/*.zip
+preregistration/*.zip.sha256.txt
+freeze_audit_current.txt
+content_freeze_audit_current.txt
