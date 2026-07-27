@@ -56,15 +56,15 @@ $GeneratedUtc = [DateTime]::UtcNow.ToString('o')
 $MarkdownLines = @(
     '# Confirmatory implementation freeze hashes v0.1',
     '',
-    "- generated UTC: `$GeneratedUtc`",
-    "- Git commit before generated-file commit: `$GitCommit`",
+    ('- generated UTC: `{0}`' -f $GeneratedUtc),
+    ('- Git commit before generated-file commit: `{0}`' -f $GitCommit),
     '',
     '| Path | Bytes | SHA-256 |',
     '|---|---:|---|'
 )
 
 foreach ($Row in $Rows) {
-    $MarkdownLines += "| ``$($Row.path)`` | $($Row.bytes) | ``$($Row.sha256)`` |"
+    $MarkdownLines += ('| `{0}` | {1} | `{2}` |' -f $Row.path, $Row.bytes, $Row.sha256)
 }
 
 $MarkdownText = ($MarkdownLines -join "`n") + "`n"
