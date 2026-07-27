@@ -166,6 +166,10 @@ The classifier will be applied to transcript-only inputs. Every segment with `ne
 
 Manual review will be performed without access to ocular outcomes or content–ocular association results. Automated predictions, scores, confidence values, matched-rule identifiers, review flags, and review reasons will be retained. Manual final labels will be stored separately. If ambiguity remains after the permitted contextual check, the final label will be `mixed_unclear`. Unflagged rows will retain their automated labels. The frozen rule set and category system will not be modified during confirmatory coding.
 
+The blinded review template will contain the target transcript segment, immediately adjacent transcript text for permitted ambiguity resolution, automated classifier outputs and diagnostics, and manual-review audit fields only. It will not contain gaze, blink, ocular-quality, or content–ocular association variables. Review completion, reviewer identifier, review timestamp, and whether adjacent context was consulted will be retained as audit fields. Confirmatory predictors will be read exclusively from `temporal_orientation_final` and `modality_final`; automated prediction fields will remain preserved but will not be used as confirmatory predictors after review finalization.
+
+Automated classifier fields displayed in the review template are read-only for workflow purposes: finalization will fail if predictions, confidence values, review flags, coding notes, or automated context-use fields differ from the authoritative classifier output.
+
 The detailed frozen procedure is recorded in `content_coding_freeze_v0_1.md`.
 
 ---
@@ -454,7 +458,7 @@ The final two-eye check retained:
 - 57/58 segments for primary blink analyses (`98.3%`);
 - 55/58 segments for joint exploratory analyses (`94.8%`).
 
-These results were used only to verify technical retention and did not involve discourse-content labels or content–ocular associations.
+The excluded technical pilot was also used to develop and test the transcript-content coding workflow and to run diagnostic content–ocular comparisons. These pilot-only comparisons included descriptive group summaries, diagnostic statistical tests, and effect-size calculations. They were used solely for pipeline development and technical decision-making; the pilot recording is excluded from the confirmatory sample. No content labels, ocular outcomes, or content–ocular associations from any confirmatory-sample recording were inspected before registration.
 
 The intended sample and timeline rule are now frozen.
 
