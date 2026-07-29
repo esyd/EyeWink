@@ -1,11 +1,11 @@
-#!/usr/bin/env python
+﻿#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
 """
 Recombine v0.5 per-eye frame metrics for the primary two-eye gaze rule, v0.1.
 
 No video or MediaPipe rerun is required. The script reads the separate per-eye
-coordinates and validity flags already stored by analyze_gaze_blinks_cli_v0_5.py.
+coordinates and validity flags already stored by src/ocular/analyze_gaze_blinks_cli_v0_5.py.
 
 Primary rule:
 - both eyes must be valid;

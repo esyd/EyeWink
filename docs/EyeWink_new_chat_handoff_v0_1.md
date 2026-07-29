@@ -1,4 +1,4 @@
-# EyeWink — контекст для переходу в новий чат
+﻿# EyeWink — контекст для переходу в новий чат
 
 **Версія:** v0.1
 **Дата:** 2026-07-23
@@ -195,10 +195,10 @@ Poisson
 ### Активні основні скрипти
 
 ```text
-analyze_gaze_blinks_cli_v0_5.py
-refine_blink_events_v0_6.py
-align_segments_with_frame_metrics_v0_4.py
-prepare_segment_level_features_v0_2.py
+src/ocular/analyze_gaze_blinks_cli_v0_5.py
+src/ocular/refine_blink_events_v0_6.py
+src/ocular/align_segments_with_frame_metrics_v0_4.py
+src/ocular/prepare_segment_level_features_v0_2.py
 pilot_technical_diagnostics_v0_1.py
 recombine_primary_two_eye_gaze_v0_1.py
 ```
