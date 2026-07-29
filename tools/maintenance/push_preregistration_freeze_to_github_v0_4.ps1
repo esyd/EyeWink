@@ -87,6 +87,12 @@ try {
         "src\ocular\refine_blink_events_v0_6.py",
         "src\ocular\align_segments_with_frame_metrics_v0_4.py",
         "src\ocular\prepare_segment_level_features_v0_2.py",
+        "src\analysis\prepare_confirmatory_input_v0_1.py",
+        "src\analysis\validate_confirmatory_input_v0_1.py",
+        "src\analysis\run_confirmatory_analysis_v0_1.py",
+        "src\analysis\run_confirmatory_analysis_v0_2.py",
+        "src\analysis\run_confirmatory_analysis_v0_3.py",
+
         "pilot_technical_diagnostics_v0_1.py",
         "recombine_primary_two_eye_gaze_v0_1.py",
 
@@ -98,7 +104,12 @@ try {
 
         "preregistration\freeze_v0_1\ocular_pipeline_config_frozen_v0_1.json",
         "preregistration\freeze_v0_1\technical_freeze_decision_v0_2.md",
-        "preregistration\freeze_v0_1\content_coding_freeze_v0_1.md",
+        "preregistration\freeze_v0_1\content_coding_freeze_v0_2.md",
+        "preregistration\freeze_v0_1\confirmatory_analysis_implementation_freeze_v0_2.md",
+        "preregistration\freeze_v0_1\confirmatory_implementation_freeze_hashes_v0_2.md",
+        "preregistration\freeze_v0_1\confirmatory_implementation_freeze_manifest_v0_2.csv",
+        "preregistration\freeze_v0_1\confirmatory_input_contract_v0_2.md",
+        "preregistration\freeze_v0_1\osf_amendment_confirmatory_implementation_v0_2.md",
         "preregistration\freeze_v0_1\osf_secondary_data_preregistration_v0_4.md",
         "preregistration\freeze_v0_1\confirmatory_sample_manifest_v0_1.csv",
         "preregistration\freeze_v0_1\sample_exclusions_v0_1.csv",
@@ -122,6 +133,11 @@ try {
     )
 
     $IntentionalTrackedDeletions = @(
+        "src\prepare_confirmatory_input_v0_1.py",
+        "src\run_confirmatory_analysis_v0_1.py",
+        "src\run_confirmatory_analysis_v0_2.py",
+        "src\run_confirmatory_analysis_v0_3.py",
+        "src\validate_confirmatory_input_v0_1.py",
         "src\align_segments_with_frame_metrics_v0_3.py",
         "src\align_segments_with_frame_metrics_v0_4.py",
         "src\analyze_gaze_blinks_cli_v0_4.py",

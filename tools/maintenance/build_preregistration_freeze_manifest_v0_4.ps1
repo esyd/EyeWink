@@ -34,6 +34,16 @@ $FrozenFiles = [ordered]@{
         "blink refinement"
     "src\ocular\align_segments_with_frame_metrics_v0_4.py" =
         "segment alignment and exposure calculation"
+    "src\analysis\prepare_confirmatory_input_v0_1.py" =
+        "confirmatory input preparation"
+    "src\analysis\validate_confirmatory_input_v0_1.py" =
+        "confirmatory input validation"
+    "src\analysis\run_confirmatory_analysis_v0_1.py" =
+        "retained confirmatory analysis dependency v0.1"
+    "src\analysis\run_confirmatory_analysis_v0_2.py" =
+        "retained confirmatory analysis dependency v0.2"
+    "src\analysis\run_confirmatory_analysis_v0_3.py" =
+        "frozen confirmatory analysis entry point"
     "src\ocular\prepare_segment_level_features_v0_2.py" =
         "outcome-specific features and QC"
     "pilot_technical_diagnostics_v0_1.py" =
@@ -59,7 +69,7 @@ $FrozenFiles = [ordered]@{
         "frozen ocular configuration"
     "preregistration\freeze_v0_1\technical_freeze_decision_v0_2.md" =
         "ocular technical decision record"
-    "preregistration\freeze_v0_1\content_coding_freeze_v0_1.md" =
+    "preregistration\freeze_v0_1\content_coding_freeze_v0_2.md" =
         "content-coding decision record"
     "preregistration\freeze_v0_1\osf_secondary_data_preregistration_v0_4.md" =
         "OSF preregistration submission version"
@@ -72,6 +82,16 @@ $FrozenFiles = [ordered]@{
     "preregistration\freeze_v0_1\README_preregistration_freeze_scripts_v0_1.md" =
         "operator instructions"
 
+    "preregistration\freeze_v0_1\confirmatory_analysis_implementation_freeze_v0_2.md" =
+        "updated confirmatory analysis freeze record"
+    "preregistration\freeze_v0_1\confirmatory_implementation_freeze_hashes_v0_2.md" =
+        "updated confirmatory implementation hashes"
+    "preregistration\freeze_v0_1\confirmatory_implementation_freeze_manifest_v0_2.csv" =
+        "updated confirmatory implementation manifest"
+    "preregistration\freeze_v0_1\confirmatory_input_contract_v0_2.md" =
+        "updated confirmatory input contract"
+    "preregistration\freeze_v0_1\osf_amendment_confirmatory_implementation_v0_2.md" =
+        "updated OSF confirmatory implementation amendment"
     "tools\sample_manifest\create_confirmatory_manifest_v0_1.py" =
         "sample-manifest generator"
     "tools\maintenance\archive_obsolete_files_v0_3.ps1" =
