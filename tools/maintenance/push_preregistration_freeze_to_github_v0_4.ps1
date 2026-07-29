@@ -104,7 +104,7 @@ try {
 
         "preregistration\freeze_v0_1\ocular_pipeline_config_frozen_v0_1.json",
         "preregistration\freeze_v0_1\technical_freeze_decision_v0_2.md",
-        "preregistration\freeze_v0_1\content_coding_freeze_v0_2.md",
+        "preregistration\freeze_v0_1\content_coding_freeze_v0_3.md",
         "preregistration\freeze_v0_1\confirmatory_analysis_implementation_freeze_v0_2.md",
         "preregistration\freeze_v0_1\confirmatory_implementation_freeze_hashes_v0_2.md",
         "preregistration\freeze_v0_1\confirmatory_implementation_freeze_manifest_v0_2.csv",

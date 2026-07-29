@@ -69,7 +69,7 @@ $FrozenFiles = [ordered]@{
         "frozen ocular configuration"
     "preregistration\freeze_v0_1\technical_freeze_decision_v0_2.md" =
         "ocular technical decision record"
-    "preregistration\freeze_v0_1\content_coding_freeze_v0_2.md" =
+    "preregistration\freeze_v0_1\content_coding_freeze_v0_3.md" =
         "content-coding decision record"
     "preregistration\freeze_v0_1\osf_secondary_data_preregistration_v0_4.md" =
         "OSF preregistration submission version"
