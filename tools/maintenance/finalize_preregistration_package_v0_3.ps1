@@ -48,7 +48,7 @@ $freezeRoot = Join-Path $ProjectRoot "preregistration\freeze_v0_1"
 $sampleManifestPath = Join-Path $freezeRoot `
     "confirmatory_sample_manifest_v0_1.csv"
 $freezeManifestPath = Join-Path $freezeRoot `
-    "preregistration_freeze_manifest_v0_3.csv"
+    "preregistration_freeze_manifest_v0_4.csv"
 
 foreach ($requiredPath in @($sampleManifestPath, $freezeManifestPath)) {
     if (-not (Test-Path -LiteralPath $requiredPath -PathType Leaf)) {
@@ -231,7 +231,7 @@ foreach ($row in $freezeRows) {
 
 $manifestRelativePath = (
     "preregistration\freeze_v0_1\" +
-    "preregistration_freeze_manifest_v0_3.csv"
+    "preregistration_freeze_manifest_v0_4.csv"
 )
 $manifestDestination = Join-Path $frozenCopyRoot $manifestRelativePath
 New-Item `
