@@ -51,16 +51,18 @@ $FrozenFiles = [ordered]@{
     "recombine_primary_two_eye_gaze_v0_1.py" =
         "two-eye gaze validation"
 
-    "convert_unscripted_events_to_segments_v0_6.py" =
+    "src\transcript\convert_unscripted_events_to_segments_v0_6.py" =
         "German transcript segmentation"
-    "merge_segment_features_with_content_codes_v0_2.py" =
+    "src\transcript\merge_segment_features_with_content_codes_v0_2.py" =
         "safe content/feature merge"
     "config\coding_rules_de_v0_3.yaml" =
         "frozen German content-coding rules"
-    "src\transcript_classifier_v0_3.py" =
+    "src\transcript\transcript_classifier_v0_3.py" =
         "frozen transcript classifier"
-    "src\stats_linguistic_features_v0_3.py" =
+    "src\transcript\stats_linguistic_features_v0_3.py" =
         "linguistic summary utility"
+    "src\transcript\finalize_content_codes_v0_1.py" =
+        "blinded content-code review and finalization"
 
     "face_landmarker.task" =
         "MediaPipe face-landmarker model"
@@ -69,9 +71,9 @@ $FrozenFiles = [ordered]@{
         "frozen ocular configuration"
     "preregistration\freeze_v0_1\technical_freeze_decision_v0_2.md" =
         "ocular technical decision record"
-    "preregistration\freeze_v0_1\content_coding_freeze_v0_3.md" =
+    "preregistration\freeze_v0_1\content_coding_freeze_v0_4.md" =
         "content-coding decision record"
-    "preregistration\freeze_v0_1\osf_secondary_data_preregistration_v0_4.md" =
+    "preregistration\freeze_v0_1\osf_secondary_data_preregistration_v0_5.md" =
         "OSF preregistration submission version"
     "preregistration\freeze_v0_1\confirmatory_sample_manifest_v0_1.csv" =
         "frozen intended confirmatory sample"
@@ -88,7 +90,7 @@ $FrozenFiles = [ordered]@{
         "updated confirmatory implementation hashes"
     "preregistration\freeze_v0_1\confirmatory_implementation_freeze_manifest_v0_2.csv" =
         "updated confirmatory implementation manifest"
-    "preregistration\freeze_v0_1\confirmatory_input_contract_v0_2.md" =
+    "preregistration\freeze_v0_1\confirmatory_input_contract_v0_3.md" =
         "updated confirmatory input contract"
     "preregistration\freeze_v0_1\osf_amendment_confirmatory_implementation_v0_2.md" =
         "updated OSF confirmatory implementation amendment"

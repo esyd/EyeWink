@@ -1,4 +1,4 @@
-# v0.5 External Validation Notes
+﻿# v0.5 External Validation Notes
 
 ## Purpose
 
@@ -91,7 +91,7 @@ These fragments are not adequate standalone units for content coding.
 To address transcript fragmentation, a preprocessing step was introduced:
 
 ```text
-src\merge_transcript_segments_v0_2.py
+src\transcript\merge_transcript_segments_v0_2.py
 ```
 
 Recommended input/output for pilot_004:
@@ -326,9 +326,9 @@ Current stable files:
 ```text
 src\analyze_gaze_blinks_cli_v0_3.py
 src\select_best_5min_window_v0_1.py
-src\merge_transcript_segments_v0_2.py
-src\transcript_classifier_v0_3.py
-src\stats_linguistic_features_v0_3.py
+src\transcript\merge_transcript_segments_v0_2.py
+src\transcript\transcript_classifier_v0_3.py
+src\transcript\stats_linguistic_features_v0_3.py
 src\batch_process_pilot_videos_v0_2.py
 config\coding_rules_v0_4.yaml
 ```

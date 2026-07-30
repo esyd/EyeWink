@@ -419,8 +419,8 @@ config\coding_rules_v0_2.yaml
 config\coding_rules_v0_3.yaml
 config\coding_rules_v0_4.yaml
 
-src\transcript_classifier_v0_3.py
-src\stats_linguistic_features_v0_3.py
+src\transcript\transcript_classifier_v0_3.py
+src\transcript\stats_linguistic_features_v0_3.py
 ```
 
 Категорії temporal orientation:

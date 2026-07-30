@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+﻿#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
 """
@@ -11,7 +11,7 @@ This wrapper:
 - selects matched baseline recordings;
 - excludes explicitly listed technical-pilot recordings;
 - locates each local *_events.tsv file;
-- calls convert_unscripted_events_to_segments_v0_6.py;
+- calls src/transcript/convert_unscripted_events_to_segments_v0_6.py;
 - summarizes only structural segmentation information.
 
 It does NOT run:
@@ -89,7 +89,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--converter",
         required=True,
-        help="Path to convert_unscripted_events_to_segments_v0_6.py.",
+        help="Path to src/transcript/convert_unscripted_events_to_segments_v0_6.py.",
     )
     parser.add_argument(
         "--output-dir",

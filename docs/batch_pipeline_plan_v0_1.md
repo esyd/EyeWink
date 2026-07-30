@@ -1,4 +1,4 @@
-# Batch Pipeline Plan v0.1
+﻿# Batch Pipeline Plan v0.1
 
 Project: *Oculomotor and facial patterns in video monologues: associations with content characteristics and speech rate*
 
@@ -229,7 +229,7 @@ For each video:
 Example for `pilot_001`:
 
 ```powershell
-python src\transcript_classifier_v0_3.py `
+python src\transcript\transcript_classifier_v0_3.py `
   --input data\pilot_videos\pilot_001\transcript_aligned_metrics.csv `
   --rules config\coding_rules_v0_2.yaml `
   --output data\pilot_videos\pilot_001\outputs\transcript_aligned_metrics_with_linguistic_features_v0_3.csv `
@@ -242,7 +242,7 @@ python src\transcript_classifier_v0_3.py `
 Then:
 
 ```powershell
-python src\stats_linguistic_features_v0_3.py `
+python src\transcript\stats_linguistic_features_v0_3.py `
   --input data\pilot_videos\pilot_001\outputs\transcript_aligned_metrics_with_linguistic_features_v0_3.csv `
   --out-dir data\pilot_videos\pilot_001\outputs `
   --suffix pilot_001_v0_3

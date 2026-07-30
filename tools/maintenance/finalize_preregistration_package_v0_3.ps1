@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
 Creates and verifies the final EyeWink OSF preregistration package.
 
@@ -272,8 +272,8 @@ $metadata = [PSCustomObject]@{
     confirmatory_ocular_outcomes_processed = $false
     confirmatory_association_tests_performed = $false
     content_coding_rules = "config\coding_rules_de_v0_3.yaml"
-    transcript_classifier = "src\transcript_classifier_v0_3.py"
-    segmentation_script = "convert_unscripted_events_to_segments_v0_6.py"
+    transcript_classifier = "src\transcript\transcript_classifier_v0_3.py"
+    segmentation_script = "src\transcript\convert_unscripted_events_to_segments_v0_6.py"
 }
 
 $metadata |
