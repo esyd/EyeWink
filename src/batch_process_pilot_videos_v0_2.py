@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+﻿#!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
 r"""
@@ -174,8 +174,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--rules", required=True, help="Coding rules YAML.")
     parser.add_argument("--out-dir", required=True, help="Output directory for combined batch CSVs.")
     parser.add_argument("--suffix", required=True, help="Suffix used for per-pilot and combined outputs.")
-    parser.add_argument("--classifier-script", default="src/transcript_classifier_v0_3.py", help="Classifier script path.")
-    parser.add_argument("--stats-script", default="src/stats_linguistic_features_v0_3.py", help="Stats script path.")
+    parser.add_argument("--classifier-script", default="src/transcript/transcript_classifier_v0_3.py", help="Classifier script path.")
+    parser.add_argument("--stats-script", default="src/transcript/stats_linguistic_features_v0_3.py", help="Stats script path.")
     parser.add_argument("--include", nargs="*", default=None, help="Optional pilot IDs to include, e.g. pilot_000 pilot_004.")
     parser.add_argument("--skip-stats", action="store_true", help="Run classifier only, skip stats script.")
     parser.add_argument("--no-add-gaze-majority", action="store_true", help="Do not pass --add-gaze-majority to classifier.")

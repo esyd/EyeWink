@@ -1,4 +1,4 @@
-# Coding Rules Refinement Log
+﻿# Coding Rules Refinement Log
 
 Project: *Oculomotor and facial patterns in video monologues: associations with content characteristics and speech rate*
 
