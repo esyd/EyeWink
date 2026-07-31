@@ -35,6 +35,6 @@
 "tools\maintenance\build_project_file_tree_v0_2.ps1","9983","E757532F7440A0885604D4A1ED1BC0FC9E78A712F8DF3FBAF44CB3AFEA405B67","project inventory utility"
 "tools\maintenance\remove_redundant_project_files_v0_1.ps1","18848","61E38CF3CE53E4B30300B31CB1B35AEB4FCB96DAC1AC8B8759C7376835528770","safe cleanup utility"
 "tools\maintenance\build_preregistration_freeze_manifest_v0_4.ps1","6317","2298259F598B5DB551BCFC51E59688D338804CABBD544918D0B04D9BE4E7A3F0","freeze-manifest generator"
-"tools\maintenance\finalize_preregistration_package_v0_3.ps1","9580","F637952D312F0298DEBA515D2B8AD17D274BB291F629E5091617C22F23D784A9","final package generator"
+"tools\maintenance\finalize_preregistration_package_v0_3.ps1","9840","26853CE9AE07C67E0BBE1E9734D577CF244EAF7E882606D065EF23FAA446C3FA","final package generator"
 "tools\maintenance\push_preregistration_freeze_to_github_v0_4.ps1","9449","86D72D23E52AFA59F5CFDC069C30550C0389C5112709AED7B54C96ABAD8E4839","GitHub allowlist publisher"
 ".gitignore","733","02DE0B12E0A44161649D4A771DA3DF7940DB87F911019F53FB9E4C6B9CF14651","repository safety exclusions"
