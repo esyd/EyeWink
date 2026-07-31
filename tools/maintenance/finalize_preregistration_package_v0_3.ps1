@@ -181,10 +181,20 @@ if ($insideGit) {
         $environmentLines.Add("Git commit: $gitCommit")
         $environmentLines.Add("Git branch: $gitBranch")
 
-        $gitStatus |
-            Set-Content `
-                -LiteralPath (Join-Path $outputRoot "git_status.txt") `
-                -Encoding UTF8
+        $gitStatusPath = Join-Path $outputRoot "git_status.txt"
+
+        if ($gitStatus.Count -eq 0) {
+            "" |
+                Set-Content `
+                    -LiteralPath $gitStatusPath `
+                    -Encoding UTF8
+        }
+        else {
+            $gitStatus |
+                Set-Content `
+                    -LiteralPath $gitStatusPath `
+                    -Encoding UTF8
+        }
     }
     finally {
         Pop-Location
