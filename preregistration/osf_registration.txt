@@ -1,0 +1,26 @@
+
+
+Zenodo Study 1 — Confirmatory Preregistration
+Pending embargo approval
+Registration template:
+OSF Preregistration
+Registry:
+OSF Registries
+Registered:
+Aug 1, 2026, 9:52:56 AM
+Last Updated:
+Aug 1, 2026, 9:23:28 AM
+Contributors:
+Yurii Sydoryk
+Description:
+Confirmatory preregistration for Zenodo Study 1 of the EyeWink project. This component contains the frozen preregistration text, confirmatory sample manifest, technical, content-coding, and confirmatory-analysis implementation freeze documents, reproducibility metadata, and the final archived preregistration package. The prior registration under the parent project was discontinued before confirmatory coding, confirmatory outcome inspection, and confirmatory analysis. The present preregistration supersedes that discontinued registration for Zenodo Study 1.
+
+Embargo: 01.08.2028
+
+SHA-256 ZIP-пакета: D5DCCC5BCCE00688232114B5F8E3ACEAE2CC4152EE7A34CF06425D48B3FA2003;
+Git commit фінального стану: 514f819.
+
+url: 
+https://osf.io/fwgcu/overview
+
+
