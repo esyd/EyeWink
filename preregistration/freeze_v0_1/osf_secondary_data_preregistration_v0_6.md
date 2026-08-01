@@ -156,14 +156,16 @@ The confirmatory modality contrast is:
 
 The confirmatory content-coding implementation is frozen as follows:
 
-- German transcript segmentation: `convert_unscripted_events_to_segments_v0_6.py`, invoked with the explicit argument `--language de`;
+- German transcript segmentation: `src/transcript/convert_unscripted_events_to_segments_v0_6.py`, invoked with the explicit argument `--language de`;
 - German coding rules: `config/coding_rules_de_v0_3.yaml`, internal version `0.3.0`, SHA-256 `F3F5140C5D0E2959663C7EB377A697AE65400C370A7A9449088C663C26C5F564`;
-- transcript classifier: `src/transcript_classifier_v0_3.py`, SHA-256 `ABA7A6EC0EF15C9E2DB9ADAF1CE6FB33E464CF701B4A5AEC09BB576867BBE271`;
-- linguistic summary utility: `src/stats_linguistic_features_v0_3.py`, SHA-256 `811BF80CF8724DA3112584EDEACAE592C964CE75B1955302AABE21F8CF0E696B`;
-- content/feature join utility: `merge_segment_features_with_content_codes_v0_2.py`, SHA-256 `1A88A88BDF987AA92384AEE4355D9E50405D0E38126099F8583058CDCCF7F315`;
+- transcript classifier: `src/transcript/transcript_classifier_v0_3.py`, SHA-256 `ABA7A6EC0EF15C9E2DB9ADAF1CE6FB33E464CF701B4A5AEC09BB576867BBE271`;
+- linguistic summary utility: `src/transcript/stats_linguistic_features_v0_3.py`, SHA-256 `811BF80CF8724DA3112584EDEACAE592C964CE75B1955302AABE21F8CF0E696B`;
+- content/feature join utility: `src/transcript/merge_segment_features_with_content_codes_v0_2.py`, SHA-256 `1A88A88BDF987AA92384AEE4355D9E50405D0E38126099F8583058CDCCF7F315`;
 - automated content finalizer: `src/transcript/finalize_content_codes_automated_v0_1.py`, SHA-256 `A26F0D9B9ADD3CE5B696B32B4556005435152968A3D8AE6D479E558517F44732`;
 - confirmatory input preparation: `src/analysis/prepare_confirmatory_input_v0_2.py`, SHA-256 `3ECA03A92E00CB68C0602C57BC03FC076D26312003CB899BF27962532DEB4F0F`;
-- confirmatory input validation: `src/analysis/validate_confirmatory_input_v0_2.py`, SHA-256 `35BC2A6BD8EB1D23DA1B82AABA03D480CFB1956FC6FFE4B5EF1B22D32E4C258C`.
+- confirmatory input validation: `src/analysis/validate_confirmatory_input_v0_2.py`, SHA-256 `35BC2A6BD8EB1D23DA1B82AABA03D480CFB1956FC6FFE4B5EF1B22D32E4C258C`;
+- preparation runtime dependency: `src/analysis/prepare_confirmatory_input_v0_1.py`, SHA-256 `6AEF2D12099526D3B1346A890A31D07529C8434A8ABC4610C6A29A3B99F86CC7`;
+- validation runtime dependency: `src/analysis/validate_confirmatory_input_v0_1.py`, SHA-256 `28435419B21ADC4B676B0D4476081030F9AB225DF699A8CFBDEC7D82C890B65B`.
 
 The classifier will be applied to transcript-only inputs. No manual review or manual relabeling will be performed for confirmatory content coding. For every segment:
 
@@ -186,7 +188,10 @@ Confirmatory predictors will be read exclusively from `temporal_orientation_fina
 
 The implementation change from manual review to automated inheritance was made before final preregistration submission because qualified manual coders were not available. The change does not alter the category definitions, contrasts, ocular pipeline, eligibility criteria, statistical models, permutation procedure, multiplicity correction, or robustness rules.
 
-The detailed implementation and test records are stored in:
+The current integrated freeze specifications and the implementation audit trail are stored in:
+
+- `content_coding_freeze_v0_5.md`;
+- `confirmatory_input_contract_v0_4.md`;
 
 - `osf_amendment_remove_manual_review_v0_1.md`;
 - `amendment_automated_content_implementation_freeze_v0_1.md`;
@@ -504,6 +509,6 @@ These records will be stored in:
 - `frozen_files_sha256.csv`;
 - `freeze_metadata.json`.
 
-The frozen transcript classifier is `src/transcript_classifier_v0_3.py`; the frozen German rule file is `config/coding_rules_de_v0_3.yaml`; the automated-only finalizer is `src/transcript/finalize_content_codes_automated_v0_1.py`; the confirmatory input preparation script is `src/analysis/prepare_confirmatory_input_v0_2.py`; the confirmatory input validator is `src/analysis/validate_confirmatory_input_v0_2.py`; and the permutation seed is `20260722`.
+The frozen transcript classifier is `src/transcript/transcript_classifier_v0_3.py`; the frozen German rule file is `config/coding_rules_de_v0_3.yaml`; the automated-only finalizer is `src/transcript/finalize_content_codes_automated_v0_1.py`; the confirmatory input preparation script is `src/analysis/prepare_confirmatory_input_v0_2.py`; the confirmatory input validator is `src/analysis/validate_confirmatory_input_v0_2.py`; and the permutation seed is `20260722`.
 
 No confirmatory content–ocular associations, confirmatory regression models, permutation tests, Holm-adjusted results, or leave-one-speaker-out results will be inspected before the revised registration is submitted and approved.
