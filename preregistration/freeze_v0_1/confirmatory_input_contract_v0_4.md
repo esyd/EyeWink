@@ -74,8 +74,8 @@ The automated content and confirmatory-input workflow is frozen as follows:
 | `src/transcript/finalize_content_codes_automated_v0_1.py` | automated prediction-to-final inheritance | `A26F0D9B9ADD3CE5B696B32B4556005435152968A3D8AE6D479E558517F44732` |
 | `src/analysis/prepare_confirmatory_input_v0_2.py` | production all-in-one input preparation | `3ECA03A92E00CB68C0602C57BC03FC076D26312003CB899BF27962532DEB4F0F` |
 | `src/analysis/validate_confirmatory_input_v0_2.py` | automated-only fail-closed production input validation | `35BC2A6BD8EB1D23DA1B82AABA03D480CFB1956FC6FFE4B5EF1B22D32E4C258C` |
-| `src/analysis/prepare_confirmatory_input_v0_1.py` | unchanged runtime dependency used by v0.2 preparation | `C1FE658EF3D8C8B11135B5C0E43E465152A634B6F64D52EBCA5FE25DEFF15E57` |
-| `src/analysis/validate_confirmatory_input_v0_1.py` | unchanged runtime validation engine used by v0.2 validator | `7D50B30DA7505D7DF2DE9F26BB32826B8D4E8D4003ED7E4DEBAAEAE379160FD6` |
+| `src/analysis/prepare_confirmatory_input_v0_1.py` | unchanged runtime dependency used by v0.2 preparation | `6AEF2D12099526D3B1346A890A31D07529C8434A8ABC4610C6A29A3B99F86CC7` |
+| `src/analysis/validate_confirmatory_input_v0_1.py` | unchanged runtime validation engine used by v0.2 validator | `28435419B21ADC4B676B0D4476081030F9AB225DF699A8CFBDEC7D82C890B65B` |
 
 The v0.1 preparation and validation files remain unchanged historical dependencies. Their inclusion as runtime dependencies does not reinstate the superseded manual-review policy. The v0.2 wrappers impose the automated-only final-label contract and remove temporary compatibility fields from normalized output.
 
