@@ -117,7 +117,6 @@ A recording failing this deterministic rule is excluded as technically non-align
 ## 4. Unit of analysis
 
 The observational unit is a transcript-derived speech segment.
-
 Segments are nested within recordings, and recordings are nested within speakers. Segment-level observations will not be interpreted as independent participants.
 
 The primary estimand is a pooled within-recording association. The six speakers will not be compared as independent groups.
@@ -192,7 +191,6 @@ The current integrated freeze specifications and the implementation audit trail 
 
 - `content_coding_freeze_v0_5.md`;
 - `confirmatory_input_contract_v0_4.md`;
-
 - `osf_amendment_remove_manual_review_v0_1.md`;
 - `amendment_automated_content_implementation_freeze_v0_1.md`;
 - `amendment_automated_content_pipeline_test_record_v0_1.md`;
@@ -238,7 +236,6 @@ Allowing one valid eye is a sensitivity analysis. Planar angle, eccentricity, ca
 ### 6.2 Blink intensity
 
 The primary blink outcome is the count of accepted refined blink events assigned to each target segment.
-
 A parent candidate is defined as mean bilateral EAR below `0.20` for at least two consecutive full-rate frames. Frozen refinement parameters are:
 
 - local baseline context: `0.60 s` before and after;
@@ -477,7 +474,6 @@ After the registration timestamp:
 13. conduct exploratory analyses.
 
 No confirmatory association analysis will be run before the revised registration is submitted and approved.
-
 ---
 
 ## 19. Technical-pilot result and final pre-submission status
