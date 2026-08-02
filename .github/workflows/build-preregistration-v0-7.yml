@@ -17,8 +17,10 @@ jobs:
 
       - name: Build deterministic package
         run: |
-          python -m py_compile tools/build_preregistration_package_v0_7.py
-          python tools/build_preregistration_package_v0_7.py \
+          python -m py_compile \
+            tools/build_preregistration_package_v0_7.py \
+            tools/build_preregistration_package_v0_7_1.py
+          python tools/build_preregistration_package_v0_7_1.py \
             --output-dir build/preregistration_v0_7
 
       - name: Verify generated documents
