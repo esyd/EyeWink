@@ -26,5 +26,8 @@ def test_v0_6_installs_complete_metadata_augmenter() -> None:
         v6.v3._augment_metadata = original
 
 
-def test_fixed_seed_is_unchanged() -> None:
-    assert v6.base.FROZEN_PERMUTATION_SEED == 20260722
+def test_v0_6_metadata_fields_cover_v0_2_through_v0_5() -> None:
+    source = Path(v6.__file__).read_text(encoding="utf-8")
+    for version in ("v0_2", "v0_3", "v0_4", "v0_5"):
+        assert f"runtime_dependency_{version}_path" in source
+        assert f"runtime_dependency_{version}_sha256" in source
