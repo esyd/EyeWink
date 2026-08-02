@@ -1,4 +1,4 @@
-name: Build preregistration v0.7 package
+name: Build preregistration v0.8 package
 
 on:
   pull_request:
@@ -22,30 +22,30 @@ jobs:
           python -m py_compile \
             tools/build_preregistration_package_v0_7.py \
             tools/build_preregistration_package_v0_7_1.py \
-            tools/build_preregistration_package_v0_7_2.py
-          python tools/build_preregistration_package_v0_7_2.py \
-            --output-dir build/preregistration_v0_7
+            tools/build_preregistration_package_v0_7_2.py \
+            tools/build_preregistration_package_v0_8.py
+          python tools/build_preregistration_package_v0_8.py \
+            --output-dir build/preregistration_v0_8
 
       - name: Verify generated documents
         run: |
-          test -f build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
-          test -f build/preregistration_v0_7/confirmatory_input_contract_v0_5.md
-          test -f build/preregistration_v0_7/content_coding_freeze_v0_6.md
-          test -f build/preregistration_v0_7/preregistration_package_manifest_v0_7.csv
-          test -f build/preregistration_v0_7/eyewink_preregistration_package_v0_7.zip
-          test -f build/preregistration_v0_7/eyewink_preregistration_package_v0_7.zip.sha256.txt
-          grep -q 'run_confirmatory_analysis_v0_4.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
-          grep -q 'validate_confirmatory_input_v0_3.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
-          grep -q 'finalize_content_codes_automated_v0_2.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
-          grep -q 'submitted, registered, and timestamped' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
-          grep -q 'confirmatory_pipeline_finalization_v0_1.md' build/preregistration_v0_7/preregistration_package_manifest_v0_7.csv
-          ! grep -q 'run_confirmatory_analysis_v0_3.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
-          ! grep -q 'submitted and approved' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+          test -f build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
+          test -f build/preregistration_v0_8/confirmatory_input_contract_v0_6.md
+          test -f build/preregistration_v0_8/content_coding_freeze_v0_7.md
+          test -f build/preregistration_v0_8/preregistration_package_manifest_v0_8.csv
+          test -f build/preregistration_v0_8/eyewink_preregistration_package_v0_8.zip
+          test -f build/preregistration_v0_8/eyewink_preregistration_package_v0_8.zip.sha256.txt
+          grep -q 'run_confirmatory_analysis_v0_5.py' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
+          grep -q 'primary_required_valid_eyes = 2' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
+          grep -q 'bounded to `\[0.01, 5.0\]`' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
+          grep -q 'shift `0` is excluded' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
+          grep -q 'fable_audit_correction_v0_1.md' build/preregistration_v0_8/preregistration_package_manifest_v0_8.csv
+          ! grep -qi 'refitted using stricter numerical convergence settings' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
 
       - name: Upload preregistration package
         uses: actions/upload-artifact@v4
         with:
-          name: eyewink-preregistration-v0-7
-          path: build/preregistration_v0_7/
+          name: eyewink-preregistration-v0-8
+          path: build/preregistration_v0_8/
           if-no-files-found: error
           retention-days: 30
