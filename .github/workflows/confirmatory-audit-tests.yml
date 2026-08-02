@@ -147,3 +147,12 @@ jobs:
           assert int(values["needs_review_audit_count"]) == 1
           assert values["content_finalization_method"] == "automated_predictions_inherited_without_manual_review"
           PY
+
+      - name: Print amended script SHA-256 values
+        run: |
+          sha256sum \
+            src/transcript/finalize_content_codes_automated_v0_2.py \
+            src/analysis/prepare_confirmatory_input_v0_3.py \
+            src/analysis/validate_confirmatory_input_v0_3.py \
+            src/analysis/run_confirmatory_analysis_v0_4.py \
+            tests/test_automated_confirmatory_compatibility_v0_1.py
