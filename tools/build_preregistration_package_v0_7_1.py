@@ -13,7 +13,26 @@ def update_preregistration(text: str) -> str:
             "The production confirmatory-analysis entry point is "
             "`src/analysis/run_confirmatory_analysis_v0_3.py`.\n"
         )
-    return _ORIGINAL_UPDATE_PREREGISTRATION(text)
+
+    updated = _ORIGINAL_UPDATE_PREREGISTRATION(text)
+    updated = updated.replace(
+        "submitted and approved",
+        "submitted, registered, and timestamped",
+    )
+    analysis_hash = builder.sha256(builder.FILES["analysis"])
+    old_sentence = (
+        "The production confirmatory-analysis entry point is "
+        "`src/analysis/run_confirmatory_analysis_v0_4.py`."
+    )
+    new_sentence = (
+        old_sentence
+        + " Its SHA-256 is `"
+        + analysis_hash
+        + "`."
+    )
+    if old_sentence not in updated:
+        raise RuntimeError("Could not locate generated v0.4 entry-point sentence")
+    return updated.replace(old_sentence, new_sentence, 1)
 
 
 builder.update_preregistration = update_preregistration
