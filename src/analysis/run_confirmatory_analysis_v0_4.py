@@ -20,32 +20,51 @@ EXPECTED_FINALIZATION_METHOD = (
     "automated_predictions_inherited_without_manual_review"
 )
 
+OSF_TEST_ID_BY_NAME = {
+    "gaze_x_past_vs_present_general": 1,
+    "gaze_y_past_vs_present_general": 2,
+    "gaze_x_future_normative_vs_present_general": 3,
+    "gaze_y_future_normative_vs_present_general": 4,
+    "gaze_x_assumptions_recommendations_vs_real_events": 5,
+    "gaze_y_assumptions_recommendations_vs_real_events": 6,
+    "blink_count_past_vs_present_general": 7,
+    "blink_count_future_normative_vs_present_general": 8,
+    "blink_count_assumptions_recommendations_vs_real_events": 9,
+}
 
-def _osf_ordered_test_definitions():
-    by_name = {
-        definition.test_name: definition
+
+def _osf_mapped_test_definitions():
+    """Map machine IDs to OSF numbering without changing execution order.
+
+    The original tuple order is retained so the frozen RNG stream is consumed
+    in exactly the same test sequence as in v0.1-v0.3. Only the traceability
+    identifier is replaced.
+    """
+    actual_names = {
+        definition.test_name
         for definition in base.TEST_DEFINITIONS
     }
-    ordered_names = (
-        "gaze_x_past_vs_present_general",
-        "gaze_y_past_vs_present_general",
-        "gaze_x_future_normative_vs_present_general",
-        "gaze_y_future_normative_vs_present_general",
-        "gaze_x_assumptions_recommendations_vs_real_events",
-        "gaze_y_assumptions_recommendations_vs_real_events",
-        "blink_count_past_vs_present_general",
-        "blink_count_future_normative_vs_present_general",
-        "blink_count_assumptions_recommendations_vs_real_events",
-    )
-    missing = sorted(set(ordered_names) - set(by_name))
-    if missing:
+    missing = sorted(set(OSF_TEST_ID_BY_NAME) - actual_names)
+    unexpected = sorted(actual_names - set(OSF_TEST_ID_BY_NAME))
+    if missing or unexpected:
         raise base.AnalysisError(
-            f"Missing frozen test definitions: {missing}"
+            "Frozen test-definition mismatch: "
+            f"missing={missing}, unexpected={unexpected}"
         )
-    return tuple(
-        replace(by_name[name], test_id=index)
-        for index, name in enumerate(ordered_names, start=1)
+
+    mapped = tuple(
+        replace(
+            definition,
+            test_id=OSF_TEST_ID_BY_NAME[definition.test_name],
+        )
+        for definition in base.TEST_DEFINITIONS
     )
+    mapped_ids = [definition.test_id for definition in mapped]
+    if set(mapped_ids) != set(range(1, 10)) or len(mapped_ids) != 9:
+        raise base.AnalysisError(
+            "OSF test-ID mapping must contain each integer 1 through 9 once"
+        )
+    return mapped
 
 
 def load_and_validate_production_report(
@@ -181,8 +200,7 @@ def load_and_validate_production_report(
 
 
 def _install_v0_4_patches() -> None:
-    definitions = _osf_ordered_test_definitions()
-    base.TEST_DEFINITIONS = definitions
+    base.TEST_DEFINITIONS = _osf_mapped_test_definitions()
 
     base.REQUIRED_INPUT_COLUMNS.update(
         {
