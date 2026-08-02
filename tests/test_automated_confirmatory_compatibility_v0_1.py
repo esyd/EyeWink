@@ -15,20 +15,20 @@ import run_confirmatory_analysis_v0_4 as analysis  # noqa: E402
 import validate_confirmatory_input_v0_3 as validator  # noqa: E402
 
 
-def test_osf_test_numbering_is_explicit_and_complete() -> None:
-    definitions = analysis._osf_ordered_test_definitions()
-    assert [definition.test_id for definition in definitions] == list(range(1, 10))
-    assert [definition.test_name for definition in definitions] == [
-        "gaze_x_past_vs_present_general",
-        "gaze_y_past_vs_present_general",
-        "gaze_x_future_normative_vs_present_general",
-        "gaze_y_future_normative_vs_present_general",
-        "gaze_x_assumptions_recommendations_vs_real_events",
-        "gaze_y_assumptions_recommendations_vs_real_events",
-        "blink_count_past_vs_present_general",
-        "blink_count_future_normative_vs_present_general",
-        "blink_count_assumptions_recommendations_vs_real_events",
+def test_osf_test_numbering_preserves_frozen_execution_order() -> None:
+    original_names = [
+        definition.test_name
+        for definition in analysis.base.TEST_DEFINITIONS
     ]
+    definitions = analysis._osf_mapped_test_definitions()
+
+    assert [definition.test_name for definition in definitions] == original_names
+    assert [definition.test_id for definition in definitions] == [
+        1, 3, 5, 2, 4, 6, 7, 8, 9
+    ]
+    assert {
+        definition.test_id for definition in definitions
+    } == set(range(1, 10))
 
 
 def test_validator_accepts_nonzero_needs_review_as_audit_only() -> None:
