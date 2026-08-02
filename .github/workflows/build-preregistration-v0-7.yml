@@ -1,0 +1,43 @@
+name: Build preregistration v0.7 package
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build deterministic package
+        run: |
+          python -m py_compile tools/build_preregistration_package_v0_7.py
+          python tools/build_preregistration_package_v0_7.py \
+            --output-dir build/preregistration_v0_7
+
+      - name: Verify generated documents
+        run: |
+          test -f build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+          test -f build/preregistration_v0_7/confirmatory_input_contract_v0_5.md
+          test -f build/preregistration_v0_7/content_coding_freeze_v0_6.md
+          test -f build/preregistration_v0_7/preregistration_package_manifest_v0_7.csv
+          test -f build/preregistration_v0_7/eyewink_preregistration_package_v0_7.zip
+          test -f build/preregistration_v0_7/eyewink_preregistration_package_v0_7.zip.sha256.txt
+          grep -q 'run_confirmatory_analysis_v0_4.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+          grep -q 'validate_confirmatory_input_v0_3.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+          grep -q 'finalize_content_codes_automated_v0_2.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+          ! grep -q 'run_confirmatory_analysis_v0_3.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+
+      - name: Upload preregistration package
+        uses: actions/upload-artifact@v4
+        with:
+          name: eyewink-preregistration-v0-7
+          path: build/preregistration_v0_7/
+          if-no-files-found: error
+          retention-days: 30
