@@ -1,8 +1,14 @@
-﻿# EyeWink content-coding freeze
+# EyeWink content-coding freeze
 
-**Version:** v0.1
-**Freeze scope:** confirmatory transcript segmentation, rule-based content coding,
-manual review, and safe joining of content labels to ocular feature tables.
+**Version:** v0.2  
+**Status:** Submission freeze for the revised initial preregistration.  
+**Freeze scope:** confirmatory transcript segmentation, deterministic rule-based content coding, automated finalization without manual review, and fail-closed preparation and validation of the all-in-one confirmatory input.
+
+## Relationship to v0.1
+
+This document supersedes `content_coding_freeze_v0_1.md` for the resubmitted preregistration. The frozen category system, transcript classifier, German coding rules, segmentation procedure, and confirmatory contrasts are unchanged. The only substantive workflow change is removal of manual review and replacement by deterministic inheritance of automated predictions into final-label fields.
+
+Historical v0.1 files are retained unchanged as an audit trail.
 
 ## Frozen files
 
@@ -11,12 +17,12 @@ manual review, and safe joining of content labels to ocular feature tables.
 | `config/coding_rules_de_v0_3.yaml` | German content-coding rules | `F3F5140C5D0E2959663C7EB377A697AE65400C370A7A9449088C663C26C5F564` |
 | `src/transcript_classifier_v0_3.py` | rule-based transcript classifier | `ABA7A6EC0EF15C9E2DB9ADAF1CE6FB33E464CF701B4A5AEC09BB576867BBE271` |
 | `src/stats_linguistic_features_v0_3.py` | linguistic summary utility | `811BF80CF8724DA3112584EDEACAE592C964CE75B1955302AABE21F8CF0E696B` |
-| `src/finalize_content_codes_v0_1.py` | blinded manual-review template creation and content-code finalization | `E4F1FB2C7A3247B59D7392CDC94D5DEAC8F42CDBC7D392B2EB34CDF9CF7D3941` |
 | `convert_unscripted_events_to_segments_v0_6.py` | German transcript segmentation | `BEA077D2068DAFE9AED7DAAF522BD0220C8185EB52D2E3B129AC2DD97F7B9CFD` |
 | `merge_segment_features_with_content_codes_v0_2.py` | content/feature merge utility | `1A88A88BDF987AA92384AEE4355D9E50405D0E38126099F8583058CDCCF7F315` |
+| `src/transcript/finalize_content_codes_automated_v0_1.py` | deterministic automated finalization | `A26F0D9B9ADD3CE5B696B32B4556005435152968A3D8AE6D479E558517F44732` |
+| `src/analysis/prepare_confirmatory_input_v0_2.py` | manifest-based, fail-closed preparation of the all-in-one confirmatory input | `3ECA03A92E00CB68C0602C57BC03FC076D26312003CB899BF27962532DEB4F0F` |
+| `src/analysis/validate_confirmatory_input_v0_2.py` | fail-closed validation before model fitting | `35BC2A6BD8EB1D23DA1B82AABA03D480CFB1956FC6FFE4B5EF1B22D32E4C258C` |
 | `face_landmarker.task` | MediaPipe face-landmarker model used by the ocular extractor | `64184E229B263107BC2B804C6625DB1341FF2BB731874B0BCC2FE6544E0BC9FF` |
-| `src/analysis/prepare_confirmatory_input_v0_1.py` | manifest-based validated preparation of the all-in-one confirmatory input | `C1FE658EF3D8C8B11135B5C0E43E465152A634B6F64D52EBCA5FE25DEFF15E57` |
-| `src/analysis/validate_confirmatory_input_v0_1.py` | fail-closed validation of the final all-in-one confirmatory input before model fitting | `7D50B30DA7505D7DF2DE9F26BB32826B8D4E8D4003ED7E4DEBAAEAE379160FD6` |
 
 ## Frozen content categories
 
@@ -42,20 +48,17 @@ Confirmatory contrast:
 
 - `assumptions_recommendations` versus `real_events`.
 
-For both variables, `mixed_unclear` is retained in the coded dataset but excluded
-from confirmatory contrasts.
+For both variables, `mixed_unclear` is a valid coded category retained in the dataset but excluded from the named confirmatory contrasts.
 
 ## Segmentation
 
-`convert_unscripted_events_to_segments_v0_6.py` is the frozen segmentation
-implementation. Confirmatory German transcripts must be processed with:
+`convert_unscripted_events_to_segments_v0_6.py` is the frozen segmentation implementation. Confirmatory German transcripts must be processed with:
 
 ```text
 --language de
 ```
 
-The script's default English profile must not be used for the German
-confirmatory recordings.
+The script's default English profile must not be used for the German confirmatory recordings.
 
 ## Automated classification
 
@@ -65,51 +68,79 @@ confirmatory recordings.
 --rules config/coding_rules_de_v0_3.yaml
 ```
 
-The frozen German rule file reports version `0.3.0`. The classifier retains
-automated predictions, scores, confidence values, matched rule identifiers,
-review flags, and review reasons.
+The frozen German rule file reports internal version `0.3.0`. The classifier retains automated predictions, scores, confidence values, matched-rule identifiers, review flags, review reasons, coding notes, and related diagnostics.
 
-## Manual-review workflow
+The classifier and rules are not modified during confirmatory processing.
 
-1. Every row with `needs_review=True` is manually reviewed for both temporal
-   orientation and discourse modality.
-2. The target transcript segment is the unit being coded.
-3. The immediately preceding and following transcript segments may be read only
-   when needed to resolve an ambiguous pronoun, ellipsis, temporal reference, or
-   other incomplete reference in the target segment.
-4. Content from adjacent segments is not assigned to the target segment.
-5. Manual review is performed on transcript and classifier fields only. Ocular
-   outcomes, blink counts, gaze values, and content–ocular association results
-   are not available to the reviewer.
-6. Automated predictions and diagnostics are preserved. Manual final labels are
-   stored in separate fields rather than overwriting automated fields. The completed review file is validated against the authoritative automated coding input, and any change to automated predictions, confidence values, review flags, coding notes, or automated context-use fields stops finalization.
-7. The manual-review audit additionally records `manual_review_completed`, `manual_context_use_flag`, `reviewer_id`, and `review_timestamp`.  `manual_context_use_flag` is limited to `context_not_used` or `context_used`.
-8. If ambiguity remains after the permitted contextual check, the final label is
-   `mixed_unclear`.
-9. Rows not flagged for review retain their automated labels.
-10. The frozen rule set and category system are not changed during confirmatory
-   coding. Unexpected constructions are handled under the frozen categories or
-   assigned `mixed_unclear`.
-11. The review template contains transcript, classifier, and review-audit fields only. It does not contain gaze, blink, ocular-quality, or content–ocular association variables.
+## Automated-only finalization rule
 
-## Joining content and ocular data
+No manual review is performed for confirmatory content coding.
 
-`merge_segment_features_with_content_codes_v0_2.py` is the frozen join utility.
+For every segment:
 
-Default safeguards remain active:
+- `temporal_orientation_final` must equal `temporal_orientation_pred`;
+- `modality_final` must equal `modality_pred`.
 
-- the current feature table is authoritative for behavioral, timing, QC, and
-  rate fields;
+`needs_review`, confidence values, scores, matched-rule identifiers, review reasons, coding notes, and other diagnostics are retained only as audit information. They do not trigger human relabeling and do not alter confirmatory predictors.
+
+`src/transcript/finalize_content_codes_automated_v0_1.py` implements this rule. It validates required identifiers, unique segment keys, allowed category labels, and parseable audit flags before writing output. It preserves authoritative automated fields and records the finalization method and script version.
+
+The finalizer fails closed and does not write an output dataset or metadata file when validation fails.
+
+## Preparation of the confirmatory input
+
+`src/analysis/prepare_confirmatory_input_v0_2.py` joins finalized content codes to the authoritative ocular segment-level table.
+
+The preparation step requires:
+
+- unique `(recording_id, segment_id)` keys;
+- complete key correspondence between coding and ocular tables;
+- exact transcript-text agreement;
+- recording and speaker membership consistent with the frozen manifest;
+- allowed prediction and final-label values;
+- exact all-row inheritance from each prediction field to its corresponding final field;
+- parseable `needs_review` values retained as audit data.
+
+Manual-review fields are not required.
+
+Existing ocular, timing, speech-rate, and QC columns remain authoritative and are not overwritten by content-coding data.
+
+## Validation before model fitting
+
+`src/analysis/validate_confirmatory_input_v0_2.py` validates the all-in-one confirmatory input before any confirmatory model is fitted.
+
+It independently requires exact all-row inheritance:
+
+- `temporal_orientation_final == temporal_orientation_pred`;
+- `modality_final == modality_pred`.
+
+It also retains the frozen manifest, timing, speech-rate, gaze-eligibility, blink-eligibility, count, exposure, key, speaker, and deterministic-order checks from the prior validator. `needs_review` contributes only to an audit count in the validation report.
+
+Validation is fail closed. A failed validation produces neither a PASS report nor a normalized analysis input.
+
+## Joining safeguards
+
+Where `merge_segment_features_with_content_codes_v0_2.py` is used upstream, its default safeguards remain active:
+
+- the current feature table is authoritative for behavioral, timing, QC, and rate fields;
 - join keys must be unique;
 - missing coded rows stop the merge;
 - transcript-text mismatches stop the merge;
 - existing feature columns are not overwritten.
 
-The permissive flags `--allow-missing-codes` and `--allow-text-mismatch` are not
-used in the confirmatory pipeline.
+The permissive flags `--allow-missing-codes` and `--allow-text-mismatch` are not used in the confirmatory pipeline.
 
 ## Separation from confirmatory outcomes
 
-Content classification and manual review are completed without access to ocular
-outcomes or confirmatory association results. Confirmatory content–ocular
-association analyses begin only after the OSF timestamp.
+Content classification and automated finalization use transcript and classifier fields only. Ocular outcomes and content–ocular association results are not inputs to content labeling.
+
+Before final resubmission, automated content-category counts for one production recording were inspected while testing the processing workflow. No manual labels were assigned, and no confirmatory content–ocular associations, confirmatory regression models, permutation tests, Holm-adjusted results, or leave-one-speaker-out results were inspected.
+
+## Test record and implementation freeze
+
+The implementation and tests are documented in:
+
+- `amendment_automated_content_pipeline_test_record_v0_1.md`;
+- `amendment_automated_content_implementation_freeze_v0_1.md`.
+
+Positive pilot tests confirmed successful automated finalization, preparation, and validation. Negative tests confirmed fail-closed behavior for invalid Boolean values, duplicate keys, invalid labels, and prediction-to-final inheritance violations.

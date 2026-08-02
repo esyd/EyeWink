@@ -1,0 +1,158 @@
+name: Confirmatory audit tests
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy pandas statsmodels pytest
+
+      - name: Compile changed Python entry points
+        run: |
+          python -m py_compile \
+            src/transcript/finalize_content_codes_automated_v0_2.py \
+            src/analysis/prepare_confirmatory_input_v0_3.py \
+            src/analysis/validate_confirmatory_input_v0_3.py \
+            src/analysis/run_confirmatory_analysis_v0_4.py \
+            tests/test_automated_confirmatory_compatibility_v0_1.py
+
+      - name: Run compatibility tests
+        run: |
+          pytest -q tests/test_automated_confirmatory_compatibility_v0_1.py
+
+      - name: Run synthetic excluded-pilot pipeline integration test
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="${RUNNER_TEMP}/eyewink_pipeline_test"
+          mkdir -p "$work"
+          manifest="preregistration/freeze_v0_1/confirmatory_sample_manifest_v0_1.csv"
+          test -f "$manifest"
+
+          python - <<'PY'
+          from pathlib import Path
+          import os
+          import pandas as pd
+
+          work = Path(os.environ["RUNNER_TEMP"]) / "eyewink_pipeline_test"
+
+          coding = pd.DataFrame([
+              {
+                  "video_id": "pilot_008",
+                  "segment_id": 1,
+                  "text": "synthetic pilot segment",
+                  "temporal_orientation_pred": "past",
+                  "temporal_orientation_confidence": 1.0,
+                  "modality_pred": "real_events",
+                  "modality_confidence": 1.0,
+                  "needs_review": True,
+                  "coding_notes": "",
+                  "context_use_flag": "context_not_used",
+              }
+          ])
+          coding.to_csv(
+              work / "automated_codes_input.csv",
+              index=False,
+              encoding="utf-8-sig",
+          )
+
+          ocular = pd.DataFrame([
+              {
+                  "recording_id": "Subject_1_Take04",
+                  "segment_id": 1,
+                  "t_start": 0.0,
+                  "t_end": 2.0,
+                  "text": "synthetic pilot segment",
+                  "n_words": 2,
+                  "segment_duration_sec": 2.0,
+                  "speech_duration_sec": 2.0,
+                  "speech_rate_words_per_min": 60.0,
+                  "gaze_x_segment_median": 0.2,
+                  "gaze_y_segment_median": -0.1,
+                  "recording_gaze_x_median_valid_frames": 0.1,
+                  "recording_gaze_y_median_valid_frames": 0.0,
+                  "gaze_x_centered_frame_reference_all": 0.1,
+                  "gaze_y_centered_frame_reference_all": -0.1,
+                  "gaze_valid_duration_sec_all": 2.0,
+                  "valid_gaze_pct_all": 100.0,
+                  "qc_gaze_valid_duration_ok": True,
+                  "qc_gaze_valid_pct_ok": True,
+                  "qc_gaze_values_present": True,
+                  "qc_include_gaze": True,
+                  "refined_blink_count_all": 1,
+                  "uncertain_blink_event_count_all": 0,
+                  "blink_observation_duration_sec_all": 2.0,
+                  "qc_blink_observation_duration_ok": True,
+                  "qc_blink_count_valid": True,
+                  "qc_include_blink": True,
+              }
+          ])
+          ocular.to_csv(
+              work / "ocular.csv",
+              index=False,
+              encoding="utf-8-sig",
+          )
+          PY
+
+          python src/transcript/finalize_content_codes_automated_v0_2.py \
+            --input "$work/automated_codes_input.csv" \
+            --output "$work/finalized_codes.csv" \
+            --metadata-output "$work/finalized_codes_metadata.csv"
+
+          python src/analysis/prepare_confirmatory_input_v0_3.py \
+            --mode excluded-pilot-test \
+            --ocular "$work/ocular.csv" \
+            --coding "$work/finalized_codes.csv" \
+            --manifest "$manifest" \
+            --output "$work/prepared_pilot_input.csv" \
+            --metadata-output "$work/prepared_input_metadata.csv"
+
+          python src/analysis/validate_confirmatory_input_v0_3.py \
+            --mode excluded-pilot-test \
+            --input "$work/prepared_pilot_input.csv" \
+            --manifest "$manifest" \
+            --report "$work/validation_report.csv" \
+            --normalized-output "$work/normalized_input.csv"
+
+          python - <<'PY'
+          from pathlib import Path
+          import os
+          import pandas as pd
+
+          work = Path(os.environ["RUNNER_TEMP"]) / "eyewink_pipeline_test"
+          report = pd.read_csv(
+              work / "validation_report.csv",
+              dtype=str,
+              keep_default_na=False,
+          )
+          values = dict(zip(report["key"], report["value"], strict=True))
+          assert values["validation_status"] == "PASS"
+          assert values["script_version"] == "validate_confirmatory_input_v0_3_automated"
+          assert int(values["input_rows"]) == 1
+          assert int(values["recording_count"]) == 1
+          assert int(values["speaker_count"]) == 1
+          assert int(values["needs_review_audit_count"]) == 1
+          assert values["content_finalization_method"] == "automated_predictions_inherited_without_manual_review"
+          PY
+
+      - name: Print amended script SHA-256 values
+        run: |
+          sha256sum \
+            src/transcript/finalize_content_codes_automated_v0_2.py \
+            src/analysis/prepare_confirmatory_input_v0_3.py \
+            src/analysis/validate_confirmatory_input_v0_3.py \
+            src/analysis/run_confirmatory_analysis_v0_4.py \
+            tests/test_automated_confirmatory_compatibility_v0_1.py
