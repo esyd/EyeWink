@@ -30,14 +30,17 @@ jobs:
             src/analysis/validate_confirmatory_input_v0_3.py \
             src/analysis/run_confirmatory_analysis_v0_4.py \
             src/analysis/run_confirmatory_analysis_v0_5.py \
+            src/analysis/run_confirmatory_analysis_v0_6.py \
             tests/test_automated_confirmatory_compatibility_v0_1.py \
-            tests/test_fable_audit_fixes_v0_1.py
+            tests/test_fable_audit_fixes_v0_1.py \
+            tests/test_repeat_audit_fixes_v0_1.py
 
       - name: Run regression tests
         run: |
           pytest -q \
             tests/test_automated_confirmatory_compatibility_v0_1.py \
-            tests/test_fable_audit_fixes_v0_1.py
+            tests/test_fable_audit_fixes_v0_1.py \
+            tests/test_repeat_audit_fixes_v0_1.py
 
       - name: Verify frozen primary two-eye configuration
         run: |
@@ -53,5 +56,6 @@ jobs:
         run: |
           sha256sum \
             src/analysis/run_confirmatory_analysis_v0_5.py \
-            tests/test_fable_audit_fixes_v0_1.py \
-            preregistration/freeze_v0_1/fable_audit_correction_v0_1.md
+            src/analysis/run_confirmatory_analysis_v0_6.py \
+            tests/test_repeat_audit_fixes_v0_1.py \
+            preregistration/freeze_v0_1/repeat_audit_correction_v0_1.md
