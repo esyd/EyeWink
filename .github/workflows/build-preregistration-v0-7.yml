@@ -21,8 +21,9 @@ jobs:
         run: |
           python -m py_compile \
             tools/build_preregistration_package_v0_7.py \
-            tools/build_preregistration_package_v0_7_1.py
-          python tools/build_preregistration_package_v0_7_1.py \
+            tools/build_preregistration_package_v0_7_1.py \
+            tools/build_preregistration_package_v0_7_2.py
+          python tools/build_preregistration_package_v0_7_2.py \
             --output-dir build/preregistration_v0_7
 
       - name: Verify generated documents
@@ -37,6 +38,7 @@ jobs:
           grep -q 'validate_confirmatory_input_v0_3.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
           grep -q 'finalize_content_codes_automated_v0_2.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
           grep -q 'submitted, registered, and timestamped' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+          grep -q 'confirmatory_pipeline_finalization_v0_1.md' build/preregistration_v0_7/preregistration_package_manifest_v0_7.csv
           ! grep -q 'run_confirmatory_analysis_v0_3.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
           ! grep -q 'submitted and approved' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
 
