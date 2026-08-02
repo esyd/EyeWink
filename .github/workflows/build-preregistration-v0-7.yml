@@ -1,4 +1,4 @@
-name: Build preregistration v0.8 package
+name: Build preregistration v0.9 package
 
 on:
   pull_request:
@@ -23,29 +23,30 @@ jobs:
             tools/build_preregistration_package_v0_7.py \
             tools/build_preregistration_package_v0_7_1.py \
             tools/build_preregistration_package_v0_7_2.py \
-            tools/build_preregistration_package_v0_8.py
-          python tools/build_preregistration_package_v0_8.py \
-            --output-dir build/preregistration_v0_8
+            tools/build_preregistration_package_v0_8.py \
+            tools/build_preregistration_package_v0_9.py
+          python tools/build_preregistration_package_v0_9.py \
+            --output-dir build/preregistration_v0_9
 
       - name: Verify generated documents
         run: |
-          test -f build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
-          test -f build/preregistration_v0_8/confirmatory_input_contract_v0_6.md
-          test -f build/preregistration_v0_8/content_coding_freeze_v0_7.md
-          test -f build/preregistration_v0_8/preregistration_package_manifest_v0_8.csv
-          test -f build/preregistration_v0_8/eyewink_preregistration_package_v0_8.zip
-          test -f build/preregistration_v0_8/eyewink_preregistration_package_v0_8.zip.sha256.txt
-          grep -q 'run_confirmatory_analysis_v0_5.py' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
-          grep -q 'primary_required_valid_eyes = 2' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
-          grep -q 'bounded to `\[0.01, 5.0\]`' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
-          grep -q 'shift `0` is excluded' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
-          grep -q 'fable_audit_correction_v0_1.md' build/preregistration_v0_8/preregistration_package_manifest_v0_8.csv
-          ! grep -qi 'refitted using stricter numerical convergence settings' build/preregistration_v0_8/osf_secondary_data_preregistration_v0_8.md
+          test -f build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
+          test -f build/preregistration_v0_9/confirmatory_input_contract_v0_7.md
+          test -f build/preregistration_v0_9/content_coding_freeze_v0_8.md
+          test -f build/preregistration_v0_9/preregistration_package_manifest_v0_9.csv
+          test -f build/preregistration_v0_9/eyewink_preregistration_package_v0_9.zip
+          test -f build/preregistration_v0_9/eyewink_preregistration_package_v0_9.zip.sha256.txt
+          grep -q 'run_confirmatory_analysis_v0_6.py' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
+          grep -q 'runtime dependencies v0.5, v0.4, v0.3, and v0.2' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
+          grep -q 'repeat_audit_correction_v0_1.md' build/preregistration_v0_9/preregistration_package_manifest_v0_9.csv
+          ! grep -q 'The frozen model will first be refitted with stricter numerical convergence settings' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
+          ! grep -q 'If persistent convergence failure remains' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
+          ! grep -q 'run_confirmatory_analysis_v0_5.py`. Its SHA-256 is `6D39ADBBE26505642E2C3BB5652FC7118A91F026CCCAC90BBEB91A6AC33461D9`' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
 
       - name: Upload preregistration package
         uses: actions/upload-artifact@v4
         with:
-          name: eyewink-preregistration-v0-8
-          path: build/preregistration_v0_8/
+          name: eyewink-preregistration-v0-9
+          path: build/preregistration_v0_9/
           if-no-files-found: error
           retention-days: 30
