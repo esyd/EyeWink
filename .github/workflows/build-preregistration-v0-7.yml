@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       - uses: actions/setup-python@v5
         with:
@@ -34,7 +36,9 @@ jobs:
           grep -q 'run_confirmatory_analysis_v0_4.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
           grep -q 'validate_confirmatory_input_v0_3.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
           grep -q 'finalize_content_codes_automated_v0_2.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+          grep -q 'submitted, registered, and timestamped' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
           ! grep -q 'run_confirmatory_analysis_v0_3.py' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
+          ! grep -q 'submitted and approved' build/preregistration_v0_7/osf_secondary_data_preregistration_v0_7.md
 
       - name: Upload preregistration package
         uses: actions/upload-artifact@v4
