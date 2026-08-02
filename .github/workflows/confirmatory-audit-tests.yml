@@ -32,3 +32,73 @@ jobs:
       - name: Run compatibility tests
         run: |
           pytest -q tests/test_automated_confirmatory_compatibility_v0_1.py
+
+      - name: Run excluded-pilot automated pipeline integration test
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="${RUNNER_TEMP}/eyewink_pipeline_test"
+          mkdir -p "$work"
+
+          source_coding="data/pilot_videos/pilot_008/outputs/segment_content_codes_finalized_v0_1_TEST3.csv"
+          ocular="data/pilot_videos/pilot_008/outputs/prepared_segment_features_two_eye_v0_2.csv"
+          manifest="preregistration/freeze_v0_1/confirmatory_sample_manifest_v0_1.csv"
+
+          test -f "$source_coding"
+          test -f "$ocular"
+          test -f "$manifest"
+
+          python - <<'PY'
+          from pathlib import Path
+          import os
+          import pandas as pd
+
+          work = Path(os.environ["RUNNER_TEMP"]) / "eyewink_pipeline_test"
+          source = Path("data/pilot_videos/pilot_008/outputs/segment_content_codes_finalized_v0_1_TEST3.csv")
+          frame = pd.read_csv(source, encoding="utf-8-sig")
+          drop = [
+              "temporal_orientation_final",
+              "modality_final",
+              "content_finalization_method",
+              "content_finalization_script_version",
+          ]
+          frame = frame.drop(columns=[column for column in drop if column in frame.columns])
+          frame.to_csv(work / "automated_codes_input.csv", index=False, encoding="utf-8-sig")
+          PY
+
+          python src/transcript/finalize_content_codes_automated_v0_2.py \
+            --input "$work/automated_codes_input.csv" \
+            --output "$work/finalized_codes.csv" \
+            --metadata-output "$work/finalized_codes_metadata.csv"
+
+          python src/analysis/prepare_confirmatory_input_v0_3.py \
+            --mode excluded-pilot-test \
+            --ocular "$ocular" \
+            --coding "$work/finalized_codes.csv" \
+            --manifest "$manifest" \
+            --output "$work/prepared_input.csv" \
+            --metadata-output "$work/prepared_input_metadata.csv"
+
+          python src/analysis/validate_confirmatory_input_v0_3.py \
+            --mode excluded-pilot-test \
+            --input "$work/prepared_input.csv" \
+            --manifest "$manifest" \
+            --report "$work/validation_report.csv" \
+            --normalized-output "$work/normalized_input.csv"
+
+          python - <<'PY'
+          from pathlib import Path
+          import os
+          import pandas as pd
+
+          work = Path(os.environ["RUNNER_TEMP"]) / "eyewink_pipeline_test"
+          report = pd.read_csv(work / "validation_report.csv", dtype=str, keep_default_na=False)
+          values = dict(zip(report["key"], report["value"], strict=True))
+          assert values["validation_status"] == "PASS"
+          assert values["script_version"] == "validate_confirmatory_input_v0_3_automated"
+          assert int(values["input_rows"]) == 58
+          assert int(values["recording_count"]) == 1
+          assert int(values["speaker_count"]) == 1
+          assert int(values["needs_review_audit_count"]) >= 0
+          assert values["content_finalization_method"] == "automated_predictions_inherited_without_manual_review"
+          PY
