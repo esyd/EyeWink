@@ -1,4 +1,4 @@
-name: Build preregistration v0.9 package
+name: Build preregistration v0.10 package
 
 on:
   pull_request:
@@ -24,29 +24,33 @@ jobs:
             tools/build_preregistration_package_v0_7_1.py \
             tools/build_preregistration_package_v0_7_2.py \
             tools/build_preregistration_package_v0_8.py \
-            tools/build_preregistration_package_v0_9.py
-          python tools/build_preregistration_package_v0_9.py \
-            --output-dir build/preregistration_v0_9
+            tools/build_preregistration_package_v0_9.py \
+            tools/build_preregistration_package_v0_10.py
+          python tools/build_preregistration_package_v0_10.py \
+            --output-dir build/preregistration_v0_10
 
       - name: Verify generated documents
         run: |
-          test -f build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
-          test -f build/preregistration_v0_9/confirmatory_input_contract_v0_7.md
-          test -f build/preregistration_v0_9/content_coding_freeze_v0_8.md
-          test -f build/preregistration_v0_9/preregistration_package_manifest_v0_9.csv
-          test -f build/preregistration_v0_9/eyewink_preregistration_package_v0_9.zip
-          test -f build/preregistration_v0_9/eyewink_preregistration_package_v0_9.zip.sha256.txt
-          grep -q 'run_confirmatory_analysis_v0_6.py' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
-          grep -q 'runtime dependencies v0.5, v0.4, v0.3, and v0.2' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
-          grep -q 'repeat_audit_correction_v0_1.md' build/preregistration_v0_9/preregistration_package_manifest_v0_9.csv
-          ! grep -q 'The frozen model will first be refitted with stricter numerical convergence settings' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
-          ! grep -q 'If persistent convergence failure remains' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
-          ! grep -q 'run_confirmatory_analysis_v0_5.py`. Its SHA-256 is `6D39ADBBE26505642E2C3BB5652FC7118A91F026CCCAC90BBEB91A6AC33461D9`' build/preregistration_v0_9/osf_secondary_data_preregistration_v0_9.md
+          test -f build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
+          test -f build/preregistration_v0_10/confirmatory_input_contract_v0_8.md
+          test -f build/preregistration_v0_10/content_coding_freeze_v0_9.md
+          test -f build/preregistration_v0_10/preregistration_package_manifest_v0_10.csv
+          test -f build/preregistration_v0_10/eyewink_preregistration_package_v0_10.zip
+          test -f build/preregistration_v0_10/eyewink_preregistration_package_v0_10.zip.sha256.txt
+          grep -q 'run_confirmatory_analysis_v0_6.py' build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
+          grep -q 'runtime dependencies v0.5, v0.4, v0.3, and v0.2' build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
+          grep -q 'final_osf_text_sync_v0_1.md' build/preregistration_v0_10/preregistration_package_manifest_v0_10.csv
+          grep -q 'If rank deficiency, non-identifiability, or convergence failure occurs:' build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
+          grep -q 'Metadata records the v0.6 implementation path and SHA-256' build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
+          ! grep -qi 'refitted with stricter numerical convergence settings' build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
+          ! grep -qi 'refitted using stricter numerical convergence settings' build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
+          ! grep -qi 'persistent convergence failure remains' build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
+          ! grep -q 'Metadata now records the v0.5 implementation path' build/preregistration_v0_10/osf_secondary_data_preregistration_v0_10.md
 
       - name: Upload preregistration package
         uses: actions/upload-artifact@v4
         with:
-          name: eyewink-preregistration-v0-9
-          path: build/preregistration_v0_9/
+          name: eyewink-preregistration-v0-10
+          path: build/preregistration_v0_10/
           if-no-files-found: error
           retention-days: 30
